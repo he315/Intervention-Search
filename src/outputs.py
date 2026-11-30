@@ -53,6 +53,11 @@ def _clean(s):
     return (s or "").replace("—", ", ").replace("–", "-").replace("|", "/").strip()
 
 
+def weekly_tier_a(records):
+    """Tier A records for the weekly brief, leaving out records flagged as duplicates of another record."""
+    return [r for r in records if r.get("tier") == "A" and not (r.get("flags") or {}).get("duplicate_of")]
+
+
 # ---- daily ---------------------------------------------------------------------------
 def digest(run, records, index, questions, today):
     tier_a = [r for r in records if r.get("tier") == "A"]
@@ -172,7 +177,7 @@ def weekly(index, questions, today):
                 by_week[wn][d] += 1
     in_week = [r[0] for r in rows if week_start.isoformat() <= (r[1] or "")[:10] <= week_end.isoformat()]
     recs = store.get_records(in_week, index)
-    tier_a = [r for r in recs.values() if r.get("tier") == "A"]
+    tier_a = weekly_tier_a(recs.values())
     lines = [f"# Weekly brief, {wk}", "", f"Covers records entered in PubMed or posted between {prose_date(week_start)} and "
              f"{prose_date(week_end)}, and register and trial changes in the same week. Rendered {prose_date(today)}.", ""]
     narrative = config.load_json(config.STATE / "weekly_narrative.json", {})
@@ -183,7 +188,7 @@ def weekly(index, questions, today):
         lines += ["No Tier A records this week.", ""]
     for r in sorted(tier_a, key=lambda x: x["id"]):
         ap = r.get("appraisal") or {}
-        lines += [f"- {_clean(r.get('title'))}. {cite(r)}. {_clean(ap.get('why_it_matters'))}"]
+        lines += [f"- {_clean(r.get('title')).rstrip('.')}. {cite(r)}. {_clean(ap.get('why_it_matters'))}"]
     lines += ["", "## Movement by domain", "", "Records this week against the mean of the previous 12 weeks (week -1 is the reporting week).", "",
               "| Domain | This week | Previous 12-week mean | Ratio |", "|---|---|---|---|"]
     for d in config.DOMAINS:

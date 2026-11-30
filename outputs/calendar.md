@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 29 November 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 30 November 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -1250,4 +1250,5 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07236489 | LBAP-TAVI | Trial Evaluating the Benefit of Left Bundle Branch Area Stimulation Compared With Conventional Pacin | 266 | 2029-11 () | recruiting | D3 |
 | NCT07943416 |  | AI-Assisted Management of Diabetes and Hypertension in Primary Care | 9245 | 2029-11-14 () | not yet recruiting | D6 |
 | NCT07939516 | IGNITION | Individualized Genotype-guided Antiplatelet Therapy in Patients With Acute Coronary Syndrome | 3120 | 2029-11-15 () | not yet recruiting | D1, D6, D8 |
+| NCT06008756 |  | Enlicitide Decanoate (MK-0616 Oral PCSK9 Inhibitor) Cardiovascular Outcomes Study (MK-0616-015) CORA | 14550 | 2029-11-29 () | active not recruiting | D6 |
 
