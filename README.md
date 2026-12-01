@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-11-30 08:56 (Europe/London), daily.
+- Last run: 2026-12-01 08:57 (Europe/London), daily.
 - Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 57308 (Tier A 117, Tier B 2153, Tier C 35663, Tier D 19375, untiered 0).
+- Records in the store: 57350 (Tier A 117, Tier B 2156, Tier C 35677, Tier D 19400, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-11-30 |
-| europepmc | ok | 2026-11-30 |
-| medrxiv | ok | 2026-11-30 |
-| crossref | ok | 2026-11-30 |
-| ctgov | ok | 2026-11-30 |
+| pubmed | ok | 2026-12-01 |
+| europepmc | ok | 2026-12-01 |
+| medrxiv | ok | 2026-12-01 |
+| crossref | ok | 2026-12-01 |
+| ctgov | ok | 2026-12-01 |
 
 Warnings:
 
@@ -54,10 +54,6 @@ Congresses:
 
 Randomised trials with at least 500 participants whose primary completion date falls in the period (registry dates, often estimated):
 
-- NCT05349955 GUARD: Effects and Safety of Diabetic GUideline Algorithm Implementation Performed by Primary Care Physicians in the ; N 5600; primary completion 2026-11-30 (type not stated); recruiting
-- NCT05635877 : Effects of Low-dose Esmolol on Myocardial Injury After Non-cardiac Surgery in Elderly Frail Patients; N 2000; primary completion 2026-11-30 (type not stated); recruiting
-- NCT06225453 : Individualized Versus Conventional Perioperative Blood Pressure Management; N 1896; primary completion 2026-11-30 (type not stated); active not recruiting
-- NCT06845826 CERMIT: Point-of-Care Troponin Testing in the Emergency Department; N 1552; primary completion 2026-11-30 (type not stated); active not recruiting
 - NCT03728049 WITAVI-REAL: Von Willebrand Factor Point-of-care Testing to Improve Minimally Invasive TAVI Outcomes; N 944; primary completion 2026-12 (type not stated); recruiting
 - NCT04229758 Restart tICrH: Restarting Anticoagulation After Traumatic Intracranial Hemorrhage; N 1100; primary completion 2026-12 (type not stated); not yet recruiting
 - NCT04433052 : Clinical Value and Cost-effectiveness of a Personalized Prevention Program (PPP) in Patients With High Risk St; N 12000; primary completion 2026-12 (type not stated); recruiting
@@ -115,7 +111,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W49](outputs/weekly/2026-W49.md)
 - Monthly: [2026-11](outputs/monthly/2026-11.md)
-- Daily: [2026-11-30](outputs/daily/2026/2026-11-30.md)
+- Daily: [2026-12-01](outputs/daily/2026/2026-12-01.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 

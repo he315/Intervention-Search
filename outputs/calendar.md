@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 30 November 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 1 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -29,9 +29,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
-| NCT05069558 | OCCLUFLEX | Comparing PFO Outcomes of the Occlutech Flex II PFO Occluder to Standard of Care PFO Occlusion | 450 | 2025-11-30 () | active not recruiting | D9 |
-| NCT06561867 |  | Ticagrelor Versus Cilostazol in Ischemic Stroke | 900 | 2025-11-30 () | unknown | D4, D6, D8 |
-| NCT06742567 | POTAMI | Apixaban Prophylaxis for Prevention of Left Ventricular Thrombus Following Anterior Myocardial Infar | 472 | 2025-11-30 () | recruiting | D6, D8 |
 | NCT02099123 | STAREE | A Clinical Trial of STAtin Therapy for Reducing Events in the Elderly (STAREE) | 9971 | 2025-12 () | active not recruiting | D1, D6 |
 | NCT03179774 | ERCAO | Endovascular Revascularization for Chronic Carotid Artery Occlusion Trial | 200 | 2025-12 () | recruiting | D6 |
 | NCT03629418 |  | Targeted Blood-pressure Management and Acute Kidney Injury After Coronary Artery Bypass Surgery | 612 | 2025-12 () | recruiting | D6 |
@@ -278,7 +275,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05765370 |  | LDL Cholesterol TARGETs in OLDer Patients (Age≥75 Years) With ASCVD (TARGET OLD) | 4200 | 2026-09-24 () | recruiting | D1, D6 |
 | NCT04045093 | David-MS | Dabigatran for Mitral Stenosis Atrial Fibrillation | 370 | 2026-09-30 () | active not recruiting | D6 |
 | NCT04381143 |  | ASPIrin in Reducing Events in Dialysis ( ASPIRED ) | 9082 | 2026-09-30 () | active not recruiting | D1, D6 |
-| NCT05182658 | EMPA-REPAIR | Empagliflozin in Hypertrophic Cardiomyopathy | 250 | 2026-09-30 () | active not recruiting | D3 |
 | NCT07202143 | MIRACLE-2 | Methylprednisolone for Stroke With Large Infarct Core and Post-stroke Lymphocytopenia | 200 | 2026-09-30 () | recruiting | D4 |
 | NCT07443982 | AMI-HOPE | Acute Myocardial Infarction - Allied Health-Oriented Patient-centered Digitally-Enabled Care | 1633 | 2026-09-30 () | active not recruiting | D6 |
 | NCT07648693 |  | Evaluation of the Safety and Effectiveness of CHORDS® Cerebral Protection System During TAVR: DUET T | 240 | 2026-09-30 () | recruiting | D3, D4 |
@@ -294,6 +290,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06455644 |  | Accuracy of LAA Occluder Size Selection: CT vs. DSA During Combined AF Ablation and LAA Occlusion | 238 | 2026-10 () | recruiting | D9 |
 | NCT06521905 |  | Clinical Trial on the Treatment of Stent Underexpansion Caused by Calcification Using Intravascular  | 222 | 2026-10-01 () | unknown | D1, D6 |
 | NCT06670781 |  | Standardized Goal-Directed vs. Self-Directed Valsalva Maneuver for the Assessment of Patent Foramen  | 488 | 2026-10 () | recruiting | D9 |
+| NCT05182658 | EMPA-REPAIR | Empagliflozin in Hypertrophic Cardiomyopathy | 234 | 2026-10-02 () | completed | D3 |
 | NCT05806346 |  | Goal-directed vs. Empirical Tranexamic Acid Administrationin Cardiovascular Surgery | 764 | 2026-10-10 () | completed | D2 |
 | NCT05764057 | DAPAPROTECTOR | DAPAgliflozine to Attenuate Cardiac RemOdeling afTEr aCuTe myOcardial Infarction | 450 | 2026-10-12 () | recruiting | D6 |
 | NCT04184635 | ANCHOR | Assessment of ECMO in Acute Myocardial Infarction Cardiogenic Shock | 400 | 2026-10-14 () | recruiting | D2, D6 |
@@ -827,7 +824,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05699005 | ICONE | Individualized or Conventional Transfusion Strategies During Peripheral VA-ECMO | 236 | 2028-03-18 () | recruiting | D2, D6 |
 | NCT05486884 | METAPHORE | Mean Arterial Pressure After Out-of-hospital Cardiac Arrest | 1380 | 2028-03-28 () | recruiting | D4 |
 | NCT06856772 | STATIN-C3 | Randomized Comparison of Morning Versus Bedtime Administration of Statins: A Cardiovascular Circadia | 42000 | 2028-03-28 () | not yet recruiting | D1, D6 |
-| NCT07851194 | MELODY | Music Intervention to Reduce Anxiety and Prevent Delirium in Older Adults Undergoing Cardiac Surgery | 256 | 2028-03-28 () | not yet recruiting | D6 |
+| NCT07851194 | MELODY | Music Intervention to Reduce Anxiety and Prevent Delirium in Older Adults Undergoing Cardiac Surgery | 256 | 2028-03-28 () | recruiting | D6 |
 | NCT06279000 | COLCAT | Colchicine in Patients at Cardiac Risk Undergoing Major Non-Cardiac Surgery | 880 | 2028-03-30 () | recruiting | D1, D6, D7 |
 | NCT04982419 | RICH | Remote Ischemic Preconditioning for Renal and Cardiac Protection in Congestive Heart Failure (RICH)  | 240 | 2028-03-31 () | recruiting | D1, D6 |
 | NCT05412862 | PEACE-V | Positive Emotions Following Acute Cardiac Events | 280 | 2028-03-31 () | recruiting | D1, D6 |
@@ -882,7 +879,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06898086 | PURETAVI | Transfemoral TAVI With or Without Coronary Angiogram in Patients With Severe Aortic Stenosis (PURE T | 620 | 2028-05-31 () | enrolling by invitation | D3, D6 |
 | NCT07523750 | PERSIGMA RCT | A Study of VARIPULSE Pulsed Field Ablation (PFA) Catheter and FARAWAVE PFA Catheter in the Treatment | 566 | 2028-05-31 () | recruiting | D6 |
 | NCT07827287 | Eight-CLOVER | Utility of the Perclose ProGlide™ Suture-Mediated Closure Device After Cardiologic Procedures Via th | 200 | 2028-05-31 () | enrolling by invitation | D9 |
-| NCT04240366 | LALA-LAND-AF | Additional Left Atrial Appendage Isolation During Balloon Ablation for Persistent or Long-standing P | 350 | 2028-06 () | recruiting | D9 |
+| NCT04240366 | LALA-LAND-AF | Additional Left Atrial Appendage Isolation During Balloon Ablation for Persistent or Long-standing P | 350 | 2028-06 () | active not recruiting | D9 |
 | NCT04843072 | BASELINE | Balloon vs. Self Expanding Transcatheter Valve for Degenerated Bioprosthesis | 600 | 2028-06-01 () | recruiting | D3 |
 | NCT05147792 |  | The CONFORM Pivotal Trial | 1600 | 2028-06 () | suspended | D9 |
 | NCT05701358 | COMPLETE-2 | Physiology-guided vs Angiography-guided Non-culprit Lesion Complete Revascularization for Acute MI & | 5100 | 2028-06 () | active not recruiting | D1, D6 |
@@ -1082,6 +1079,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07830277 | DRBEYOND2 | Drug-Coated Balloon vs Aggressive Medical Management for High-Risk Symptomatic Intracranial Atherosc | 570 | 2028-12-31 () | not yet recruiting | D1, D4, D6, D8 |
 | NCT07920133 |  | Hs-CRP-Guided Colchicine Treatment Targets in Very-High-Risk Patients With Coronary Artery Disease A | 1768 | 2028-12-31 () | not yet recruiting | D1, D6 |
 | NCT07938528 | STENTLESS II | Strategy of Intracoronary Imaging Guided Drug-Coated Balloon Therapy for De Novo Lesions in Large Co | 2570 | 2028-12-31 () | not yet recruiting | D1, D6 |
+| NCT07963865 |  | Clinical Study on Tanhuo Decoction in the Treatment of Acute Myocardial Infarction | 314 | 2028-12-31 () | not yet recruiting | D1, D6, D8 |
 
 ### 2029 Q1
 
@@ -1168,7 +1166,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07366723 | INTEGRATE | The Role of cardIac magNeTic rEsonance in surGical Decision Making in Patients With Severe pRimAry m | 260 | 2029-06-01 () | active not recruiting | D4, D5, D6 |
 | NCT07445737 | MAMI | Use of the Methoxyflurane as Pain-killer in the Prehospital Management of Acute Myocardial Infarctio | 700 | 2029-06 () | not yet recruiting | D6 |
 | NCT07485283 | DAN-ZOSTER | Recombinant Herpes Zoster Vaccine for Prevention of Cardiovascular Events and Dementia | 168460 | 2029-06 () | active not recruiting | D1, D6 |
-| NCT07506291 | HOME-PE2 | HOME-PE2 : Home Treatment Versus Hospitalization in Patients With Acute Pulmonary Embolism, no Clini | 568 | 2029-06 () | not yet recruiting | D7 |
 | NCT07511257 | OVER-TIME II | Multicenter Trial of Antithrombotic Strategies in Acute Coronary Syndrome With Coronary Artery Ectas | 326 | 2029-06 () | recruiting | D1, D6, D8 |
 | NCT07516444 | TRIVITA | VDyne TriNova Transcatheter Tricuspid Valve Replacement Study to Evaluate Safety and Clinical Effica | 520 | 2029-06 () | recruiting | D5, D6 |
 | NCT07709208 | MARCER | Mitral Valve Edge-to-Edge Repair in Patients With Exercise-Induced Severe Mitral Regurgitation | 246 | 2029-06 () | recruiting | D4, D6 |
@@ -1251,4 +1248,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07943416 |  | AI-Assisted Management of Diabetes and Hypertension in Primary Care | 9245 | 2029-11-14 () | not yet recruiting | D6 |
 | NCT07939516 | IGNITION | Individualized Genotype-guided Antiplatelet Therapy in Patients With Acute Coronary Syndrome | 3120 | 2029-11-15 () | not yet recruiting | D1, D6, D8 |
 | NCT06008756 |  | Enlicitide Decanoate (MK-0616 Oral PCSK9 Inhibitor) Cardiovascular Outcomes Study (MK-0616-015) CORA | 14550 | 2029-11-29 () | active not recruiting | D6 |
+| NCT06276374 |  | Highest Efficacy of Dual Antiplatelet Therapy After Carotid Artery Stenting in High Bleeding Risk Pa | 1556 | 2029-11-30 () | recruiting | D1, D6, D8 |
+| NCT07895719 | IRON-TAVI | Exercise and Diet Supplements for Older Patients Undergoing TAVI: the IRON-TAVI Trial | 450 | 2029-11-30 () | recruiting | D3, D6 |
 
