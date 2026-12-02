@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-01 08:57 (Europe/London), daily.
+- Last run: 2026-12-02 08:56 (Europe/London), daily.
 - Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 57350 (Tier A 117, Tier B 2156, Tier C 35677, Tier D 19400, untiered 0).
+- Records in the store: 57415 (Tier A 117, Tier B 2159, Tier C 35706, Tier D 19433, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-01 |
-| europepmc | ok | 2026-12-01 |
-| medrxiv | ok | 2026-12-01 |
-| crossref | ok | 2026-12-01 |
-| ctgov | ok | 2026-12-01 |
+| pubmed | ok | 2026-12-02 |
+| europepmc | ok | 2026-12-02 |
+| medrxiv | ok | 2026-12-02 |
+| crossref | ok | 2026-12-02 |
+| ctgov | ok | 2026-12-02 |
 
 Warnings:
 
@@ -44,7 +44,6 @@ By domain: D1 6, D2 7, D3 5, D4 5, D5 3, D6 6, D7 5, D8 6, D9 5.
 ## Tier A in the past seven days
 
 - [Transcatheter Edge-to-Edge Repair for Severe Isolated Tricuspid Regurgitation After Extended Follow-Up: The TRI-FR Randomized Clinical Trial.](https://pubmed.ncbi.nlm.nih.gov/43074159/) (Circulation)
-- [Transcatheter Edge-to-Edge Repair for Severe Isolated Tricuspid Regurgitation After Extended Follow-Up: The TRI-FR Randomized Clinical Trial](https://doi.org/10.1161/circulationaha.126.080397) (Circulation)
 
 ## Next eight weeks
 
@@ -54,22 +53,6 @@ Congresses:
 
 Randomised trials with at least 500 participants whose primary completion date falls in the period (registry dates, often estimated):
 
-- NCT03728049 WITAVI-REAL: Von Willebrand Factor Point-of-care Testing to Improve Minimally Invasive TAVI Outcomes; N 944; primary completion 2026-12 (type not stated); recruiting
-- NCT04229758 Restart tICrH: Restarting Anticoagulation After Traumatic Intracranial Hemorrhage; N 1100; primary completion 2026-12 (type not stated); not yet recruiting
-- NCT04433052 : Clinical Value and Cost-effectiveness of a Personalized Prevention Program (PPP) in Patients With High Risk St; N 12000; primary completion 2026-12 (type not stated); recruiting
-- NCT04701242 EzAMI: Ezetimibe Utilization Early After Acute Myocardial Infarction, "EzAMI Trial"; N 500; primary completion 2026-12 (type not stated); recruiting
-- NCT04709900 DYNAMITE: CT Stress Myocardial Perfusion, Fractional Flow Reserve and Angiography in Patients With Stable Chest Pain Syn; N 2000; primary completion 2026-12 (type not stated); recruiting
-- NCT05015660 : Conduction System Pacing With Left Bundle Branch Pacing as Compared to Standard Right Ventricular Pacing; N 1300; primary completion 2026-12-01 (type not stated); recruiting
-- NCT05105321 CDPP: Cardiovascular Diseases and Diabetes Prevention Programme in Metabolic Syndrome (CDPP); N 5200; primary completion 2026-12 (type not stated); not yet recruiting
-- NCT05325034 GOAL-ASIA: Guideline Oriented Approach To Lipid Lowering In Asia-Pacific; N 2000; primary completion 2026-12 (type not stated); recruiting
-- NCT05638867 : NOAC Therapy Guided by PARIS Risk Score and D-dimer in Patients With ACS After PCI; N 3944; primary completion 2026-12 (type not stated); recruiting
-- NCT05967663 : Fractional Flow Reserve Guided Immediate Versus Staged Complete Myocardial Revascularization in Patients With ; N 840; primary completion 2026-12 (type not stated); recruiting
-- NCT06033014 PM Heart: Clinical Implementation of a Novel Decision Support Tool in Patients With Ischemic Heart Disease; N 8000; primary completion 2026-12 (type not stated); recruiting
-- NCT06689839 SHIELD: Trial of the F2 Filter and Delivery System for Embolic Protection During TAVR; N 500; primary completion 2026-12 (type not stated); recruiting
-- NCT06756945 LEAST: Low-dose Evaluation of Aspirin After STEMI Patients With PCI: A Multicenter, Double-blind, Randomized Controll; N 3612; primary completion 2026-12 (type not stated); not yet recruiting
-- NCT07181356 L-RICP-AMI: Effects of Long-term Remote Ischemic Preconditioning on Clinical Outcome in Patients With Acute Myocardial Inf; N 2146; primary completion 2026-12-01 (type not stated); recruiting
-- NCT07381803 : The Impact of Fexofenadine Hydrochloride on the Prognosis of Patients Post-Acute Myocardial Infarction; N 2804; primary completion 2026-12 (type not stated); recruiting
-- NCT07465692 : Long-term Results of Rehabilitation of Patients With Myocardial Infarction After Coronary Artery Stenting. The; N 1046; primary completion 2026-12 (type not stated); active not recruiting
 - NCT05757869 LIBREXIA-AF: A Study of Milvexian Versus Apixaban in Participants With Atrial Fibrillation; N 20284; primary completion 2026-12-08 (type not stated); active not recruiting
 - NCT05457582 SHAWN: PCSK 9 Inhibitor Added to High-Intensity Statin Therapy to Prevent Cardiovascular Events in Patients With ACS ; N 1212; primary completion 2026-12-30 (type not stated); active not recruiting
 - NCT06577519 : Efficacy and Safety Study of Vicagrel in Patients With Acute Coronary Syndrome (ACS) Undergoing Percutaneous C; N 1000; primary completion 2026-12-30 (type not stated); recruiting
@@ -111,7 +94,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W49](outputs/weekly/2026-W49.md)
 - Monthly: [2026-11](outputs/monthly/2026-11.md)
-- Daily: [2026-12-01](outputs/daily/2026/2026-12-01.md)
+- Daily: [2026-12-02](outputs/daily/2026/2026-12-02.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
