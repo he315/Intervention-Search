@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-02 08:56 (Europe/London), daily.
+- Last run: 2026-12-03 08:57 (Europe/London), daily.
 - Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 57415 (Tier A 117, Tier B 2159, Tier C 35706, Tier D 19433, untiered 0).
+- Records in the store: 57489 (Tier A 117, Tier B 2162, Tier C 35730, Tier D 19480, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-02 |
-| europepmc | ok | 2026-12-02 |
-| medrxiv | ok | 2026-12-02 |
-| crossref | ok | 2026-12-02 |
-| ctgov | ok | 2026-12-02 |
+| pubmed | ok | 2026-12-03 |
+| europepmc | ok | 2026-12-03 |
+| medrxiv | ok | 2026-12-03 |
+| crossref | ok | 2026-12-03 |
+| ctgov | ok | 2026-12-03 |
 
 Warnings:
 
@@ -43,7 +43,7 @@ By domain: D1 6, D2 7, D3 5, D4 5, D5 3, D6 6, D7 5, D8 6, D9 5.
 
 ## Tier A in the past seven days
 
-- [Transcatheter Edge-to-Edge Repair for Severe Isolated Tricuspid Regurgitation After Extended Follow-Up: The TRI-FR Randomized Clinical Trial.](https://pubmed.ncbi.nlm.nih.gov/43074159/) (Circulation)
+None.
 
 ## Next eight weeks
 
@@ -94,7 +94,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W49](outputs/weekly/2026-W49.md)
 - Monthly: [2026-11](outputs/monthly/2026-11.md)
-- Daily: [2026-12-02](outputs/daily/2026/2026-12-02.md)
+- Daily: [2026-12-03](outputs/daily/2026/2026-12-03.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 

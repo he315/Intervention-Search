@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 2 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 3 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -29,7 +29,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
-| NCT05257824 |  | Optimal Duration of Dual Antiplatelet Therapy After Stent-assisted Coiling | 528 | 2025-12-02 () | completed | D6, D8 |
 | NCT05003817 | CHIP-BCIS3 | Controlled Trial of High-risk Coronary Intervention With Percutaneous Left Ventricular Unloading | 300 | 2025-12-03 () | active not recruiting | D1, D2, D6, D7 |
 | NCT04482062 |  | TRISCEND II Pivotal Trial | 864 | 2025-12-05 () | active not recruiting | D5 |
 | NCT07399379 | RACAR | Augmented Reality as Discharge Information for Hospitalized Cardiology Patients | 303 | 2025-12-16 () | completed | D6 |
@@ -534,7 +533,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05283356 | REAC-TAVI2 | Single Antiplatelet Treatment With Ticagrelor or Aspirin After Transcatheter Aortic Valve Implantati | 1206 | 2027-06-30 () | recruiting | D3, D6, D8 |
 | NCT05444452 |  | GENOSS Coronary Stent Clinical Trial | 850 | 2027-06-30 () | recruiting | D1, D6 |
 | NCT06472908 |  | Efficacy and Safety of Colchicine After PCI | 8862 | 2027-06-30 () | active not recruiting | D1, D6 |
-| NCT06672081 | CATCH-PE II | Early Catheter-directed Treatment of High Risk Pulmonary Embolism | 210 | 2027-06-30 () | recruiting | D2, D9 |
 | NCT06853535 | PATH STROKE C | Precision Antiplatelet Therapy Guided by Platelet Aggregation Function in Patients With Acute Ischem | 5138 | 2027-06-30 () | recruiting | D4, D6, D8 |
 | NCT06885268 | HYP-NOR | Noradrenaline Versus Standard Blood Pressure Management for Perioperative Hypotension in Non-cardiac | 750 | 2027-06-30 () | recruiting | D6, D7 |
 | NCT07103733 |  | PRIMARY Ancillary Substudy | 250 | 2027-06-30 () | active not recruiting | D4 |
@@ -689,7 +687,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06952387 | PREMIUM | PeRsonalized Blood prEssure Management on Postoperative Complications and Mortality in hIgh-risk Pat | 1624 | 2027-12 () | recruiting | D6, D7 |
 | NCT06955260 | EMPA-HEART-3 | SGLT2 Inhibition With Empagliflozin in Fontan Circulatory Failure | 410 | 2027-12 () | recruiting | D2, D3 |
 | NCT07080684 | STELAR | Short-Term Dual Antiplatelet Therapy With Early Transi-tion to Low-dose Antiplatelet Monotherapy Usi | 1000 | 2027-12 () | not yet recruiting | D1, D4, D6, D8 |
-| NCT07194265 | PARADIGM | A Clinical Trial Assessing the Safety and Effectiveness of the DurAVR® THV System | 1650 | 2027-12 () | recruiting | D3 |
 | NCT07359807 | MAGICAL SFA | A Study Comparing the MAGICTouch™ Sirolimus-coated Balloon With a Paclitaxel-coated Balloon for Trea | 478 | 2027-12 () | not yet recruiting | D1 |
 | NCT07469371 | CLEAR-AS | CLEAR-AS: CT-FFR-Guided Revascularization in Patients With Severe Aortic Stenosis | 300 | 2027-12-01 () | recruiting | D1, D3, D6 |
 | NCT07813416 |  | The mHTX APP Program | 200 | 2027-12-01 () | enrolling by invitation | D1, D6 |
@@ -724,6 +721,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05955365 | MATRIX-2 | Monotherapy With P2Y12 Inhibitors in Patients With Atrial fIbrillation Undergoing Drug-eluting Stent | 3010 | 2027-12-31 () | recruiting | D1, D6, D8 |
 | NCT06322953 | RESTARTtlCrH | Timing to Restart Direct Oral Anticoagulants After Traumatic Intracranial Haemorrhage | 1084 | 2027-12-31 () | recruiting | D4, D6, D8 |
 | NCT06374277 | MedAAAction | Pharmacy-led Transitions of Care Intervention to Improve Medication Adherence | 388 | 2027-12-31 () | recruiting | D6 |
+| NCT06672081 | CATCH-PE II | Early Catheter-directed Treatment of High Risk Pulmonary Embolism | 210 | 2027-12-31 () | recruiting | D2, D9 |
 | NCT06708000 | PERMI | Personalized Evaluation of Susptected Myocardial Ischemia | 2000 | 2027-12-31 () | enrolling by invitation | D1, D6 |
 | NCT06738992 |  | Safety and Effectiveness of Early Aspirin Administration After Mitral Valve Repair | 384 | 2027-12-31 () | recruiting | D6, D8 |
 | NCT06954714 | LARGER-DCB | Late-lumen Changes After Drug-Coated Balloon Angioplasty Versus Drug-Eluting Stents in De Novo Coron | 256 | 2027-12-31 () | recruiting | D1, D6 |
@@ -747,6 +745,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07787364 |  | Intraoperative Targeted Versus Liberal Blood Pressure Management in Patients Undergoing Off-pump Cor | 416 | 2027-12-31 () | not yet recruiting | D2 |
 | NCT07820410 | PAST-HFrEF | Atrial Shunt for the Treatment of Heart Failure With Reduced Ejection Fraction | 208 | 2027-12-31 () | recruiting | D4, D5, D9 |
 | NCT07917234 | MAGIC | Computational μFR-Guided Versus Angiographic Guidance in Drug-Coated Balloon Angioplasty | 250 | 2027-12-31 () | recruiting | D1, D6 |
+| NCT07969598 | ACHIEVE-CT | Rivaroxaban vs. Aspirin for Subclinical Leaflet Thrombosis After Transcatheter Aortic Valve Replacem | 230 | 2027-12-31 () | not yet recruiting | D3, D6, D8 |
 
 ### 2028 Q1
 
@@ -851,6 +850,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06822322 | EBC DCB | The European Bifurcation Club Randomized Trial of Stepwise Provisional Stenting Versus Drug Coated B | 750 | 2028-05 () | not yet recruiting | D1, D6 |
 | NCT07083765 | RADAR | Renal Artery Denervation Assessment Without Antihypertensive Medication Regimen (RADAR) | 202 | 2028-05 () | not yet recruiting | D9 |
 | NCT07276711 |  | CAPTURE-2: Controlled Arterial Protection to Ultimately Remove Embolic Material | 663 | 2028-05 () | recruiting | D3 |
+| NCT07968272 | COVER-SHOCK | CorVad COVER-SHOCK Study | 288 | 2028-05-01 () | not yet recruiting | D2, D6 |
 | NCT06991257 |  | A Study to Learn About the Study Medicine Called PF-07328948 in Adults With Heart Failure (BRANCH-HF | 620 | 2028-05-08 () | recruiting | D6 |
 | NCT07617259 | US-DRASTIC | UltraSound Guided Distal Radial Artery vS Conventional Transradial Access for Interventional Coronar | 1400 | 2028-05-12 () | recruiting | D1 |
 | NCT07592312 | CT-PROVE | Computed Tomography Angiography Based Procedural Planning in PeRcutaneOus Coronary InterVEntion | 200 | 2028-05-20 () | not yet recruiting | D1, D2, D6 |
@@ -993,7 +993,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT04104854 |  | Safety and Efficacy of DCB Therapy for de Novo Lesions Under the Guidance of QFR in CHD Patients (UN | 220 | 2028-12-01 () | not yet recruiting | D1, D6 |
 | NCT04119986 |  | Safety and Efficacy of DCB Therapy for ISR Under the Guidance of QFR (UNIQUE-DCB-II Study ) | 220 | 2028-12-01 () | not yet recruiting | D1, D6 |
 | NCT04666454 |  | BROKEN-SWEDEHEART- Optimized Pharmacological Treatment for Broken Heart (Takotsubo) Syndrome. | 1000 | 2028-12 () | recruiting | D6 |
-| NCT04755413 |  | The Precision CAD Trial | 276 | 2028-12 () | active not recruiting | D6 |
 | NCT05262803 | Dan-DAPT | Reduced Antithrombotic Strategy for High Bleeding Risk Patients With Myocardial Infarction | 2808 | 2028-12 () | recruiting | D1, D6, D8 |
 | NCT05367037 | PhysioVP-AF | Physiological Ventricular Pacing Vs Managed Ventricular Pacing for Persistent AF Prevention in Prolo | 640 | 2028-12 () | recruiting | D4 |
 | NCT05599061 | VULNERABLE | Treatment of Functionally Non-significant Vulnerable Plaques in Patients With Multivessel ST-elevati | 609 | 2028-12-01 () | active not recruiting | D1, D6 |
@@ -1129,6 +1128,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07579169 | DOSE-PCI | Comparison of Operator Radiation Exposure During Percutaneous Coronary Intervention Between Left Dis | 748 | 2029-04-21 () | recruiting | D1 |
 | NCT07803679 |  | A Trial Assessing the Effectiveness of Evolocumab in Reducing the Plaque Burden in Participants With | 308 | 2029-04-30 () | not yet recruiting | D1 |
 | NCT06203860 | ProtecT-2-D | The Cardio-Metabolic Clinic | 1600 | 2029-05-01 () | recruiting | D1, D2, D6 |
+| NCT07194265 | PARADIGM | A Clinical Trial Assessing the Safety and Effectiveness of the DurAVR® THV System | 1650 | 2029-05 () | recruiting | D3 |
 | NCT07314138 | MICRA-HYBRID | Multivessel Minimally Invasive Coronary Bypass Grafting as HYBRID Revascularization Versus Conventio | 250 | 2029-05-01 () | recruiting | D1, D6 |
 | NCT07541014 |  | TeleheartCR vs. Clinic-Based Cardiac Rehabilitation After Acute Coronary Syndrome | 250 | 2029-05 () | recruiting | D6 |
 | NCT07642427 | aSAH-ASA | Early Prophylactic Aspirin for Aneurysmal Subarachnoid Hemorrhage | 388 | 2029-05 () | not yet recruiting | D4 |
@@ -1206,7 +1206,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06642623 | ENVELOP | A Prospective Trial of Enavogliflozin to Evaluate Cardio-renal Outcome in Type 2 Diabetes Mellitus P | 2862 | 2029-09-30 () | recruiting | D6 |
 | NCT07622394 | CORE-CTRCD | Structured Cardio-Oncology Rehabilitation for Cardiovascular Outcomes in Cancer Survivors | 800 | 2029-09-30 () | not yet recruiting | D6 |
 | NCT07711366 | INTEGRATE-RX | INTEGRATE-RX: Integrating Clinical Pharmacists in HIV Care to Mitigate Last-Mile Challenges and Redu | 450 | 2029-09-30 () | not yet recruiting | D6 |
-| NCT07730840 |  | Zastaprazan for the prEvention of Upper GI Bleeding in Ischemic Stroke | 984 | 2029-09-30 () | not yet recruiting | D6, D8 |
+| NCT07730840 |  | Zastaprazan for the prEvention of Upper GI Bleeding in Ischemic Stroke | 984 | 2029-09-30 () | recruiting | D6, D8 |
 | NCT07815106 | OPTION-DCB | OPtimization of Antiplatelet Therapy After the intervenTION of de Novo Coronary Artery Lesions With  | 2122 | 2029-09-30 () | not yet recruiting | D1, D6, D8 |
 | NCT07849777 | EATAF | Early Anticoagulation Therapy After Endovascular Treatment for Acute Ischemic Stroke With Atrial Fib | 474 | 2029-09-30 () | not yet recruiting | D4, D6, D8 |
 | NCT07957378 | SSW-DCB | Slow Up, Slow Down, and Wait Balloon Inflation Before Planned Drug-Coated Balloon Treatment in Patie | 718 | 2029-09-30 () | not yet recruiting | D1, D6 |
@@ -1230,6 +1230,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06008756 |  | Enlicitide Decanoate (MK-0616 Oral PCSK9 Inhibitor) Cardiovascular Outcomes Study (MK-0616-015) CORA | 14550 | 2029-11-29 () | active not recruiting | D6 |
 | NCT06276374 |  | Highest Efficacy of Dual Antiplatelet Therapy After Carotid Artery Stenting in High Bleeding Risk Pa | 1556 | 2029-11-30 () | recruiting | D1, D6, D8 |
 | NCT07895719 | IRON-TAVI | Exercise and Diet Supplements for Older Patients Undergoing TAVI: the IRON-TAVI Trial | 450 | 2029-11-30 () | recruiting | D3, D6 |
+| NCT07969325 |  | Ongericimab Injection Intensive Lipid-lowering Combined With Standardized Lifestyle Management in Dy | 5000 | 2029-11-30 () | recruiting | D6 |
 | NCT04774159 | LEADER-PAD | Low Dose ColchicinE in pAtients With Peripheral Artery DiseasE to Address Residual Vascular Risk | 6150 | 2029-12 () | recruiting | D6, D7 |
 | NCT05732701 | TAILOR-DAPT | Algorithm-based Tailoring of Dual Antiplatelet Therapy to Improve Outcomes Following Percutaneous Co | 2788 | 2029-12 () | recruiting | D1, D6, D8 |
 | NCT06437600 | MAGIC | Immediate Angioplasty For Acute Ischemic Stroke With Severe Intracranial Atherosclerotic Stenosis | 412 | 2029-12 () | recruiting | D4 |
