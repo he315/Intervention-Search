@@ -29,3 +29,4 @@ preflight 2026-11-30: existing system (resume mode); PubMed, Europe PMC, Crossre
 preflight 2026-12-01: existing system (resume mode); PubMed, Europe PMC, Crossref, ClinicalTrials.gov, medRxiv and OpenAlex all reachable (HTTP 200 on probe). CONTACT_EMAIL not set.
 preflight 2026-12-02: existing system (resume mode); PubMed, Europe PMC, ClinicalTrials.gov, medRxiv and OpenAlex returned HTTP 200 on probe; Crossref returned HTTP 429 (rate limit, host reachable) on the first probe. CONTACT_EMAIL not set.
 preflight 2026-12-03: existing system (resume mode); PubMed, Crossref, ClinicalTrials.gov, medRxiv and OpenAlex returned HTTP 200 on probe; Europe PMC timed out on the first probe and returned 200 on retry. CONTACT_EMAIL not set.
+preflight 2026-12-04: existing system (resume mode); PubMed, Europe PMC, Crossref, ClinicalTrials.gov, medRxiv and OpenAlex all reachable (HTTP 200 on probe). CONTACT_EMAIL not set.
