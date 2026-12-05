@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 4 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 5 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -758,7 +758,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05976685 | ELAPSE | Early Closure of Left Atrial Appendage for Patients With Atrial Fibrillation and Ischemic Stroke Des | 482 | 2028-01-01 () | recruiting | D9 |
 | NCT05997693 | ODIN | One-Month DAPT in CABG Patients | 750 | 2028-01 () | recruiting | D1, D6, D8 |
 | NCT06396858 | ARCHIMEDES | Anti-inflammatory and Anti-thrombotic Therapy With colcHicine and Low Dose Rivaroxaban for Major Adv | 4500 | 2028-01 () | not yet recruiting | D6, D8 |
-| NCT06626126 | ApoB-guidedLLT | Efficacy of Lipid-Lowering Therapy Based on Apolipoprotein B Versus LDL-Cholesterol Levels in Patien | 1448 | 2028-01-01 () | not yet recruiting | D1, D6 |
 | NCT06820970 | CRCMF | CRIC Combined With MFT for Cardiovascular Adverse Events in Patients With Incomplete Revascularizati | 2000 | 2028-01-01 () | recruiting | D6 |
 | NCT06832644 | CVRISK-IT | Novel Risk Prediction Approaches for the Primary Prevention of Cardiovascular Diseases in Italy: the | 30000 | 2028-01-01 () | recruiting | D6 |
 | NCT06890312 | HERA-PCI | Timing of Anticoagulant Administration During Radial Access Percutaneous Coronary Intervention: the  | 550 | 2028-01 () | recruiting | D1, D6, D8 |
@@ -904,7 +903,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06842147 | GEMINI | Effectiveness of Artificial IntelliGence-Driven Single-LEad Long-TerM Electrocardiograms MonItoring  | 15360 | 2028-07-30 () | recruiting | D6, D8 |
 | NCT07317804 | ECHO-TAVR | Echo-Guided vs Fluoroscopy-Guided Transcatheter Aortic Valve Replacement in Patients With Aortic Ste | 212 | 2028-07-30 () | not yet recruiting | D3 |
 | NCT05618353 | POPCORN | The Peri-OPerative COlchicine to Reduce Negative Events (POPCORN) Trial | 700 | 2028-07-31 () | recruiting | D1, D6, D7 |
-| NCT05943821 | ALL-VASCOR | The Effect of Allopurinol on the Risk of Cardiovascular Events in Patients with Cardiovascular Risk | 1116 | 2028-07-31 () | recruiting | D6 |
+| NCT05943821 | ALL-VASCOR | The Effect of Allopurinol on the Risk of Cardiovascular Events in Patients With Cardiovascular Risk | 1116 | 2028-07-31 () | active not recruiting | D6 |
 | NCT06002932 | PROVISIONDEB | Comparison of PROVISIONal 1-stent Strategy with DEB Versus Planned 2-stent Strategy in Coronary Bifu | 750 | 2028-07-31 () | recruiting | D1, D6 |
 | NCT06908473 | TORCH-met | Tongmai Jiangtang Capsule for Cardiovascular Clinical Outcomes in High-Risk Metabolic Syndrome Patie | 530 | 2028-07-31 () | enrolling by invitation | D1, D6 |
 | NCT07176754 |  | TNF-α Antagonists Mitigate Systemic Inflammatory Response After Cardiac Arrest. | 208 | 2028-07-31 () | active not recruiting | D4, D7 |
@@ -1123,7 +1122,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07567625 |  | Non-stenting Treatment Strategy for Acute Myocardial Infarction With Non-severe Stenosis(EROSION IV) | 2000 | 2029-04 () | recruiting | D1, D6, D8 |
 | NCT07569640 |  | HFrEF Polypill in Sri Lanka RCT | 1672 | 2029-04 () | recruiting | D6 |
 | NCT07661862 |  | PERCEIVE-Outreach: A Scalable, Risk-Based Model for Managing Persistent Cardiovascular Impact in Lon | 577 | 2029-04-01 () | recruiting | D5, D6 |
-| NCT07841132 | CEST-PROTECT | CEST-PROTECT: Proximal Flow Control With a Balloon Guide Catheter Plus Distal Embolic Protection: a  | 500 | 2029-04 () | not yet recruiting | D4 |
+| NCT07841132 | CEST-PROTECT | CEST-PROTECT: Proximal Flow Control With a Balloon Guide Catheter Plus Distal Embolic Protection: a  | 500 | 2029-04 () | recruiting | D4 |
 | NCT05335928 | ATRIUM | Abatacept in Immune Checkpoint Inhibitor Myocarditis | 390 | 2029-04-09 () | recruiting | D2 |
 | NCT05739383 |  | A Study of Inclisiran to Prevent Cardiovascular Events in High-risk Primary Prevention Patients. | 14012 | 2029-04-16 () | active not recruiting | D1, D6 |
 | NCT07579169 | DOSE-PCI | Comparison of Operator Radiation Exposure During Percutaneous Coronary Intervention Between Left Dis | 748 | 2029-04-21 () | recruiting | D1 |
@@ -1190,6 +1189,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06821711 | REC-SAFETARGET | Optimal LDL-C Target in High-risk Patients After PCI | 12000 | 2029-08-15 () | not yet recruiting | D1, D6 |
 | NCT07318610 | ROXI-PALISADE | Reducing Adverse Vascular Outcomes With Factor XI Inhibition in Adult Participants With Peripheral A | 7050 | 2029-08-18 () | recruiting | D6, D8 |
 | NCT06560047 | DanAblate-HF | Danish Evaluation of Early Catheter Ablation for Atrial Fibrillation in Patients With Heart Failure | 1616 | 2029-08-31 () | recruiting | D6 |
+| NCT06626126 | ApoB-LLT | Apolipoprotein B- Versus LDL-Cholesterol-Guided Lipid-Lowering Therapy After Percutaneous Coronary I | 1448 | 2029-08-31 () | not yet recruiting | D1, D6 |
 | NCT06648720 | SHORTDAPT-IVUS | Efficacy and Safety of Shortening Dual Antiplatelet Therapy Duration With IVUS Guidance in PCI Patie | 3566 | 2029-08-31 () | recruiting | D1, D6, D8 |
 | NCT06767774 |  | Comparison of Pitavastatin Plus Ezetimibe Versus High-Intensity Statin Therapy on Risk of New-Onset  | 2000 | 2029-08-31 () | recruiting | D6 |
 | NCT07786961 | MUSICOR | Music Medicine in Coronary Interventional Cardiology Procedures | 208 | 2029-08-31 () | not yet recruiting | D1, D6 |

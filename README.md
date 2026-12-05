@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-04 08:57 (Europe/London), daily.
+- Last run: 2026-12-05 08:57 (Europe/London), daily.
 - Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 57568 (Tier A 117, Tier B 2165, Tier C 35757, Tier D 19529, untiered 0).
+- Records in the store: 57635 (Tier A 117, Tier B 2169, Tier C 35775, Tier D 19574, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-04 |
-| europepmc | ok | 2026-12-04 |
-| medrxiv | ok | 2026-12-04 |
-| crossref | ok | 2026-12-04 |
-| ctgov | ok | 2026-12-04 |
+| pubmed | ok | 2026-12-05 |
+| europepmc | ok | 2026-12-05 |
+| medrxiv | ok | 2026-12-05 |
+| crossref | ok | 2026-12-05 |
+| ctgov | ok | 2026-12-05 |
 
 Warnings:
 
@@ -90,12 +90,14 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT04755387 : Ticagrelor De-escalation Strategy in AMI Patients; N 2312; primary completion 2027-01-15 (type not stated); recruiting
 - NCT05932472 ASPIRIN-C3: Randomized Comparison of Morning Versus Bedtime Administration of Aspirin: A Cardiovascular Circadian Chronoth; N 32706; primary completion 2027-01-15 (type not stated); recruiting
 - NCT06118281 ARTEMIS: ARTEMIS - A Research Study to Look at How Ziltivekimab Works Compared to Placebo in People With a Heart Attack; N 8350; primary completion 2027-01-29 (type not stated); active not recruiting
+- NCT04936607 NEPTUNE: ImproviNg rEnal Outcomes Following Coronary angiograPhy and/or percuTaneoUs coroNary intErventions; N 1158; primary completion 2027-01-30 (type not stated); recruiting
+- NCT06254755 : Comparison Study Between Suction Aspiration and Combination Technique in Acute Cerebral Infarction; N 1132; primary completion 2027-01-30 (type not stated); enrolling by invitation
 
 ## Latest reports
 
 - Weekly: [2026-W49](outputs/weekly/2026-W49.md)
 - Monthly: [2026-11](outputs/monthly/2026-11.md)
-- Daily: [2026-12-04](outputs/daily/2026/2026-12-04.md)
+- Daily: [2026-12-05](outputs/daily/2026/2026-12-05.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
