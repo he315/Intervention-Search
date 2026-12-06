@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 5 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 6 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -28,7 +28,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
-| NCT04482062 |  | TRISCEND II Pivotal Trial | 864 | 2025-12-05 () | active not recruiting | D5 |
 | NCT07399379 | RACAR | Augmented Reality as Discharge Information for Hospitalized Cardiology Patients | 303 | 2025-12-16 () | completed | D6 |
 | NCT07572422 | TIRE | Use of Various Types of Introducers in Conventional Radial Access | 3307 | 2025-12-16 () | completed | D1 |
 | NCT04931771 | FAST III | Fractional Flow Reserve or 3D-Quantitative-Coronary-Angiography Based Vessel-FFR Guided Revasculariz | 2235 | 2025-12-17 () | completed | D1, D6 |
@@ -1239,4 +1238,5 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07929467 | LEAP HF | Leadless Versus Conventional Pacemakers: Effects on Heart Function and Heart Failure | 760 | 2029-12 () | not yet recruiting | D6 |
 | NCT07938281 |  | Artificial Intelligence-enabled Management of Atrial Fibrillation(ABLE-AF Trial) | 1006 | 2029-12-01 () | not yet recruiting | D6 |
 | NCT07943026 | TAILOR | Personalized Antiplatelet Therapy to Prevent Recurrent Cardiovascular Events After Ischemic Stroke | 1506 | 2029-12 () | not yet recruiting | D4, D6, D8 |
+| NCT06175377 | DAPT-CTO | Antiplatelet Therapy After Successful Percutaneous Coronary Intervention for Chronically Occluded Co | 500 | 2029-12-05 () | recruiting | D1, D6, D8 |
 

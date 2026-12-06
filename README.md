@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-05 08:57 (Europe/London), daily.
+- Last run: 2026-12-06 08:56 (Europe/London), daily.
 - Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 57635 (Tier A 117, Tier B 2169, Tier C 35775, Tier D 19574, untiered 0).
+- Records in the store: 57680 (Tier A 117, Tier B 2173, Tier C 35792, Tier D 19598, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-05 |
-| europepmc | ok | 2026-12-05 |
-| medrxiv | ok | 2026-12-05 |
-| crossref | ok | 2026-12-05 |
-| ctgov | ok | 2026-12-05 |
+| pubmed | ok | 2026-12-06 |
+| europepmc | ok | 2026-12-06 |
+| medrxiv | ok | 2026-12-06 |
+| crossref | ok | 2026-12-06 |
+| ctgov | ok | 2026-12-06 |
 
 Warnings:
 
@@ -92,12 +92,15 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT06118281 ARTEMIS: ARTEMIS - A Research Study to Look at How Ziltivekimab Works Compared to Placebo in People With a Heart Attack; N 8350; primary completion 2027-01-29 (type not stated); active not recruiting
 - NCT04936607 NEPTUNE: ImproviNg rEnal Outcomes Following Coronary angiograPhy and/or percuTaneoUs coroNary intErventions; N 1158; primary completion 2027-01-30 (type not stated); recruiting
 - NCT06254755 : Comparison Study Between Suction Aspiration and Combination Technique in Acute Cerebral Infarction; N 1132; primary completion 2027-01-30 (type not stated); enrolling by invitation
+- NCT05027984 INTERCLIMA: Interventional Strategy for Non-culprit Lesions With Major Vulnerability Criteria at OCT in Patients With ACS; N 1425; primary completion 2027-01-31 (type not stated); active not recruiting
+- NCT05786131 CompleteNSTEMI: Complete Revascularization Versus Culprit Lesion Only PCI in NSTEMI; N 3390; primary completion 2027-01-31 (type not stated); recruiting
+- NCT07129421 EMBLOK II: Evaluation of Safety and Effectiveness of the EMBLOK EPS Compared With No Cerebral Embolic Protection During T; N 560; primary completion 2027-01-31 (type not stated); not yet recruiting
 
 ## Latest reports
 
 - Weekly: [2026-W49](outputs/weekly/2026-W49.md)
 - Monthly: [2026-11](outputs/monthly/2026-11.md)
-- Daily: [2026-12-05](outputs/daily/2026/2026-12-05.md)
+- Daily: [2026-12-06](outputs/daily/2026/2026-12-06.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
