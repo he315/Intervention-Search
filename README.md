@@ -30,8 +30,8 @@ Warnings:
 6. Q-016: Target trial emulation of TEER versus medical therapy in secondary MR patients outside the COAPT criteria, composite 69.0 ([brief](register/briefs/Q-016.md))
 7. Q-024: Incretin-based therapy after myocardial infarction in people with obesity or diabetes: target trial emulation of cardiovascular and heart failure outcomes, composite 68.0 ([brief](register/briefs/Q-024.md))
 8. Q-025: Continuation or withdrawal of renin-angiotensin system inhibitors after myocardial infarction with preserved ejection fraction: a registry-based randomised trial, composite 67.0 ([brief](register/briefs/Q-025.md))
-9. Q-011: Antithrombotic strategy after TAVI by atrial fibrillation status and CT leaflet thrombosis: reconstructed-IPD network meta-analysis with a pre-specified update at the next trial readouts, composite 65.0 ([brief](register/briefs/Q-011.md))
-10. Q-004: PCI versus CABG in patients aged 75 years or older with multivessel or left main disease: target trial emulation in national registries, composite 64.0
+9. Q-011: Antithrombotic strategy after TAVI in patients with an anticoagulation indication, with CT leaflet thrombosis as mediator: collaborative IPD meta-analysis with pre-specified updates at the next trial readouts, composite 65.0 ([brief](register/briefs/Q-011.md))
+10. Q-004: PCI versus CABG in patients aged 75 years or older with multivessel or left main disease: target trial emulation in national registries, composite 64.0 ([brief](register/briefs/Q-004.md))
 
 Full ranking and next actions: [PRIORITIES.md](PRIORITIES.md). Full register: [register/QUESTIONS.md](register/QUESTIONS.md).
 
@@ -106,7 +106,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 ## Latest reports
 
 - Weekly: [2026-W50](outputs/weekly/2026-W50.md)
-- Monthly: [2026-11](outputs/monthly/2026-11.md)
+- Monthly: [2026-12](outputs/monthly/2026-12.md)
 - Daily: [2026-12-07](outputs/daily/2026/2026-12-07.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)

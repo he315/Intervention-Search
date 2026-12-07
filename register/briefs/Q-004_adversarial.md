@@ -50,3 +50,35 @@ None will answer the question for patients aged 75 years or over within 24 month
 Verdict: survives with a narrower angle
 
 Reason: no 2024 to 2026 target-journal paper answers this question in this population with a registry trial emulation, and no registered RCT will do so, so it is not scooped. It is, however, partly covered: an observational meta-analysis in octogenarians (PMID 38102297), an age-stratified analysis of the SYNTAX randomised cohort (PMID 34082905), several left main IPD pools by subgroup in target journals, and a published, funded emulation protocol that names age over 75 years as a stratum (PMID 41638385). The strongest remaining angle is not another point estimate of mortality but one the above cannot supply: a causal estimate of life-expectancy and time-varying effects (early PCI advantage, late CABG advantage, crossover at about 21 months) by baseline frailty and life-expectancy strata in an unselected population with modern DES, with explicit positivity checks and negative controls, ideally in SWEDEHEART or an equivalent linked source, or a reconstructed-IPD synthesis of the randomised age strata combined with registry data to show transportability. Recommended changes: G3 stays a pass for RCTs (nothing age-specific reports within 24 months) but the note should record that NCT05853536/PMID 41638385 is a competing emulation and that PMID 41879579 is a 2026 target-journal left main IPD update that could be extended by age; G5 should be marked borderline pass, since a plain registry estimate would be incremental to PMID 38102297 and PMID 34082905, and the pass depends on the frailty and life-expectancy heterogeneity design; reduce Novelty by one point (from its present value) and keep Equipoise unchanged, because the randomised elderly stratum shows no significant mortality difference and the observational data disagree (so equipoise is real). Replace clone-censor-weight as the default with a standard emulation or instrumental variable design unless a documented waiting-time grace period exists in the data.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026.
+
+
+### Existing syntheses or analyses
+- PMID 38102297 (Sci Rep, Dec 2023): meta-analysis of 14 studies, 17,942 octogenarians with left main or multivessel disease, PCI v CABG. Reported HR 1.23 (95% CI 1.05-1.44) for late mortality favouring CABG, with landmark analyses showing early PCI advantage and CABG advantage after 21.5 months. It is observational and aggregate-data, so the clinical question is already framed, though not answered at trial grade.
+- PMID 39067814 (J Thorac Cardiovasc Surg, 2025): meta-analysis of PCI v CABG for left main disease according to age. Abstract not retrieved by me; title only.
+- PMID 42976899 (Lancet, 28 November 2026): IRIS-MAIN registry target trial emulation, PCI v CABG in left main disease, 5,379 patients, 10-year overlap-weighted HR 1.00 (95% CI 0.87-1.14). It is all-age, left main only, and uses overlap weighting, not clone-censor-weight. A Lancet precedent for the design, which makes a repeat less novel.
+- PMID 41638385 (Am Heart J, 2026): published protocol for an emulated trial, PCI v CABG in high-risk multivessel patients including age over 75 years, using linked English hospital data (NCT05853536). The proposed registry design is largely pre-empted.
+- Nothing in the local store (data/records) for the above PMIDs; the store appears not to hold them yet.
+- No IPD meta-analysis by age found in my search (absence in searched sources only).
+
+### Ongoing trials
+- NCT05532631 (PROVERB), 1,040, primary completion 2030-07-16, multivessel disease with LV dysfunction, minimum age 18. Does not target age, so it will not answer the older-patient question within 24 months.
+- No registered RCT of PCI v CABG restricted to patients aged 75 or over was found on ClinicalTrials.gov. G3 is therefore probably met.
+
+### Editor objections
+- Confounding by indication is severe in older patients: frailty, cognition and anatomy suitability are poorly captured in audit data, and the cohort "suitable for either" is not observable.
+- Clone-censor-weight needs a defined decision time zero; heart-team decisions are rarely recorded in national registries.
+- Observational PCI v CABG comparisons already exist, and a Lancet emulation has just appeared, so the editor will ask what is new.
+- Age-by-treatment interaction from trial IPD is underpowered: few trial participants are 75 or over.
+- CABG-favouring late survival conflicts with earlier-death harm; RMST over 5 years may mask crossing hazards.
+
+### Verdict
+Survives with a narrower angle: the older-age, multivessel-plus-left-main question is open and no RCT is due, but the emulation is substantially anticipated by PMID 41638385 and PMID 42976899, so only a differentiated frailty-informed or IPD-anchored (trial-calibrated) design is defensible.
+
+### Main-session response
+
+Objection holds as in October and is sharpened by the IRIS-MAIN target trial emulation in The Lancet (42976899), which supplies an all-age left main precedent for the design. The published English emulation protocol (41638385, NCT05853536) was already known and remains the main scoop risk. Novelty stays at 2. The surviving angle is a frailty-informed, trial-calibrated analysis in patients aged 75 or older that reports time-varying effects and restricted mean survival rather than a single hazard ratio, ideally in collaboration with the protocol group rather than in parallel.

@@ -148,7 +148,7 @@ Next three actions:
 
 Full brief: [register/briefs/Q-025.md](register/briefs/Q-025.md)
 
-### 9. Q-011: Antithrombotic strategy after TAVI by atrial fibrillation status and CT leaflet thrombosis: reconstructed-IPD network meta-analysis with a pre-specified update at the next trial readouts
+### 9. Q-011: Antithrombotic strategy after TAVI in patients with an anticoagulation indication, with CT leaflet thrombosis as mediator: collaborative IPD meta-analysis with pre-specified updates at the next trial readouts
 
 Composite 65.0. Status: candidate. Domains: D3, D8. Target journal: European Heart Journal or JACC.
 
@@ -181,6 +181,8 @@ Next three actions:
 1. Confirm registry access and available frailty proxies.
 2. Write the target trial protocol with clone-censor-weight analysis.
 3. Check outside the subset for recent age-specific PCI versus CABG analyses.
+
+Full brief: [register/briefs/Q-004.md](register/briefs/Q-004.md)
 
 ## Watch list (ranks 11 to 25)
 
