@@ -44,3 +44,29 @@ The beta-blocker withdrawal programme (PMID 38587241, N Engl J Med, 18 April 202
 survives with a narrower angle
 
 The comparison itself is not answered by any randomised trial or synthesis, and no registered ongoing trial was found, so G3 holds on the evidence retrieved. However, a target trial emulation of the same population (an out-of-store publication, 2025) reports no benefit from ACEi/ARB, and a Korean landmark analysis (PMID 41661197, 2026) reports neutral associations after 12 months, so the clinical signal points towards equivalence already and the editorial case rests on converting observational reassurance into randomised evidence on withdrawal. The narrower angle is a low-cost withdrawal trial that includes older patients (75 or over, excluded from the Swedish emulation), people with frailty and polypharmacy, and patient-reported burden as a co-primary outcome, possibly bundled with other post-MI drug withdrawal arms in a multi-drug deprescribing platform. Suggested changes: G3 stays as pass but the note should cite an out-of-store publication and PMID 41661197 as non-target-journal observational analyses that do not trigger the meta-analysis condition, and flag that an out-of-store publication is missing from the store; G5 should be recorded as pass with a caution, since a trial that merely confirms the Swedish emulation in a similar low-risk cohort would be incremental; reduce Novelty by about one point (to a 3 if it was 4) because of an out-of-store publication; reduce Equipoise by about one point because the observational evidence is already concordant and guideline wording was not retrieved in this review, so the guideline position needs separate verification before the score is finalised. Subspecialty-journal risk should be treated as real (set `subspecialty_only` for review) unless the older, frail and patient-reported angle is adopted.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+- a 2025 Swedish registry target trial emulation in European Heart Journal: Cardiovascular Pharmacotherapy (not stored, outside the domain filter) (Eur Heart J Cardiovasc Pharmacother, 2025): Swedish registry target trial emulation of ACEi/ARB versus none after MI with LVEF 50% or more, under 75 years. As reported, 5-year composite risk was 7.8% (7.1, 8.5) with ACEi/ARB versus 8.1% (7.0, 9.3) without; risk difference -0.3% (-1.6, 1.0). This is the initiation question in the same population and already points to no benefit.
+- PMID 41661197 (Coron Artery Dis, 2026): Korean registry landmark analysis after STEMI; benefit within 12 months, neutral associations from 12 to 36 months. Directly relevant to the proposed time window.
+- No systematic review or meta-analysis of RAAS inhibitor withdrawal after MI was found; no RCT of withdrawal was found. Retrieval was by keyword search only and may have missed items.
+
+### Ongoing trials
+ClinicalTrials.gov searches (RAS inhibitor, ACE inhibitor, ARB, discontinuation, withdrawal, deprescribing, with MI or coronary terms) found no registered trial of RAAS inhibitor discontinuation after MI. Closest hits were unrelated: NCT03374449 (continuation versus discontinuation before major surgery, 2222, completed 2023-12-24) and NCT02770443 (withdrawal in recovered DCM, terminated, 22). The G3 gate appears met.
+
+### Editor objections
+- Low event rate: the Swedish 5-year composite risk of about 8% implies a very large non-inferiority trial; the margin is hard to justify and the abstract's CI already excludes large benefit.
+- Non-inferiority open-label design with registry outcomes risks bias towards the null; ascertainment of hypotension, renal events and burden is not registry-capturable.
+- Many such patients have hypertension or diabetes, which are compelling indications; the population "no other indication" is small and hard to define.
+- Deprescribing of a cheap, generic drug is of interest to guideline writers but may be judged a subspecialty or pharmacovigilance paper; novelty is moderate because emulation evidence exists.
+
+### Verdict
+Survives with a narrower angle: no withdrawal trial or synthesis was found, but registry emulations (a 2025 Swedish registry target trial emulation in European Heart Journal: Cardiovascular Pharmacotherapy (not stored, outside the domain filter), 41661197) already suggest neutrality, so the case rests on a pragmatic non-inferiority design with a defensible margin and hypertension and diabetes handled as strata.
+
+### Main-session response
+
+Objection accepted: emulation evidence points to neutrality, so the trial is framed as non-inferiority with a pre-specified margin and hypertension and diabetes as strata. No withdrawal trial is registered, so G3 holds. Scores unchanged.

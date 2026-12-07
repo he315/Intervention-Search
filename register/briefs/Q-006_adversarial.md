@@ -54,3 +54,40 @@ Searched ClinicalTrials.gov for cardiogenic shock with Impella, microaxial flow 
 survives with a narrower angle
 
 The pump-versus-standard-care effect in the eligible stratum is established by the DanShock trial (PMID 38587239) and the Lancet IPD meta-analysis (PMID 39236726), and the age and sex questions within that stratum are already published as randomised secondary analyses (PMID 39551167, PMID 41222528). Eligibility-stratified registry descriptions exist in a target journal (PMID 41078250). What remains unanswered is an effect estimate against a non-pump comparator in the non-eligible strata (OHCA, older patients, mixed and non-STEMI shock) with the benchmarking step as a validity check, but DOUBLE-SHOCK (NCT07762560) will randomise NSTEMI shock by 2030 and ULYSS (NCT05366452) may report earlier, and UK data may be too small. The question should be narrowed to strata not covered by those trials (older patients over 80, comatose or unwitnessed OHCA, mixed shock) and the design should add international registries or a UK linkage whose pump-treated numbers are confirmed before further investment. Suggested changes: G3 stays a pass but should record DOUBLE-SHOCK (780, 2030-10) and ULYSS (204, 2026-06 on registry) as partial competitors; G5 should be marked at risk, since the benchmarking-only version would be incremental to PMID 41078250 and PMID 39387763; reduce novelty by about 1 point (to 3 if currently 4) given the stratified registry literature; reduce equipoise by 0 to 1 point for the eligible, NSTEMI and age and sex strata, keeping it for the over-80, OHCA and mixed-shock strata.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+- No target trial emulation of early microaxial flow pump support in unselected AMI-CS in UK registries was found in PubMed (searches on emulation, BCIS, ICNARC, UK, last 24 months) or in the local store.
+- 43036048 (Eur Heart J Acute Cardiovasc Care, 2026): IPD meta-analysis of nine MCS trials, sex modification; HR 0.99 (95% CI 0.70-1.42) in women, 0.84 (0.70-1.02) in men, P for interaction 0.41. This partly pre-empts the "women" stratum.
+- 41946200 (JACC Adv, 2026): CSWG registry; 19.3% of patients met DanGer Shock criteria. Already quantifies transportability, descriptively.
+- 42663366 (JACC Asia, 2026): Japanese administrative data, pragmatic DanGer eligibility and mortality; associational.
+- 42290318 (EuroIntervention, 2026): door-to-unload time in 1,783 STEMI-CS, in-hospital mortality.
+- 37342056 (JAMA Cardiol, 2023): Medicare claims with IPTW, instrumental variable and DiD analyses of microaxial LVAD versus IABP or none; same question in the US.
+- 42007184 (CJC Open, 2026): Bayesian reanalysis of DanGer Shock.
+- 42661221 and 40340843 (Crit Care): emulations, but of LV unloading on VA-ECMO/ECPR, not this comparison.
+
+### Ongoing trials (ClinicalTrials.gov, checked)
+- NCT05366452 ULYSS: 204, primary completion 2026-06, recruiting (overdue).
+- NCT06886113 Corvad AMICS: 269, 2026-08-31, not yet recruiting (different device).
+- NCT07817472 PRIME-SHOCK (timing of microaxial pump): 126, 2029-08-31.
+- NCT07762560 DOUBLE-SHOCK: 780, 2030-10, not yet recruiting.
+- NCT06964685 OASIS-AMICS (observational): 350, 2027-09-30.
+None is a large trial reporting within 24 months. NCT03947619 DTU-STEMI (527, 2024-09-04) is a different strategy.
+
+### Editor objections
+- Confounding by indication and immortal time: pump use is a clinician decision made in extremis; clone-censor-weight cannot repair unmeasured shock severity (lactate, SCAI stage) if registries lack it.
+- BCIS pump use is low, so exposed numbers and DanGer-eligible strata will be small; subgroup claims (women, NSTEMI) will be underpowered.
+- Emulating a positive RCT and finding a similar or null estimate adds little; transportability is now a crowded theme (41946200, 37342056).
+- UK-only data limits generalisability for a parent journal; likely fit is a subspecialty title.
+- Pump therapy remains contested, so editors will want it benchmarked against randomised data.
+
+### Verdict
+Survives with a narrower angle: the UK emulation is not scooped, but it needs measured shock severity, a transportability or dose-timing focus beyond 37342056 and 41946200, and a realistic parent-journal claim.
+
+### Main-session response
+
+Objection partly holds. The CSWG eligibility analysis (41946200), Japanese administrative data (42663366) and the sex-stratified IPD meta-analysis (43036048) take more of the transportability ground than in October, so novelty is lowered from 3 to 2. The remaining angle is an effect estimate against a non-pump comparator in the non-eligible strata with measured shock severity from the linked BCIS and ICNARC data.

@@ -70,3 +70,43 @@ Suggested changes to the gates and scores:
 - Novelty: reduce from the presumed level to 2 or 3 of 5 for the full question, 3 for the AF and IPD angle.
 - Equipoise: reduce for the non-AF comparison (SAPT is guideline-supported and preferred in the pooled results above), keep at 3 to 4 for AF or OAC-indication patients and for CT-guided therapy.
 - Timeliness: keep, but reframe around REAC-TAVI2, NAPT and POP ATLANTIS rather than the readouts that have already occurred.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+PubMed (publication dates December 2024 to December 2026) returned several network and pairwise syntheses of the same question, all present in the local store:
+- 40286375: JACC Adv 2025, updated systematic review and NMA of post-TAVR antithrombotic treatment in patients without an indication for anticoagulation.
+- 40615791: BMC Cardiovasc Disord 2025, NMA of antithrombotic therapy in TAVI.
+- 40416807: Front Cardiovasc Med 2025, NMA of antithrombotic strategies after TAVR.
+- 39991882: Cochrane Database Syst Rev 2025, NMA of NOACs after TAVR.
+- 41571953: Eur J Clin Pharmacol 2026, SR/MA of oral anticoagulation in TAVR.
+- 41456227: J Thromb Thrombolysis 2026, SR/MA of anticoagulation for hypoattenuated leaflet thickening.
+I read only the JACC Adv header, not the full results of any of these. None is IPD or reconstructed-IPD, so the IPD angle is not scooped, but the aggregate NMA question is heavily covered, including one Cochrane review.
+
+### Ongoing trials (registry fields)
+- NCT06168370: CT-guided personalised therapy versus lifelong SAPT, n=2500, primary completion 2028-12-01.
+- NCT05687448: DOAC after bioprosthetic aortic valve, n=1500, 2026-03-05 (recruiting, overdue).
+- NCT05283356: ticagrelor versus aspirin SAPT after TAVI, n=1206, 2027-06-30.
+- NCT06518317: short versus long antiplatelet therapy, n=1400, 2028-11.
+- NCT06007222: no antithrombotic therapy after TAVI, n=400, 2026-12-31.
+- NCT05493657: aspirin versus clopidogrel, n=270, 2026-07-21.
+- NCT07969598: rivaroxaban versus aspirin for subclinical leaflet thrombosis, n=230, 2027-12-31.
+- NCT02318342: valve thrombosis and anticoagulation, n=3000, 2028-12.
+Several will report inside 24 months, which supports timing but also means pooled evidence will shift quickly.
+
+### Editor objections
+- At least six syntheses in 24 months, including Cochrane; an editor will see another NMA of the same trials.
+- Reconstructed IPD from Kaplan-Meier curves adds little over published hazard ratios for a 1-year outcome and cannot test effect modification without patient covariates.
+- Strata (AF/OAC indication versus none) already answered by separate trial sets; a joint network risks intransitivity (different populations, valves, DOAC versus VKA eras).
+- Leaflet thrombosis is a CT surrogate and is inconsistently timed.
+- Small existing trials make a pooled network imprecise; the decisive large trials are 2027 to 2028, so a pre-update paper now looks premature.
+
+### Verdict
+Partly scooped: aggregate NMA is saturated, so only a true IPD (collaborative, not reconstructed) pooling timed to the 2027 to 2028 trial readouts survives, and G3/G5 should be recorded as failing for the reconstructed-IPD NMA as framed.
+
+### Main-session response
+
+Objection holds against the reconstructed-IPD design: several aggregate network meta-analyses (40286375, 40615791, 40416807, 39991882) cover the network, and reconstruction cannot test the AF-stratum effect modification. The primary design moves to collaborative IPD restricted to the anticoagulation-indication stratum, timed to the 2027 to 2028 readouts, and the design score is lowered from 4 to 3. G5 stays a pass only under that narrower design.

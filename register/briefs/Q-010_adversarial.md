@@ -63,3 +63,34 @@ Suggested changes:
 - G5: keep as a pass only if the observational reference arm is dropped and the design is domain-structured. A multi-arm trial restricted to arms already under test would be incremental.
 - Novelty: reduce by one point (suggest 3 if currently 4), because of PMIDs 41737078 and 39415431 and the ongoing trials.
 - Equipoise: unchanged for dobutamine against milrinone (PMID 34347952 was underpowered) but lower for noradrenaline against adrenaline, where observational and network signals favour noradrenaline (PMID 41737078, 41377633). Suggest holding the score and noting the split by arm.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+- PMID 41737078 (Cureus, 2026): network meta-analysis of vasopressors and inotropes in AMI-related cardiogenic shock, 14 studies (N = 5,157; six RCTs, eight observational). Outcomes match the proposed PICO (all-cause mortality, arrhythmia, refractory shock). Milrinone versus dobutamine mortality OR = 0.90 (95% CI 0.69-1.19); epinephrine versus norepinephrine OR = 1.63 for mortality. Low-tier journal and AMI-only, so it does not close the question for target-journal purposes, but it pre-empts the comparison.
+- PMID 41216405 (Circ Rep, 2025): systematic review of phosphodiesterase 3 inhibitors in cardiogenic shock, produced for a Japanese guideline.
+- Observational comparisons already published: PMID 40900181 (milrinone versus dobutamine, AMI-CS, propensity matched), PMID 40960311 (milrinone versus dobutamine, mixed shock), PMID 42093634 (Circ Heart Fail, 2026, variation in vasoactive selection in a multicentre cardiac ICU network), PMID 42222158.
+- No target- or general-tier meta-analysis found for this exact comparison, so G3 is not failed by synthesis alone. Search was PubMed only for 2024 to 2026; not exhaustive.
+
+### Ongoing trials
+- NCT05267886 (CAPITAL DOREMI 2): inotrope versus placebo, N = 346, recruiting, primary completion 2026-12. Reports within 24 months; addresses whether to give an inotrope at all, which changes the baseline for any inter-inotrope comparison.
+- NCT04682483 (Cardiogenic Shock Working Group Registry): N = 20,000, recruiting, primary completion 2027-12; a ready registry platform, but observational.
+- NCT03207165 (milrinone versus dobutamine, critically ill): completed, N = 192, primary completion 2020-06-12; results should be checked.
+- No registered multi-arm inotrope-strategy trial found of the proposed size. The registry search used limited term sets.
+
+### Editor objections
+- Drug-class comparison of cheap generics with modest expected differences: a 30-day mortality trial needs several thousand patients, and the NMA authors themselves note large trials are needed for modest effects.
+- Registry-embedded randomisation with an "observational usual care arm" adds confounded comparisons without adding validity.
+- "Any cause" shock mixes AMI, HF, postcardiotomy and mixed-vasoplegic phenotypes; the effect is likely heterogeneous and the trial would answer none cleanly.
+- Dose, titration and vasoactive-intensity confounding; unblinded; crossover and escalation are routine.
+- Parent-journal fit depends on DOREMI 2, which may make the trial redundant or reshape it.
+
+### Verdict
+Survives with a narrower angle: restrict to a defined phenotype and design it after the CAPITAL DOREMI 2 readout (NCT05267886), because an NMA (PMID 41737078) already covers the AMI-CS mortality comparison and inotrope-versus-placebo is about to report.
+
+### Main-session response
+
+Objection holds on timing: CAPITAL DOREMI 2 (NCT05267886, primary completion December 2026) will change the baseline, so the first action becomes reading its result before fixing arms; the phenotype is narrowed to AMI-related shock as the primary stratum. Scores unchanged because novelty is already 2.

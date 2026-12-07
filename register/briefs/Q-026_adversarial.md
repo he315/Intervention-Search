@@ -54,3 +54,33 @@ G3 holds on current evidence: nothing powered is expected to report within 24 mo
 survives with a narrower angle
 
 The question remains open: no synthesis or trial answers it, the supporting literature is observational or feasibility work, and the gap is repeatedly acknowledged in target-journal commentary (39658094, 38506815). It should not be promoted unchanged, because the intervention bundles two components, the population is heterogeneous, and the registry-based design is weak where diagnostic adjudication is the main requirement. A narrower angle would restrict the population to type 2 MI with a plausible coronary mechanism (for example patients with prior CAD or a high pre-test probability), compare CTA-led coronary evaluation alone or in a factorial with protocolised prevention, and use a pragmatic multicentre RCT with registry follow-up for outcomes, ideally in partnership with the TARGET-Type 2 group rather than in competition. Suggested changes: G3 stays pass but with a note on TARGET-Type 2 (NCT05419583) follow-on risk and the redesigned Louisville study; G4 should be marked conditional on how adjudicated type 2 MI is captured; G5 passes. Novelty score should be lowered by one point (the pilot and Glasgow study show the idea is already in testing), and equipoise should be kept (no outcome trial, guidelines silent on strategy per 41702823) with a note that the supporting evidence is observational only.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+- No RCT or meta-analysis of systematic CTA plus secondary prevention in type 2 MI was found in PubMed (searches on type 2 MI with CT angiography, coronary angiography, secondary prevention, randomised, meta-analysis).
+- Recent systematic reviews are narrative only: PMID 43080856 (October 2026; eight observational studies, narrative synthesis because of heterogeneity), PMID 42882047 (September 2026; factors associated with angiography use, narrative). Both confirm the evidence gap rather than fill it.
+- PMID 40305953 (JACC Adv 2025) is a pilot RCT of investigation and treatment for coronary and structural heart disease in type 2 MI: 60 randomised (28 intervention, 32 standard care), adherence 90.7% (95% CI 85.3%-96.1%); the authors state a multicentre trial is now required. No registry identifier appeared in the PubMed record.
+- PMID 41702823 (2026) is a review stating that no trial-validated pathways exist.
+- PMID 41553312 (J Am Coll Cardiol, May 2026) is an individual participant data analysis of cardiovascular risk across injury and infarction categories; it supports prognosis, not intervention.
+
+### Ongoing trials
+- ClinicalTrials.gov v2 searches (type 2 MI with CT or angiography; the pilot's title; myocardial injury with CTA) returned no registered trial of systematic CTA or invasive evaluation in type 2 MI. I could not resolve the full-scale follow-on to the pilot (PMID 40305953) in the registry; it may be registered elsewhere (for example ISRCTN), so this is not proof of absence.
+- Tangential only: NCT07416344 (CCTA-guided intervention, high-risk cardiovascular disease, 14980, primary completion 2028-10) is not type 2 MI specific.
+
+### Editor objections
+- Likely to be competing with the pilot group's definitive trial, which has a head start and a feasibility dataset.
+- Only 10% of screened troponin-positive patients met the pilot's inclusion criteria and 42% of eligible patients consented, so generalisability and recruitment are doubtful for a 2-year hard-endpoint trial.
+- Competing mortality from the precipitating illness dilutes any effect of coronary evaluation; the composite may be underpowered or driven by non-cardiac death.
+- The bundle (imaging plus protocolised prevention) cannot separate the effect of CTA from that of drugs; CTA in acute illness (renal function, tachycardia, contrast) is awkward.
+- Phenotype heterogeneity (sepsis, AF, anaemia, post-operative) argues for stratified rather than pooled randomisation.
+
+### Verdict
+Survives with a narrower angle: no definitive trial is registered or published, but a pilot team has signalled a main trial, so the angle should be a stratified, registry-based or collaborative design that is framed against, or joined to, that effort.
+
+### Main-session response
+
+Objection accepted as in October: the angle stays a stratified pragmatic trial framed jointly with the pilot group behind 40305953 rather than in competition with it. Scores unchanged.

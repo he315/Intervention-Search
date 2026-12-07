@@ -47,3 +47,32 @@ Suggested changes:
 - G4: record as conditional, since a model alone is unlikely to be cited by a guideline committee.
 - Novelty: reduce by one point (to 3 if currently 4), because of PMID 21945713, PMID 40799133 and PMID 42832200.
 - Equipoise: leave unchanged or reduce by at most one point. The observational data lean towards early surgery, but there is no randomised answer and the guideline position remains a judgement call. Check the stored guideline wording before finalising.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+- No cost-effectiveness analysis, decision model or value-of-information analysis of early repair versus watchful waiting in asymptomatic degenerative MR was found in PubMed (searches 2023 to 2026) or in the local store. The cost-effectiveness papers retrieved concern secondary MR (PMID 39663159, 38515335) and valve-in-valve mitral replacement (PMID 41858550). The decision-model niche is therefore open.
+- The clinical inputs are observational: a propensity analysis of 1063 consecutive asymptomatic patients, Circulation 2025 (PMID 40799133); a clone-censor-weight target trial emulation from a South Korean registry, JAMA Network Open 2026 (PMID 42832200); and an early-TEER cohort in degenerative MR, Am J Cardiol 2026 (PMID 42600726).
+- A systematic review of risk factors in asymptomatic MR with preserved EF (a systematic review of risk factors in asymptomatic MR (not stored, outside the domain filter)) pools prognostic factors, not intervention effects. I found no meta-analysis of randomised early intervention.
+- Dutch AMR insights (PMID 41661461) are a small-trial report; I did not read the abstract.
+
+### Ongoing trials
+- NCT03389542: early mitral repair versus watchful waiting, asymptomatic severe degenerative MR, interventional, 424 enrolled, recruiting, primary completion 2033-04-10 (registry), primary endpoint death plus adverse cardiovascular events. This is the same comparison, but it reports after 24 months, so G3 holds.
+- NCT07366723: CMR to guide surgical decision in severe primary MR, 260, primary completion 2029-06-01.
+- NCT01703806 (1063, completed 2024-10) corresponds to the observational Circulation cohort, not a randomised trial. NCT01708265 (Dutch asymptomatic MR trial) was terminated at 12 patients.
+
+### Editor objections
+- A model with no randomised effect estimate takes its treatment effect from confounded registries, so it restates assumptions. Value of information is most informative when it sizes the trial that NCT03389542 is already running, which makes the analysis look redundant.
+- Surgical repair in centres of excellence differs from transcatheter repair, and the PICO merges them. Early TEER evidence is thin in primary MR.
+- Decision models rarely reach Circulation, JAMA Cardiology, EHJ or JACC main issues unless they use new IPD or a novel method. Likely venues are Circulation: Cardiovascular Quality and Outcomes or JAMA Network Open.
+- Guidelines already allow early surgery in selected asymptomatic patients with LV triggers, so the practice change is marginal.
+
+### Verdict
+Survives with a narrower angle: restrict to repair-centre surgery or TEER separately, anchored on IPD or reconstructed-IPD from the observational cohorts, and frame the VOI as sizing the residual uncertainty around NCT03389542; as drafted it is likely subspecialty-journal only.
+
+### Main-session response
+
+Objection partly holds: a decision model whose treatment effect comes only from confounded cohorts is unlikely to reach a parent journal, so citation potential is lowered from 3 to 2. The model is reframed to size the residual uncertainty around NCT03389542 and to separate repair-centre surgery from TEER. Not marked subspecialty-only because an IPD-anchored version could still reach a target journal.

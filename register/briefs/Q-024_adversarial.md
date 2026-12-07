@@ -58,3 +58,38 @@ None of these is an adequately powered trial of the same comparison with a post-
 survives with a narrower angle
 
 Reason: no dedicated randomised trial or target-journal synthesis answers early post-discharge incretin initiation, and no existing analysis uses clone-censor-weight methods with national linkage, but the broad question (does GLP-1RA therapy after MI improve outcomes) has concordant observational answers (PMIDs [identifier withheld], 41297711, 42219874, 41862113), trial evidence in prior-MI subgroups, and further outcome trials reporting in 2027 (NCT05556512, NCT05669755). The surviving angle is timing of initiation within 12 months of discharge (early versus deferred), for populations the trials excluded or underrepresented (MI within 60 days, older people, CKD, women, non-diabetic obesity), with HF hospitalisation or MACE as a single primary outcome and bleeding demoted to safety. Suggested changes: G3 stays a pass but should state that SURMOUNT-MMO and REDEFINE 3 prior-MI subgroups may report by late 2027 and that PMID 42387250 is not in a target or general journal; G5 should be marked as borderline pass, conditional on the narrower timing and excluded-population framing, since a plain exposed-versus-unexposed emulation would be incremental to an out-of-store publication. Novelty should fall by one point and equipoise by one point for the diabetes subgroup, remaining higher for early (under 60 days) initiation and for non-diabetic obesity after MI. Suggested name: timing-of-initiation target trial emulation; also consider a value-of-information or trial-design framing if the emulation shows large early-initiation effects.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+Titles and journals retrieved via PubMed esummary; abstracts not read in full, so none of the content below is verified beyond title.
+- Many observational comparisons of GLP-1 RA after MI already exist, all in non-target journals: a nationwide real-world study in European Journal of Preventive Cardiology (not stored, outside the domain filter) (Eur J Prev Cardiol, nationwide real-world, T2D after MI or stroke), 41578841 (Danish nationwide GLP-1 RA vs SGLT2i vs DPP-4i), 42591121 (SGLT2i vs GLP-1 RA, T2D with prior MI), 41297711 (Int J Cardiol, early GLP-1 RA after MI in T2D), 41979990 (Cardiology, semaglutide vs SGLT2i after ACS), 41862113 (Am J Cardiol, early tirzepatide after MI or stroke without diabetes), 42210124 and 41703411 (semaglutide after ACS), 42219874 (GLP-1 RA vs SGLT2i, MI with PCI).
+- Meta-analyses: 42479368 (Egypt Heart J, GLP-1 RA in AMI), 42099143 (Curr Med Chem, SGLT2i and GLP-1 RA in AMI, RCTs). Neither is target or general tier.
+- 43104178 (Cardiovasc Drugs Ther, November 2026) frames evidence boundaries after ACS.
+- No target-journal trial emulation of the exact PICO was found, but the search was title-level and limited.
+
+### Ongoing trials
+ClinicalTrials.gov v2 search found no MI-specific incretin outcomes RCT. Nearest, none MI-specific:
+- NCT05556512, tirzepatide morbidity and mortality in adults with obesity, enrolment 15374, primary completion 2027-10 (within 24 months; likely includes prior MI patients, so a subgroup answer may precede yours).
+- NCT07918846, enicepatide in overweight or obesity, 8200, 2031-03-20.
+- NCT05669755, CagriSema, 7101, 2027-09-01.
+- NCT07188545, secondary-data sex heterogeneity of GLP-1 RA and SGLT2i, 23,280,000 records, 2029-06-30 (competing observational work).
+G3 is not failed by any retrieved trial.
+
+### Editor objections
+- The comparison is crowded: at least eight observational cohorts and two meta-analyses already address it, so novelty is weak.
+- Post-MI subgroups of large incretin outcomes trials already exist; observational estimates for a drug class with randomised cardiovascular benefit add little.
+- Immortal-time and confounding by indication (obesity treatment access, adherence, prescriber selection) are hard to remove; time zero "eligibility" is ill-defined.
+- The "no incretin" comparator is unrealistic; SGLT2i active comparator is only a sensitivity analysis.
+- Mixed obesity and T2D population with GLP-1 RA and dual agonists pooled is heterogeneous.
+- Likely read as a subspecialty or diabetes-journal paper.
+
+### Verdict
+Survives with a narrower angle: only a design with a distinctive identification strategy (for example sequential trials by time since MI, or an obesity-without-diabetes cohort with tirzepatide) is defensible, because the generic question is largely occupied.
+
+### Main-session response
+
+Objection accepted as in October: the angle is timing of initiation in populations underrepresented in the outcome trials, with a sequential-trials emulation by time since MI. NCT05556512 (primary completion October 2027) may report a prior-MI subgroup first, which is recorded as scoop risk. Scores unchanged.

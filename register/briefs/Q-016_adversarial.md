@@ -64,3 +64,34 @@ Suggested changes:
 - Novelty: reduce by one point (from the likely 4 to 3).
 - Equipoise: keep, or reduce by at most one point; RESHAPE-HF2 (PMID 39216092) shifted equipoise towards benefit for moderate-to-severe MR, but equipoise remains genuine for the extreme phenotypes. Suggested score 3 to 4, with the justification limited to the excluded strata.
 - Subspecialty-journal risk: record it explicitly; the main-journal case depends on a large, well-benchmarked national dataset.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+- No target trial emulation of TEER versus medical therapy in trial-ineligible secondary MR was found in PubMed (searches 2023 to 2026 on emulation, TEER and functional MR; 31 hits, none an emulation). Searched on 7 December 2026; absence is "not found", not proof.
+- Randomised-trial meta-analyses are many: PMID 41549691 (EuroIntervention, January 2026, TEER plus GDMT versus GDMT alone), 40452619, 39918181. These cover trial-eligible patients only.
+- Reconstructed-IPD meta-analysis, PMID 42321618 (BMC Cardiovasc Disord, 2026): 16 studies, n = 4,570; MTEER versus OMT reported HR 0.65 (95% CI 0.57-0.75) for all-cause mortality, 0.70 (0.64-0.77) for hospitalisation. Observational pooling, but it already occupies the "TEER beats medical therapy" territory.
+- Subgroup registry work on the excluded phenotypes exists: PMID 42600559 (OCEAN-Mitral, LVEF <20%, n = 103, HR 1.24, 0.82-1.88, comparing within TEER patients only); PMID 42933915 (periprocedural pulmonary hypertension); PMID 42246897 and 41527308 (RV-PA coupling). None has a medical-therapy comparator.
+
+### Ongoing trials
+- NCT05292716, Mitral Regurgitation Treatment in Advanced Heart Failure, enrolment 172, primary completion 21 April 2025, status UNKNOWN (overdue).
+- NCT07758023, optimal medical therapy through percutaneous treatment of secondary MR, enrolment 520, primary completion 30 September 2030.
+- NCT07197021 (TIMER, dynamic severe FMR), 540, December 2031; NCT07414225 (atrial FMR), 400, 25 February 2030; NCT06911099 (atrial FMR), 1000, 31 December 2030.
+- NCT03705312 (EVOLVE-MR, moderate FMR), 174, December 2021, status UNKNOWN.
+- None targets the excluded phenotypes with a randomised design reporting within 24 months, so G3 probably holds.
+
+### Editor objections
+- Population definition: "would not meet eligibility" is not recorded in registries; emulation needs echo-derived proxies, and registries with serial echo, TEER and a medical-therapy arm are rare.
+- Confounding by indication and immortal time are severe: TEER patients are selected for being treatable, and advanced LV dilatation or RV dysfunction predicts both selection and death. Residual confounding would be unquantifiable; negative-control work is needed.
+- The 90-day grace period and time zero at first qualifying echo need careful clone-censor-weight handling; health status is rarely captured in controls.
+- Likely read as hypothesis-generating registry work, with the randomised-trial gap already framed by the existing Japanese and COAPT registry papers; this is a more natural fit for JACC: Cardiovascular Interventions.
+
+### Verdict
+Survives with a narrower angle: restrict to one or two excluded phenotypes (for example LVEF <20% or severe RV dysfunction) in a registry with verified medical-therapy comparators, because the broad question is poorly identified.
+
+### Main-session response
+
+Objection accepted: the emulation is restricted to one or two excluded phenotypes with a verified medical-therapy comparator. The reconstructed-IPD pooling of observational studies (42321618) is in a non-target journal and does not address the excluded phenotypes. Scores unchanged.

@@ -22,25 +22,7 @@ Next three actions:
 
 Full brief: [register/briefs/Q-026.md](register/briefs/Q-026.md)
 
-### 2. Q-006: Transportability of the microaxial flow pump trial result to unselected AMI-CS: target trial emulation by DanGer Shock eligibility, age and sex
-
-Composite 73.0. Status: candidate. Domains: D2. Target journal: Circulation or European Heart Journal.
-
-Design: Target trial emulation in linked BCIS-ICNARC data with Harefield pump registry data, benchmarked first against the DanGer Shock result in eligible patients, then extended to non-eligible strata
-
-Why now: The only randomised trial of the pump (38587239, 355 analysed) showed lower death in the whole population, while prespecified or exploratory analyses suggest less apparent benefit in older patients (39551167, P for interaction = 0.028) and women (41222528, P for interaction = 0.18), and a national registry reports that eligible patients were 35.6% of Impella-treated AMI-CS (41078250). Renal replacement therapy was more frequent with the pump (39462276).
-
-Feasibility for the owner: Owner holds registry access and collaborators.
-
-Next three actions:
-
-1. Draft the emulation protocol with eligibility mapped to DanGer Shock criteria and register it.
-2. Confirm variable availability and linkage permissions with BCIS and ICNARC collaborators.
-3. Run the benchmarking emulation on the eligible stratum before any extension.
-
-Full brief: [register/briefs/Q-006.md](register/briefs/Q-006.md)
-
-### 3. Q-010: First-line inotrope and vasopressor strategy in SCAI stage C to D cardiogenic shock: registry-embedded multi-arm randomised trial
+### 2. Q-010: First-line inotrope and vasopressor strategy in SCAI stage C to D cardiogenic shock: registry-embedded multi-arm randomised trial
 
 Composite 73.0. Status: candidate. Domains: D2. Target journal: JAMA Cardiology or Circulation.
 
@@ -52,13 +34,13 @@ Feasibility for the owner: Needs platform development and funding.
 
 Next three actions:
 
-1. Review the registered protocols of DOREMI-2 and ACTION-CS to define non-overlapping arms.
-2. Specify the registry fields needed for embedded randomisation.
-3. Run a target trial emulation as a feasibility check.
+1. Read the CAPITAL DOREMI 2 result (NCT05267886) when it reports and revise the arms accordingly
+2. Draft the AMI-related shock primary stratum and the registry-embedding specification with the BCIS and ICNARC collaborators
+3. Estimate the sample size for a 30-day mortality difference from registry event rates, with assumptions stated
 
 Full brief: [register/briefs/Q-010.md](register/briefs/Q-010.md)
 
-### 4. Q-028: Does routine postoperative troponin surveillance with a protocolised response reduce cardiovascular events after major noncardiac surgery?
+### 3. Q-028: Does routine postoperative troponin surveillance with a protocolised response reduce cardiovascular events after major noncardiac surgery?
 
 Composite 72.0. Status: candidate. Domains: D7. Target journal: Circulation, JAMA Cardiology or European Heart Journal.
 
@@ -76,7 +58,7 @@ Next three actions:
 
 Full brief: [register/briefs/Q-028.md](register/briefs/Q-028.md)
 
-### 5. Q-001: Time-varying effects of revascularisation versus medical therapy on spontaneous MI and cardiac death in stable coronary disease: reconstructed-IPD network meta-analysis
+### 4. Q-001: Time-varying effects of revascularisation versus medical therapy on spontaneous MI and cardiac death in stable coronary disease: reconstructed-IPD network meta-analysis
 
 Composite 70.0. Status: candidate. Domains: D1. Target journal: Circulation or JACC (European Heart Journal as alternative).
 
@@ -93,6 +75,24 @@ Next three actions:
 3. Run a search outside the appraised subset for target-journal meta-analyses from 2024 to 2026 before committing.
 
 Full brief: [register/briefs/Q-001.md](register/briefs/Q-001.md)
+
+### 5. Q-006: Transportability of the microaxial flow pump trial result to unselected AMI-CS: target trial emulation by DanGer Shock eligibility, age and sex
+
+Composite 69.0. Status: candidate. Domains: D2. Target journal: Circulation or European Heart Journal.
+
+Design: Target trial emulation in linked BCIS-ICNARC data with Harefield pump registry data, benchmarked first against the DanGer Shock result in eligible patients, then extended to non-eligible strata
+
+Why now: The only randomised trial of the pump (38587239, 355 analysed) showed lower death in the whole population, while prespecified or exploratory analyses suggest less apparent benefit in older patients (39551167, P for interaction = 0.028) and women (41222528, P for interaction = 0.18), and a national registry reports that eligible patients were 35.6% of Impella-treated AMI-CS (41078250). Renal replacement therapy was more frequent with the pump (39462276).
+
+Feasibility for the owner: Owner holds registry access and collaborators.
+
+Next three actions:
+
+1. Draft the emulation protocol with eligibility mapped to DanGer Shock criteria and register it.
+2. Confirm variable availability and linkage permissions with BCIS and ICNARC collaborators.
+3. Run the benchmarking emulation on the eligible stratum before any extension.
+
+Full brief: [register/briefs/Q-006.md](register/briefs/Q-006.md)
 
 ### 6. Q-016: Target trial emulation of TEER versus medical therapy in secondary MR patients outside the COAPT criteria
 
@@ -112,25 +112,7 @@ Next three actions:
 
 Full brief: [register/briefs/Q-016.md](register/briefs/Q-016.md)
 
-### 7. Q-011: Antithrombotic strategy after TAVI by atrial fibrillation status and CT leaflet thrombosis: reconstructed-IPD network meta-analysis with a pre-specified update at the next trial readouts
-
-Composite 68.0. Status: candidate. Domains: D3, D8. Target journal: European Heart Journal or JACC.
-
-Design: Reconstructed-IPD network meta-analysis, random-effects with REML and Hartung-Knapp adjustment, landmark and restricted mean survival analyses, registered on PROSPERO with an update pre-specified for each listed readout
-
-Why now: Trials in the appraised subset point in different directions (rivaroxaban inferior to antiplatelet therapy in 31733180, edoxaban and apixaban not superior to standard care or vitamin K antagonist in 34449183 and 35583186, bleeding excess with added clopidogrel in 32223116 and 32865376), while several adequately sized trials are registered to report from 2027. The latest meta-analysis in the subset (29516608) predates all of them. Guideline position unverified (guideline extracts not yet retrieved); equipoise judged on trial evidence only.
-
-Feasibility for the owner: Entirely within the owner's methods with public data.
-
-Next three actions:
-
-1. Register the protocol on PROSPERO with the readout-triggered update rule
-2. Extract Kaplan-Meier curves and event counts from the nine key trials and build the reconstruction pipeline
-3. Check D8 candidates for duplication and agree a single owner of the question
-
-Full brief: [register/briefs/Q-011.md](register/briefs/Q-011.md)
-
-### 8. Q-024: Incretin-based therapy after myocardial infarction in people with obesity or diabetes: target trial emulation of cardiovascular and heart failure outcomes
+### 7. Q-024: Incretin-based therapy after myocardial infarction in people with obesity or diabetes: target trial emulation of cardiovascular and heart failure outcomes
 
 Composite 68.0. Status: candidate. Domains: D6. Target journal: JAMA Cardiology or European Heart Journal.
 
@@ -148,7 +130,7 @@ Next three actions:
 
 Full brief: [register/briefs/Q-024.md](register/briefs/Q-024.md)
 
-### 9. Q-025: Continuation or withdrawal of renin-angiotensin system inhibitors after myocardial infarction with preserved ejection fraction: a registry-based randomised trial
+### 8. Q-025: Continuation or withdrawal of renin-angiotensin system inhibitors after myocardial infarction with preserved ejection fraction: a registry-based randomised trial
 
 Composite 67.0. Status: candidate. Domains: D6. Target journal: European Heart Journal, Circulation or JAMA Cardiology.
 
@@ -166,29 +148,45 @@ Next three actions:
 
 Full brief: [register/briefs/Q-025.md](register/briefs/Q-025.md)
 
-### 10. Q-018: Value of information for early intervention in asymptomatic severe degenerative MR
+### 9. Q-011: Antithrombotic strategy after TAVI by atrial fibrillation status and CT leaflet thrombosis: reconstructed-IPD network meta-analysis with a pre-specified update at the next trial readouts
 
-Composite 65.0. Status: candidate. Domains: D4. Target journal: European Heart Journal or Circulation.
+Composite 65.0. Status: candidate. Domains: D3, D8. Target journal: European Heart Journal or JACC.
 
-Design: Patient-level Markov microsimulation with probabilistic sensitivity analysis and expected value of sample information
+Design: Collaborative individual patient data meta-analysis restricted to patients with an anticoagulation indication after TAVI, with reconstructed IPD only where trial groups decline, pre-specified updates at the 2027 to 2028 readouts, and HALT as a mediator analysed separately
 
-Why now: Observational evidence favours early surgery (PMID 40799133: cardiovascular death HR 0.17, 95% CI 0.07 to 0.40) but is single-centre; one randomised trial (NCT03389542, 424 participants) is not due until 2033, so a model can size what that trial and others can resolve.
+Why now: Trials in the appraised subset point in different directions (rivaroxaban inferior to antiplatelet therapy in 31733180, edoxaban and apixaban not superior to standard care or vitamin K antagonist in 34449183 and 35583186, bleeding excess with added clopidogrel in 32223116 and 32865376), while several adequately sized trials are registered to report from 2027. The latest meta-analysis in the subset (29516608) predates all of them. Guideline position unverified (guideline extracts not yet retrieved); equipoise judged on trial evidence only.
 
-Feasibility for the owner: Direct fit to the owner's skills.
+Feasibility for the owner: Entirely within the owner's methods with public data.
 
 Next three actions:
 
-1. Extract natural history and surgical outcome inputs from the stored records
-2. Define model structure and perspective
-3. Draft a PROSPERO-style protocol for the input synthesis
+1. Register the protocol on PROSPERO with the readout-triggered update rule
+2. Extract Kaplan-Meier curves and event counts from the nine key trials and build the reconstruction pipeline
+3. Check D8 candidates for duplication and agree a single owner of the question
 
-Full brief: [register/briefs/Q-018.md](register/briefs/Q-018.md)
+Full brief: [register/briefs/Q-011.md](register/briefs/Q-011.md)
+
+### 10. Q-004: PCI versus CABG in patients aged 75 years or older with multivessel or left main disease: target trial emulation in national registries
+
+Composite 64.0. Status: candidate. Domains: D1. Target journal: European Heart Journal or Circulation.
+
+Design: Target trial emulation using clone-censor-weight methods in a national registry linked to surgical and PCI audits
+
+Why now: Evidence conflicts and is mostly observational or a small subgroup: excess mortality with PCI in patients aged 74 or older (PMID 27009629) against no difference at 10 years in 575 elderly SYNTAXES patients (PMID 34082905); registry analyses in left main and NSTEMI favour CABG (PMIDs 37288564, 39601339).
+
+Feasibility for the owner: Registry access plausible through collaborators and visits but unconfirmed.
+
+Next three actions:
+
+1. Confirm registry access and available frailty proxies.
+2. Write the target trial protocol with clone-censor-weight analysis.
+3. Check outside the subset for recent age-specific PCI versus CABG analyses.
 
 ## Watch list (ranks 11 to 25)
 
-11. Q-004: PCI versus CABG in patients aged 75 years or older with multivessel or left main disease: target trial emulation in national registries (composite 64.0)
-12. Q-012: Cardiometabolic and neurohormonal drugs after TAVI: target trial emulation benchmarked against the DapaTAVI randomised result (composite 64.0)
-13. Q-023: Does the benefit of an invasive strategy in older patients with NSTE-ACS or MI depend on frailty and follow-up time? A patient-level synthesis of the older-patient invasive-strategy trials (composite 64.0)
+11. Q-012: Cardiometabolic and neurohormonal drugs after TAVI: target trial emulation benchmarked against the DapaTAVI randomised result (composite 64.0)
+12. Q-023: Does the benefit of an invasive strategy in older patients with NSTE-ACS or MI depend on frailty and follow-up time? A patient-level synthesis of the older-patient invasive-strategy trials (composite 64.0)
+13. Q-018: Value of information for early intervention in asymptomatic severe degenerative MR (composite 63.0)
 14. Q-003: Operator and hospital volume thresholds for complex PCI: natural-experiment analysis in a national registry (composite 62.0)
 15. Q-020: Heterogeneity of treatment effect of transcatheter tricuspid intervention by baseline risk, using reconstructed and trial-level data from the randomised trials, timed to the next pivotal readouts (composite 61.0)
 

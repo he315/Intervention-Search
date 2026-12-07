@@ -58,3 +58,31 @@ Survives with a narrower angle.
 The broad question is not scooped by a target-journal synthesis from 2024 to 2026, since the last target-journal aggregate synthesis of this decision I could verify is the 2020 Circulation paper (PMID 32794407), and no ongoing trial will settle the long-term question within 24 months. The question is, however, substantially occupied by lower-tier aggregate meta-analyses, one of which reports longer follow-up effects (PMIDs 37949356, 39166630), by a 2023 network meta-analysis (PMID 36265647), and by IPD analyses of the FFR-guided and LV-dysfunction strata (PMIDs 30596995, 40048661). The reconstructed-IPD method cannot support the stated effect-modification aims, so the proposal should be narrowed to the time-varying (RMST and flexible parametric) effect of revascularisation on MI, cardiac death and all-cause death in the long-follow-up trials, ideally by trial-level strata and with a pre-specified plan to add IPD from ISCHEMIA, REVIVED-BCIS2 and STICHES if the collaboration allows.
 
 Suggested changes: G3 should remain a pass but be annotated that the 2020 Circulation meta-analysis (PMID 32794407) is over 24 months old while several lower-tier meta-analyses since 2023 overlap, so the pooled-evidence novelty test must state how much new follow-up and events the reconstruction adds. G5 should be recorded as at risk, not clean: the aggregate pooled comparison is close to a repeat meta-analysis of the same trials, and the case for G5 rests only on the time-varying method and on long-term follow-up data, so it should be flagged as conditional. Novelty should fall by one point (from the scorer's value, which I did not see). Equipoise should stay unchanged, because the published syntheses reach conflicting conclusions on cardiovascular death (PMIDs 32794407 against 37949356 and 39166630) and guideline positions were not examined in this review.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+- PMID 42998244 (JAMA, 7 November 2026): ISCHEMIA-EXTEND long-term survival after initial invasive or conservative management of stable coronary disease. A single-trial long-term answer to the central survival question, published one month ago, and it shifts the evidence base the proposal would pool.
+- PMID 42998238 (Circulation, 7 November 2026): ISCHEMIA-CKD EXTEND, the same question in advanced CKD.
+- Many aggregate-data meta-analyses of revascularisation versus medical therapy in chronic coronary syndrome: PMID 39166630 (Eur J Clin Invest, Dec 2024), 38961354 (BMC Cardiovasc Disord, 2024), 37949356 (Hellenic J Cardiol, 2024), 41130952 (Crit Pathw Cardiol, 2026), a 2023 JACC: Cardiovascular Interventions meta-analysis of noncardiac mortality (not stored, outside the domain filter) (JACC Cardiovasc Interv, 2023, noncardiac mortality), 36265647 (Int J Cardiol, NMA, 2023), 39745105 (Catheter Cardiovasc Interv, NMA, 2025), 40581179 (women, 2025), 41949523 (JACC, 2026, CTO quality of life). None retrieved is a reconstructed-IPD time-varying analysis in a target journal, but my search (title/abstract terms only) cannot show that none exists.
+
+### Ongoing trials
+- NCT07349979: PCI plus GDMT versus GDMT alone, ischaemic cardiomyopathy and reduced LVEF; 1154 estimated; primary completion 2028-01-30 (not yet recruiting). Overlaps the LV-function stratum only.
+- No other adequately powered revascularisation-versus-medical-therapy trial in chronic coronary syndrome retrieved with completion inside 24 months. NCT05865600 (570, 2026-09-01) concerns perfusion-guided strategy, and I did not verify its comparison.
+
+### Editor objections
+- The defining trials have mature long-term follow-up; ISCHEMIA-EXTEND now exists, so the incremental information from reconstruction is small.
+- Reconstructed IPD cannot support credible effect-modification claims by ischaemia burden, anatomy or LV function, because those covariates are not on Kaplan-Meier curves.
+- Pooling PCI, CABG, FFR-guided and sham-controlled designs in one network breaks transitivity; outcome definitions (spontaneous MI, cardiac death) differ across trials.
+- Crowded field; 2023 to 2026 meta-analyses reach similar conclusions, and a time-varying hazard story is a methods refinement, not a practice change.
+- Population-level answers are better served by actual IPD (ISCHEMIA-led collaboration), which the owner may not control.
+
+### Verdict
+Survives with a narrower angle: the broad question is largely addressed by ISCHEMIA-EXTEND and the many meta-analyses, so retain only a true IPD or time-varying analysis of a specific unresolved stratum (for example reduced LVEF or left main) and re-score after reading PMID 42998244 in full.
+
+### Main-session response
+
+Objection partly holds: reconstructed IPD cannot test effect modification by covariates absent from Kaplan-Meier curves, so the primary analysis is restricted to strata reported as separate curves (LV function, left main) and ISCHEMIA-EXTEND (42998244) enters as the longest follow-up. Scores unchanged because novelty is already 2 and design 3.

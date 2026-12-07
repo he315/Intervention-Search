@@ -66,3 +66,32 @@ survives with a narrower angle
 The question is unanswered: no synthesis or randomised trial of surveillance with a response was found, the only direct empirical attempts are small single-centre before-and-after studies (PMID 38213306, PMID 37973786) that are inconclusive, and the leading research group describes management and outcomes as requiring further research (PMID 41882681). G3 appears to hold on the retrieved registry evidence, with the keyword-search caveat above. The weakness is the response arm and the design: the evidence for a treatment response rests on MANAGE (PMID 29900874), and a stepped-wedge registry trial would struggle with exposure and event capture and with temporal confounding as surveillance becomes standard. The narrower angle is a staged programme: first a decision model with value-of-information analysis and a target trial emulation using staggered adoption of surveillance across hospitals or regions with linked laboratory data, to size the effect and define the response bundle, then a pragmatic randomised trial of a defined response (for example anticoagulant, statin and cardiology review) within injury-positive patients.
 
 Suggested changes: G3 stays pass, with a note that the keyword registry search covers trial registrations only and that the observational cohorts (NCT02573532, NCT05812248) will report in 2027 but do not answer the comparison. G5 should be recorded as a conditional pass: not a repeat meta-analysis, but weak if reduced to another before-and-after single-region analysis, as PMID 38213306 already shows. Reduce Equipoise from its current level by about one point, to reflect that guideline groups already recommend some surveillance and that the real equipoise sits in the response and in the effect of detection, not in testing as such. Keep Novelty unchanged or reduce by at most half a point, since the question has been framed in target-journal editorials (an out-of-store publication) and tested in small cohorts, although no definitive evidence exists. Design credibility should fall by one point for the stepped-wedge registry-based form as proposed, and the proposed primary design should be changed as above.
+
+
+## Monthly adversarial check, 7 December 2026
+
+Independent reviewer given only the PICO; sources were the store, PubMed E-utilities, the ClinicalTrials.gov API v2 and the web, accessed on 7 December 2026. Identifiers not held in the store are described rather than cited.
+
+### Existing syntheses or analyses
+No randomised trial, systematic review or meta-analysis of routine postoperative troponin surveillance with a protocolised response versus clinically triggered testing was found in PubMed (searches 2022 to 2026, several term sets; 36 and 40 hits screened by title). Related items are not answers: PMID 41882681 (Perioper Med, March 2026, editorial by Dissanayake, Devereaux and colleagues) argues for routine MINS monitoring and states that management strategies and outcomes need further research; PMID 39872652 (CJC Open, retrospective chart review of MINS management); PMID 36722187 (Eur J Anaesthesiol, 2023, cost-effectiveness of systematic hs-cTnT screening versus usual care); PMID 39438401 (Canadian survey of surveillance practice, showing uptake is already widespread); PMID 40884771 (Circulation, ivabradine RCT in noncardiac surgery, an intervention trial, not surveillance). Local store: no matching record of a trial or review.
+
+### Ongoing trials
+- NCT05859620: screening and response system after noncardiac surgery, 900, primary completion 2026-12, status active not recruiting. Feasibility and medicoeconomic aims, explicitly generating data for a future outcomes RCT, so it is a precursor, not a competitor.
+- NCT06768034 (SYNERGY pilot): randomised referral to specialised cardiovascular care after MINS, n=100, primary completion 2027-05, not yet recruiting. Feasibility endpoints. A definitive trial of the response arm is likely to follow.
+- NCT06279000: colchicine placebo-controlled RCT, n=880, completion 2028-03-30, tests an intervention not a strategy.
+- NCT07850492: troponin kinetics cohort, n=650, 2027-05-31; observational.
+No adequately powered RCT of the exact comparison is registered that would report within 24 months (CT.gov searches only; ISRCTN not searched).
+
+### Editor objections
+- Strategy confounds two things (testing and treatment); a null result could reflect an ineffective response, not futility of surveillance.
+- Needs a very large, cluster or stepped-wedge design with cross-over contamination; MINS treatment evidence (colchicine, secondary prevention) is itself unsettled, so a protocolised response lacks a proven active ingredient.
+- Practice is shifting to routine monitoring in Canada, eroding equipoise and control-arm integrity.
+- Likely better suited to a perioperative or anaesthesia journal than Circulation or JACC unless very large.
+- The interventional cardiology link (invasive management) is weak.
+
+### Verdict
+Survives with a narrower angle: no answering trial is registered, but the response arm lacks a proven component and the pilots (NCT05859620, NCT06768034) are the likelier route, so reframe around the MINS response or a pragmatic registry-based or stepped-wedge implementation trial.
+
+### Main-session response
+
+Objection accepted as in October; the feasibility pilots (NCT05859620, NCT06768034) are precursors, and the brief's stepped-wedge design is kept with the response arm specified as the tested component. Scores unchanged.
