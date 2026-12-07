@@ -1,0 +1,162 @@
+{
+  "window": [
+    "2026-09-08",
+    "2026-12-07"
+  ],
+  "journals": {
+    "European Heart Journal": {
+      "crossref_items": 4940,
+      "in_scope_by_text_rules": 1382,
+      "indexed_in_pubmed": 36,
+      "missing_from_store": 7
+    },
+    "Circulation": {
+      "crossref_items": 4729,
+      "in_scope_by_text_rules": 1154,
+      "indexed_in_pubmed": 30,
+      "missing_from_store": 1
+    },
+    "Journal of the American College of Cardiology": {
+      "crossref_items": 1686,
+      "in_scope_by_text_rules": 999,
+      "indexed_in_pubmed": 32,
+      "missing_from_store": 1
+    },
+    "JAMA Cardiology": {
+      "crossref_items": 94,
+      "in_scope_by_text_rules": 7,
+      "indexed_in_pubmed": 7,
+      "missing_from_store": 1
+    },
+    "New England Journal of Medicine": {
+      "crossref_items": 272,
+      "in_scope_by_text_rules": 12,
+      "indexed_in_pubmed": 12,
+      "missing_from_store": 0
+    },
+    "The Lancet": {
+      "crossref_items": 383,
+      "in_scope_by_text_rules": 7,
+      "indexed_in_pubmed": 7,
+      "missing_from_store": 0
+    },
+    "JAMA": {
+      "crossref_items": 533,
+      "in_scope_by_text_rules": 9,
+      "indexed_in_pubmed": 9,
+      "missing_from_store": 0
+    },
+    "BMJ": {
+      "crossref_items": 746,
+      "in_scope_by_text_rules": 0,
+      "indexed_in_pubmed": 0,
+      "missing_from_store": 0
+    },
+    "Nature Medicine": {
+      "crossref_items": 182,
+      "in_scope_by_text_rules": 0,
+      "indexed_in_pubmed": 0,
+      "missing_from_store": 0
+    }
+  },
+  "missing": [
+    {
+      "journal": "European Heart Journal",
+      "doi": "10.1093/eurheartj/ehag802",
+      "pmid": "42856041",
+      "title": "Ethnicity does not equal region and patient-level evidence should always prevail over aggregate-data inference: the treatment effects of clopidogrel are consistent across Asian and non-Asian regions of enrolment",
+      "pub_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "journal": "European Heart Journal",
+      "doi": "10.1093/eurheartj/ehag860",
+      "pmid": "43021588",
+      "title": "Prevalence-dependent thresholding and the safety of ruling out left main disease",
+      "pub_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "journal": "European Heart Journal",
+      "doi": "10.1093/eurheartj/ehag923",
+      "pmid": "43031493",
+      "title": "Alcohol and cardiovascular disease: inter-organ crosstalk, microvascular dysfunction, and cardiovascular ageing",
+      "pub_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "journal": "European Heart Journal",
+      "doi": "10.1093/eurheartj/ehag900",
+      "pmid": "43130488",
+      "title": "APOE variants: impact on anthracycline-induced cardiotoxicity and age-related damage",
+      "pub_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "journal": "European Heart Journal",
+      "doi": "10.1093/eurheartj/ehag956",
+      "pmid": "43131125",
+      "title": "Cardiac ischaemia/reperfusion injury is regulated by MItRF via PCBP2-mediated alternative splicing of THAP3",
+      "pub_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "journal": "European Heart Journal",
+      "doi": "10.1093/eurheartj/ehag964",
+      "pmid": "43081657",
+      "title": "Frailty and obesity in contemporary long term mechanical circulatory support: frequently co-existing and additive risk factors",
+      "pub_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "journal": "European Heart Journal",
+      "doi": "10.1093/eurheartj/ehag992",
+      "pmid": "43115014",
+      "title": "Acute aortic events after surgical aortic valve replacement: the unanswered questions beyond aortic diameter",
+      "pub_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "journal": "Circulation",
+      "doi": "10.1161/circulationaha.126.081410",
+      "pmid": "42708184",
+      "title": "HNRNPK Lactylation Amplifies Inflammation and Exacerbates Myocardial Ischemia/Reperfusion Injury by Regulating Jag2 Splicing",
+      "pub_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "journal": "Journal of the American College of Cardiology",
+      "doi": "10.1016/j.jacc.2026.09.037",
+      "pmid": "42909452",
+      "title": "Sirolimus-Coated Balloon Angioplasty for Femoropopliteal Artery Disease Without Tissue Loss",
+      "pub_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "journal": "JAMA Cardiology",
+      "doi": "10.1001/jamacardio.2026.4222",
+      "pmid": "42814420",
+      "title": "No-Touch vs Conventional Vein Grafts in Coronary Surgery",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Comparative Study"
+      ]
+    }
+  ],
+  "summary": {
+    "indexed_in_scope": 133,
+    "missing": 10,
+    "completeness": 0.925
+  }
+}

@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 6 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 7 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -157,7 +157,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07536802 | AMPACT | Adenosine Pre-Medication in Primary Percutaneous Coronary Intervention | 1148 | 2026-05-30 () | recruiting | D1, D6 |
 | NCT03355456 |  | Low Voltage-Directed Catheter Ablation for Atrial Fibrillation | 250 | 2026-05-31 () | recruiting | D6 |
 | NCT03787745 | iPOST2 | Ischemic Postconditioning in STEMI Patients Treated With Primary PCI | 1800 | 2026-05-31 () | recruiting | D6 |
-| NCT05393557 | UPFRONT-STEMI | Upfront Premedication For Reduction of Microvascular Obstruction and No-reflow in Treating ST-segmen | 626 | 2026-05-31 () | not yet recruiting | D6 |
+| NCT05393557 | UPFRONT-STEMI | Upfront Premedication For Reduction of Microvascular Obstruction and No-reflow in Treating ST-segmen | 626 | 2026-05-31 () | unknown | D6 |
 | NCT07394959 | HISTORY | Hydration Guided by Remote Dielectric Sensing (ReDS) System for Preventing Acute Kidney Injury in El | 320 | 2026-05-31 () | recruiting | D1, D6 |
 | NCT04989257 |  | 24-month Ticagrelor-based Dual-antiplatelet Therapy Versus Clopidogrel-based Dual-antiplatelet theRa | 3488 | 2026-06 () | unknown | D1, D6, D8 |
 | NCT05366452 | ULYSS | Evaluation of the Efficacy of Early Implantation of a Percutaneous Left Ventricular Assist Devices i | 204 | 2026-06 () | recruiting | D2, D6 |
@@ -199,7 +199,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT04634266 | TRIC-I-HF | TRICuspid Intervention in Heart Failure Trial | 360 | 2026-07-01 () | active not recruiting | D2, D5 |
 | NCT05320263 | pc-ASTER | Contact Aspiration Versus Stent Retriever for Recanalisation of Acute Stroke Patients With Basilar A | 480 | 2026-07 () | recruiting | D4 |
 | NCT05508256 | CABA-HFPEF | CAtheter-Based Ablation of Atrial Fibrillation Compared to Conventional Treatment in Patients With H | 1548 | 2026-07 () | recruiting | D6, D8 |
-| NCT06684171 |  | Comparison of Transcatheter Edge-to-edge Repair Using Echo Only with Echo Combined with X Ray for Mi | 200 | 2026-07-01 () | recruiting | D4, D6 |
+| NCT06684171 |  | Comparison of Transcatheter Edge-to-edge Repair Using Echo Only with Echo Combined with X Ray for Mi | 200 | 2026-07-01 () | unknown | D4, D6 |
 | NCT07002658 | EndOSiC | Clinical Impact of Surgical Wound Morbidity According to the Type of Saphenous Vein Harvesting Techn | 356 | 2026-07-01 () | not yet recruiting | D6 |
 | NCT07023510 |  | The VALVE-AI Trial | 8648 | 2026-07-01 () | recruiting | D3, D4, D5 |
 | NCT07275749 |  | Acetyl-leucine in Post-stroke Ataxia | 200 | 2026-07-01 () | recruiting | D4 |
@@ -279,7 +279,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06388148 | XL STROKE-2 | Endovascular Treatment for eXtra-Large Ischemic Stroke | 286 | 2026-10-31 () | recruiting | D4, D8 |
 | NCT06471036 | T2T | Test 2 Treat: Can we Improve the Testing and Treatment of High Cholesterol in Patients Who Have Been | 400 | 2026-10-31 () | recruiting | D1 |
 | NCT05371470 |  | Voice Analysis Technology to Detect and Manage Depression and Anxiety in Cardiac Rehabilitation | 200 | 2026-11 () | enrolling by invitation | D6 |
-| NCT06125925 |  | Catheter Ablation in Atrial Fibrillation Patients With HFpEF (STABLE-SR IV Trial) | 436 | 2026-11 () | recruiting | D2, D6 |
+| NCT06125925 |  | Catheter Ablation in Atrial Fibrillation Patients With HFpEF (STABLE-SR IV Trial) | 436 | 2026-11 () | unknown | D2, D6 |
 | NCT06530641 |  | Evaluation of Clinical Impact of the Type of Cardioplegia Used in the Patient Undergoing Major Cardi | 600 | 2026-11 () | recruiting | D2, D6 |
 | NCT06559241 | RECAST-MT | Remote Ischemic Conditioning for Acute Ischemic Stroke Treated With Mechanical Thrombectomy（RECAST-M | 2105 | 2026-11 () | recruiting | D4 |
 | NCT07385092 | COME ON NOW | Continuous Vital Sign Monitoring Versus Routine Spot-checks in Patients After Non-cardiac Surgery | 264 | 2026-11-01 () | recruiting | D6 |
@@ -296,7 +296,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05349955 | GUARD | Effects and Safety of Diabetic GUideline Algorithm Implementation Performed by Primary Care Physicia | 5600 | 2026-11-30 () | recruiting | D6, D8 |
 | NCT05635877 |  | Effects of Low-dose Esmolol on Myocardial Injury After Non-cardiac Surgery in Elderly Frail Patients | 2000 | 2026-11-30 () | recruiting | D7 |
 | NCT06225453 |  | Individualized Versus Conventional Perioperative Blood Pressure Management | 1896 | 2026-11-30 () | active not recruiting | D1, D6 |
-| NCT06580717 |  | ENavogliflozin DElivering Alleviation of Ventricular Diastolic Dysfunction in nonObstRuctive Hypertr | 200 | 2026-11-30 () | recruiting | D3 |
+| NCT06580717 |  | ENavogliflozin DElivering Alleviation of Ventricular Diastolic Dysfunction in nonObstRuctive Hypertr | 200 | 2026-11-30 () | unknown | D3 |
 | NCT06845826 | CERMIT | Point-of-Care Troponin Testing in the Emergency Department | 1552 | 2026-11-30 () | active not recruiting | D6 |
 | NCT07139314 | TIMERS-2 | Timing of Anticoagulation After Emergency Endovascular Therapy for Acute Ischemic Stroke With Atrial | 240 | 2026-11-30 () | recruiting | D4, D6, D8 |
 | NCT07171580 | TPD-REACH | Tailoring Post Discharge - Remote Education and Access for Cardiac Health | 300 | 2026-11-30 () | not yet recruiting | D1, D6 |

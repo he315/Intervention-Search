@@ -233,6 +233,7 @@ def cmd_monthly(args):
     idx = _index()
     key = f"{today.year:04d}-{today.month:02d}"
     if args.maintenance:
+        t0 = time.monotonic()
         changed = store.gzip_old_partitions(12)
         print(f"gzipped {len(changed)} partitions")
         idx = _index()
@@ -243,7 +244,10 @@ def cmd_monthly(args):
         comp = completeness(idx, today)
         config.save_json(config.DATA / "validation" / f"completeness_{today.isoformat()}.json", comp)
         print("completeness:", comp["summary"])
-        trends.update(recount_recent_months=6, deadline=time.monotonic() + 6 * 60)
+        # Keep the whole command under eight minutes; an unfinished recount is resumed with `trends --recount 6`.
+        res = trends.update(recount_recent_months=6, deadline=max(t0 + 7 * 60, time.monotonic() + 30))
+        if not res.get("complete"):
+            print("trend recount unfinished; run: python3 -m src.run trends --recount 6 --minutes 7")
         return 0
     narrative = config.load_json(config.STATE / "monthly_narrative.json", {})
     if narrative.get("month") != key:
