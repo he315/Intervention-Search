@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-07 08:57 (Europe/London), daily.
+- Last run: 2026-12-08 09:00 (Europe/London), daily.
 - Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 57715 (Tier A 117, Tier B 2173, Tier C 35796, Tier D 19625, untiered 4).
+- Records in the store: 57775 (Tier A 117, Tier B 2176, Tier C 35821, Tier D 19657, untiered 4).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-07 |
-| europepmc | ok | 2026-12-07 |
-| medrxiv | ok | 2026-12-07 |
-| crossref | ok | 2026-12-07 |
-| ctgov | ok | 2026-12-07 |
+| pubmed | ok | 2026-12-08 |
+| europepmc | ok | 2026-12-08 |
+| medrxiv | ok | 2026-12-08 |
+| crossref | ok | 2026-12-08 |
+| ctgov | ok | 2026-12-08 |
 
 Warnings:
 
@@ -107,7 +107,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W50](outputs/weekly/2026-W50.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-07](outputs/daily/2026/2026-12-07.md)
+- Daily: [2026-12-08](outputs/daily/2026/2026-12-08.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 

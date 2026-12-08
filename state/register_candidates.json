@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "record": "43146356",
+    "qid": "Q-016",
+    "hits": [
+      "teer",
+      "heart failure"
+    ],
+    "trial_overlap": []
+  },
+  {
+    "record": "43149420",
+    "qid": "Q-028",
+    "hits": [
+      "myocardial injury after noncardiac surgery",
+      "perioperative"
+    ],
+    "trial_overlap": []
+  }
+]

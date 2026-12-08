@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 7 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 8 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -249,6 +249,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06615609 | SMART | "Smart Family Doctor" Assisted Comprehensive Management of Secondary Prevention Among Post Coronary  | 536 | 2026-09-15 () | recruiting | D1, D6 |
 | NCT05910476 |  | Comparative Study of Rosuvastatin/Ezetimib 20/10 mg and Atovastatin/Ezetimib 40/10 mg (TOLERANT Tria | 200 | 2026-09-22 () | active not recruiting | D1, D6 |
 | NCT05765370 |  | LDL Cholesterol TARGETs in OLDer Patients (Age≥75 Years) With ASCVD (TARGET OLD) | 4200 | 2026-09-24 () | recruiting | D1, D6 |
+| NCT06388148 | XL STROKE-2 | Endovascular Treatment for eXtra-Large Ischemic Stroke | 296 | 2026-09-27 () | recruiting | D4, D6, D8 |
 | NCT07202143 | MIRACLE-2 | Methylprednisolone for Stroke With Large Infarct Core and Post-stroke Lymphocytopenia | 200 | 2026-09-30 () | recruiting | D4 |
 | NCT07443982 | AMI-HOPE | Acute Myocardial Infarction - Allied Health-Oriented Patient-centered Digitally-Enabled Care | 1633 | 2026-09-30 () | active not recruiting | D6 |
 | NCT07648693 |  | Evaluation of the Safety and Effectiveness of CHORDS® Cerebral Protection System During TAVR: DUET T | 240 | 2026-09-30 () | recruiting | D3, D4 |
@@ -276,7 +277,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT04143646 | NET-IPP | New Technologies for Intensive Prevention Programs - NET-IPP | 864 | 2026-10-30 () | active not recruiting | D6, D8 |
 | NCT05937685 | BP-REACH | Reducing Blood Pressure in Patients With High Cardiovascular Risk | 546 | 2026-10-30 () | active not recruiting | D6 |
 | NCT06014047 |  | Radial Artery Versus No-touch Saphenous Vein | 774 | 2026-10-30 () | not yet recruiting | D1, D6 |
-| NCT06388148 | XL STROKE-2 | Endovascular Treatment for eXtra-Large Ischemic Stroke | 286 | 2026-10-31 () | recruiting | D4, D8 |
 | NCT06471036 | T2T | Test 2 Treat: Can we Improve the Testing and Treatment of High Cholesterol in Patients Who Have Been | 400 | 2026-10-31 () | recruiting | D1 |
 | NCT05371470 |  | Voice Analysis Technology to Detect and Manage Depression and Anxiety in Cardiac Rehabilitation | 200 | 2026-11 () | enrolling by invitation | D6 |
 | NCT06125925 |  | Catheter Ablation in Atrial Fibrillation Patients With HFpEF (STABLE-SR IV Trial) | 436 | 2026-11 () | unknown | D2, D6 |
@@ -571,9 +571,10 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05918861 | dal-GenE-2 | Effect of Dalcetrapib on CV Risk in a Genetically Defined Population With a Recent ACS | 2000 | 2027-08 () | recruiting | D6 |
 | NCT06472336 |  | IntraCranial Atherosclerosis Related Large-vessel Occlusion Treated With Urgent Stenting (ICARUS) | 498 | 2027-08 () | recruiting | D4, D8 |
 | NCT07077057 | TITAN-OMI | Ticino Artificial InTelligence integrAtioN for Occlusion Myocardial Infarction | 500 | 2027-08 () | recruiting | D1, D6 |
-| NCT07440381 | PERSUADE | triPle Oral thERapy With Bempedoic Acid vs uSual Care in Early Lipid Management of Patients With acU | 600 | 2027-08 () | not yet recruiting | D6 |
+| NCT07440381 | PERSUADE | triPle Oral thERapy With Bempedoic Acid vs uSual Care in Early Lipid Management of Patients With acU | 600 | 2027-08 () | recruiting | D6 |
 | NCT07699679 | PHOTON | Photobiomodulation in Coronary Artery Bypass Grafting With No-Touch vs Conventional Saphenous Vein H | 292 | 2027-08 () | not yet recruiting | D6 |
 | NCT07734831 | TELEREHAB-BR | TELEREHAB-BR: Cardiovascular Rehabilitation Models Trial | 219 | 2027-08 () | not yet recruiting | D6 |
+| NCT07977918 |  | Comparison Of Short-Term Versus Standard-Duration DAPT After DES Implantation: Impact on Ischemic an | 350 | 2027-08 () | not yet recruiting | D1, D6, D8 |
 | NCT03288207 |  | Tailoring Mobile Health Technology to Reduce Obesity and Improve Cardiovascular Health in Resource-L | 325 | 2027-08-04 () | recruiting | D1, D6 |
 | NCT07898696 | REFLOW AMI | Reducing Slow/No-Reflow With Prophylactic High-Dose Intracoronary Adenosine Protocol in ST-Elevation | 660 | 2027-08-14 () | recruiting | D1, D6 |
 | NCT04077762 | REBIRTH | Radial vs. State-Of-The-Art Femoral Access for Bleeding and Access Site Complication Reduction in Ca | 3266 | 2027-08-19 () | recruiting | D1, D6 |
@@ -686,6 +687,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06952387 | PREMIUM | PeRsonalized Blood prEssure Management on Postoperative Complications and Mortality in hIgh-risk Pat | 1624 | 2027-12 () | recruiting | D6, D7 |
 | NCT06955260 | EMPA-HEART-3 | SGLT2 Inhibition With Empagliflozin in Fontan Circulatory Failure | 410 | 2027-12 () | recruiting | D2, D3 |
 | NCT07080684 | STELAR | Short-Term Dual Antiplatelet Therapy With Early Transi-tion to Low-dose Antiplatelet Monotherapy Usi | 1000 | 2027-12 () | not yet recruiting | D1, D4, D6, D8 |
+| NCT07194265 | PARADIGM | A Clinical Trial Assessing the Safety and Effectiveness of the DurAVR® THV System | 1650 | 2027-12 () | recruiting | D3 |
 | NCT07359807 | MAGICAL SFA | A Study Comparing the MAGICTouch™ Sirolimus-coated Balloon With a Paclitaxel-coated Balloon for Trea | 478 | 2027-12 () | not yet recruiting | D1 |
 | NCT07469371 | CLEAR-AS | CLEAR-AS: CT-FFR-Guided Revascularization in Patients With Severe Aortic Stenosis | 300 | 2027-12-01 () | recruiting | D1, D3, D6 |
 | NCT07813416 |  | The mHTX APP Program | 200 | 2027-12-01 () | enrolling by invitation | D1, D6 |
@@ -1127,7 +1129,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07579169 | DOSE-PCI | Comparison of Operator Radiation Exposure During Percutaneous Coronary Intervention Between Left Dis | 748 | 2029-04-21 () | recruiting | D1 |
 | NCT07803679 |  | A Trial Assessing the Effectiveness of Evolocumab in Reducing the Plaque Burden in Participants With | 308 | 2029-04-30 () | not yet recruiting | D1 |
 | NCT06203860 | ProtecT-2-D | The Cardio-Metabolic Clinic | 1600 | 2029-05-01 () | recruiting | D1, D2, D6 |
-| NCT07194265 | PARADIGM | A Clinical Trial Assessing the Safety and Effectiveness of the DurAVR® THV System | 1650 | 2029-05 () | recruiting | D3 |
 | NCT07314138 | MICRA-HYBRID | Multivessel Minimally Invasive Coronary Bypass Grafting as HYBRID Revascularization Versus Conventio | 250 | 2029-05-01 () | recruiting | D1, D6 |
 | NCT07541014 |  | TeleheartCR vs. Clinic-Based Cardiac Rehabilitation After Acute Coronary Syndrome | 250 | 2029-05 () | recruiting | D6 |
 | NCT07642427 | aSAH-ASA | Early Prophylactic Aspirin for Aneurysmal Subarachnoid Hemorrhage | 388 | 2029-05 () | not yet recruiting | D4 |
@@ -1147,7 +1148,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07511257 | OVER-TIME II | Multicenter Trial of Antithrombotic Strategies in Acute Coronary Syndrome With Coronary Artery Ectas | 326 | 2029-06 () | recruiting | D1, D6, D8 |
 | NCT07516444 | TRIVITA | VDyne TriNova Transcatheter Tricuspid Valve Replacement Study to Evaluate Safety and Clinical Effica | 520 | 2029-06 () | recruiting | D5, D6 |
 | NCT07709208 | MARCER | Mitral Valve Edge-to-Edge Repair in Patients With Exercise-Induced Severe Mitral Regurgitation | 246 | 2029-06 () | recruiting | D4, D6 |
-| NCT07853716 | REFINE-CAC | REFINE-CAC Protocol: Risk Evaluation With AI-CPA + HCS For Patients IN Whom Calcium is confirmEd to  | 500 | 2029-06 () | not yet recruiting | D1 |
+| NCT07853716 | REFINE-CAC | REFINE-CAC Protocol: Risk Evaluation With AI-CPA + HCS For Patients IN Whom Calcium is confirmEd to  | 500 | 2029-06 () | recruiting | D1 |
 | NCT07954765 | TRIUMPH | Renal and Hepatic Artery Denervation Using Alcohol to Manage Type 2 Diabetes Mellitus and Hypertensi | 300 | 2029-06 () | not yet recruiting | D9 |
 | NCT07118345 |  | Early Prophylactic Decompressive Hemicraniectomy Following Endovascular Therapy in Large Hemispheric | 380 | 2029-06-19 () | recruiting | D4 |
 | NCT07023679 | tSGM-AMI | Stellate Ganglion Morphine Infiltration on Myocardial I/R Injury | 2588 | 2029-06-20 () | recruiting | D1, D2, D6, D7 |
