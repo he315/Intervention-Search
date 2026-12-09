@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 8 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 9 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -229,7 +229,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT04499859 | ROSUZET-AMI | Low Dose Rosuvastatin Plus Ezetimibe Versus High-dose Rosuvastatin in AMI | 3548 | 2026-08-30 () | recruiting | D1, D6 |
 | NCT04893291 | TRANSFORM II | Sirolimus-coated Balloon Versus Drug-eluting Stent in Native Coronary Vessels - TRANSFORM II | 1820 | 2026-08-30 () | active not recruiting | D1, D6 |
 | NCT07381569 |  | To Study the Safety and Efficacy of A Novel Intrauterine Estrogen-Releasing System in Induced Aborti | 200 | 2026-08-30 () | not yet recruiting | D1 |
-| NCT04045665 | PACES | Anticoagulation for New-Onset Post-Operative Atrial Fibrillation After CABG | 3200 | 2026-08-31 () | recruiting | D6, D8 |
 | NCT05552352 | VRAP-Heart | VRAP-Heart - Virtual Reality Assisted Patient Empowerment for Interventions in Structural Heart Dise | 300 | 2026-08-31 () | recruiting | D3 |
 | NCT05774262 | TELE-SPACER | Pacemaker Implantation Versus Cardioneuroablation for Functional Atrioventricular Block | 300 | 2026-08-31 () | recruiting | D6 |
 | NCT06118034 |  | Effect of Colchicine on Perioperative Anti-inflammatory Organ Injury in Cardiac Surgery | 768 | 2026-08-31 () | recruiting | D7 |
@@ -364,6 +363,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05703230 | PREPARATION | Effects of Preoperative Multidisciplinary Team Meetings for High-risk, Adult, Noncardiac Surgical Pa | 1200 | 2026-12-31 () | active not recruiting | D6 |
 | NCT05749874 | ABCD | Effects of Berberine on Preventing Cardiovascular Disease and Diabetes Mellitus | 2024 | 2026-12-31 () | active not recruiting | D6 |
 | NCT05759078 | INFERRCT | Effect of INtravenous FERRic Carboxymaltose Onmortality and Cardiovascular Morbidity, and Quality of | 1000 | 2026-12-31 () | recruiting | D6 |
+| NCT05857904 | CONFIDENT | Clinical Outcomes of CT-FFR Versus Angio-FFR-guided Strategy for Decision-Making in Patients With St | 4648 | 2026-12-31 () | active not recruiting | D1, D6, D7 |
 | NCT05931276 | BRAVO | CSP #2026 - Beta Blocker Dialyzability on Cardiovascular Outcomes | 2540 | 2026-12-31 () | recruiting | D6 |
 | NCT06007222 |  | Non-antithrombotic Therapy After Transcatheter Aortic Valve Implantation Trial | 400 | 2026-12-31 () | recruiting | D3, D6, D8 |
 | NCT06013020 |  | Century Clot-Guided Prophylactic Rivaroxaban for Post STEMI Complicating Left Ventricular Thrombus | 374 | 2026-12-31 () | recruiting | D1, D6, D8 |
@@ -616,6 +616,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
+| NCT04045665 | PACES | Anticoagulation for New-Onset Post-Operative Atrial Fibrillation After CABG | 3200 | 2027-10-01 () | recruiting | D6, D8 |
 | NCT04436978 | WOEST-3 | What is the Optimal Antithrombotic Strategy in Patients With Atrial Fibrillation Undergoing PCI? | 2000 | 2027-10-01 () | recruiting | D1, D6, D8 |
 | NCT05064202 | UNLOAD HF-CS | Unloading in Heart Failure Cardiogenic Shock | 456 | 2027-10-01 () | not yet recruiting | D2, D6 |
 | NCT05556512 | SURMOUNT-MMO | A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesit | 15374 | 2027-10 () | active not recruiting | D1, D6 |
@@ -627,7 +628,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07028593 | CP-MINS | Effects of Ciprofol on Myocardial Injury After Non-cardiac Surgery in Video-Assisted Thoracoscopic S | 1058 | 2027-10 () | recruiting | D6, D7 |
 | NCT07087379 | PISTNT | Perioperative Intensive Statin Therapy for Neuroprotection in TAVR（PISTNT） | 500 | 2027-10-01 () | not yet recruiting | D1, D3 |
 | NCT07135258 | STRICT-4-FUN | Atrial Fibrillation: In Search for the Optimal Target for Rate Control | 200 | 2027-10-01 () | not yet recruiting | D6 |
-| NCT07834372 | REWRITE-CAD | REWRITE-CAD Protocol: Risk Evaluation With AI-CPA to Reduce Progression and Improve Lifetime Care fo | 350 | 2027-10 () | not yet recruiting | D1 |
+| NCT07834372 | REWRITE-CAD | REWRITE-CAD Protocol: Risk Evaluation With AI-CPA to Reduce Progression and Improve Lifetime Care fo | 350 | 2027-10 () | recruiting | D1 |
 | NCT05573633 | FAWATCH | Diagnosis of Postoperative Atrial Fibrillation by a Smartwatch | 324 | 2027-10-06 () | recruiting | D6 |
 | NCT07332494 | DigiCare-CHD | Digital Remote Management for Care and Continuous Optimization Versus Usual Care in Patients With Co | 792 | 2027-10-10 () | active not recruiting | D1, D6 |
 | NCT05361421 |  | Effect of Intensive LDL-cholesterol Targeting for Elderly Patients With Cardiovascular Disease: I-OL | 1200 | 2027-10-15 () | active not recruiting | D1, D6 |
@@ -1055,7 +1056,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07720349 | HeartCheck | Digital Long-term Follow-up of Patients With Coronary Artery Disease | 630 | 2028-12-31 () | recruiting | D6 |
 | NCT07738575 | HOME-TAVI | Same-Day Versus Standard Hospital Discharge After TAVI (HOME-TAVI) | 764 | 2028-12-31 () | recruiting | D3 |
 | NCT07741383 |  | A Study on the Efficacy and Safety of TEER Combined With Electrical Cardioversion in Patients With S | 570 | 2028-12-31 () | recruiting | D4, D8 |
-| NCT07760922 |  | Tirofiban Combined With Aspirin in Moderate Ischemic Stroke | 1168 | 2028-12-31 () | not yet recruiting | D4, D6, D8 |
+| NCT07760922 |  | Tirofiban Combined With Aspirin in Moderate Ischemic Stroke | 1168 | 2028-12-31 () | recruiting | D4, D6, D8 |
 | NCT07830277 | DRBEYOND2 | Drug-Coated Balloon vs Aggressive Medical Management for High-Risk Symptomatic Intracranial Atherosc | 570 | 2028-12-31 () | not yet recruiting | D1, D4, D6, D8 |
 | NCT07920133 |  | Hs-CRP-Guided Colchicine Treatment Targets in Very-High-Risk Patients With Coronary Artery Disease A | 1768 | 2028-12-31 () | not yet recruiting | D1, D6 |
 | NCT07938528 | STENTLESS II | Strategy of Intracoronary Imaging Guided Drug-Coated Balloon Therapy for De Novo Lesions in Large Co | 2570 | 2028-12-31 () | not yet recruiting | D1, D6 |

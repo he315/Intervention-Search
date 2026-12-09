@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-08 09:00 (Europe/London), daily.
+- Last run: 2026-12-09 09:00 (Europe/London), daily.
 - Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 57775 (Tier A 117, Tier B 2176, Tier C 35821, Tier D 19657, untiered 4).
+- Records in the store: 57847 (Tier A 117, Tier B 2183, Tier C 35848, Tier D 19695, untiered 4).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-08 |
-| europepmc | ok | 2026-12-08 |
-| medrxiv | ok | 2026-12-08 |
-| crossref | ok | 2026-12-08 |
-| ctgov | ok | 2026-12-08 |
+| pubmed | ok | 2026-12-09 |
+| europepmc | ok | 2026-12-09 |
+| medrxiv | ok | 2026-12-09 |
+| crossref | ok | 2026-12-09 |
+| ctgov | ok | 2026-12-09 |
 
 Warnings:
 
@@ -53,7 +53,6 @@ Congresses:
 
 Randomised trials with at least 500 participants whose primary completion date falls in the period (registry dates, often estimated):
 
-- NCT05757869 LIBREXIA-AF: A Study of Milvexian Versus Apixaban in Participants With Atrial Fibrillation; N 20284; primary completion 2026-12-08 (type not stated); active not recruiting
 - NCT05457582 SHAWN: PCSK 9 Inhibitor Added to High-Intensity Statin Therapy to Prevent Cardiovascular Events in Patients With ACS ; N 1212; primary completion 2026-12-30 (type not stated); active not recruiting
 - NCT06577519 : Efficacy and Safety Study of Vicagrel in Patients With Acute Coronary Syndrome (ACS) Undergoing Percutaneous C; N 1000; primary completion 2026-12-30 (type not stated); recruiting
 - NCT03127631 RADICALPC: A Study for Cardiovascular and Lifestyle Risk Factors in Prostate Cancer Patients; N 5000; primary completion 2026-12-31 (type not stated); active not recruiting
@@ -74,6 +73,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT05703230 PREPARATION: Effects of Preoperative Multidisciplinary Team Meetings for High-risk, Adult, Noncardiac Surgical Patients; N 1200; primary completion 2026-12-31 (type not stated); active not recruiting
 - NCT05749874 ABCD: Effects of Berberine on Preventing Cardiovascular Disease and Diabetes Mellitus; N 2024; primary completion 2026-12-31 (type not stated); active not recruiting
 - NCT05759078 INFERRCT: Effect of INtravenous FERRic Carboxymaltose Onmortality and Cardiovascular Morbidity, and Quality of Life in I; N 1000; primary completion 2026-12-31 (type not stated); recruiting
+- NCT05857904 CONFIDENT: Clinical Outcomes of CT-FFR Versus Angio-FFR-guided Strategy for Decision-Making in Patients With Stable Chest; N 4648; primary completion 2026-12-31 (type not stated); active not recruiting
 - NCT05931276 BRAVO: CSP #2026 - Beta Blocker Dialyzability on Cardiovascular Outcomes; N 2540; primary completion 2026-12-31 (type not stated); recruiting
 - NCT06108414 : Low-dose Versus Standard-dose Rivaroxaban in Elderly Patients With Atrial Fibrillation; N 4374; primary completion 2026-12-31 (type not stated); recruiting
 - NCT06185530 SECURE: SECURE Trial: Stress Echocardiography With Carotid Ultrasound vs Routine CT Coronary Angiography in Chronic Co; N 2000; primary completion 2026-12-31 (type not stated); active not recruiting
@@ -102,12 +102,13 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT06848283 CAROTID-CARE: Randomized Controlled Trial on Carotid Atherosclerosis Screening in Asymptomatic Smokers and Hypertensive Adul; N 4780; primary completion 2027-02 (type not stated); not yet recruiting
 - NCT06989775 : BoxX-NoAF Clinical Trial; N 960; primary completion 2027-02 (type not stated); recruiting
 - NCT07320625 : Efficacy of Montelukast on STEMl Patients; N 512; primary completion 2027-02-01 (type not stated); recruiting
+- NCT04020263 LevoHeartShock: Effect of Early Use of Levosimendan Versus Placebo on Top of a Conventional Strategy of Inotrope Use on a Comb; N 610; primary completion 2027-02-03 (type not stated); recruiting
 
 ## Latest reports
 
 - Weekly: [2026-W50](outputs/weekly/2026-W50.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-08](outputs/daily/2026/2026-12-08.md)
+- Daily: [2026-12-09](outputs/daily/2026/2026-12-09.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
