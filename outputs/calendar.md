@@ -1,10 +1,9 @@
 # Calendar
 
-Updated 9 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 10 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
-- AHA Scientific Sessions 2026: 6 November 2026 to 9 November 2026, Chicago, USA. Source: https://professional.heart.org/en/meetings/scientific-sessions (accessed 2026-10-10).
 - PCR London Valves 2026: 22 November 2026 to 24 November 2026, London, United Kingdom. Source: https://www.pcronline.com/Courses/PCR-London-Valves (accessed 2026-11-16).
   - Late-breaker: Transcatheter tricuspid valve repair: meta-analysis of TRILUMINATE, Tri.fr and TRIC-I-HF (Top Late-Breaking Trials Part 1, 22 November 2026). Scoop risk for Q-020 (heterogeneity of transcatheter tricuspid treatment effect): a pooled analysis of the tricuspid TEER randomised trials will be presented; re-check Q-020 G3 and G5 once the presentation or paper appears. Not itself a rapid-synthesis opportunity because it is already a synthesis.
   - Late-breaker: 30-day outcomes of transcatheter paravalvular leak closure: the PARADIGM study. Single-arm 30-day outcomes; no randomised comparator, so no rapid synthesis is publishable.
@@ -518,6 +517,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07650578 | MILOU | Evaluation of Calcified Coronary Lesion Preparation With the Naviscore Scoring Balloon | 200 | 2027-06 () | not yet recruiting | D1, D6 |
 | NCT07697638 | SHINE | Coronary Laser Atherectomy System for Treatment of Coronary Artery Stenosis (SHINE) | 218 | 2027-06-01 () | not yet recruiting | D1, D6 |
 | NCT07864038 | AIDE-CP1 | AI-based Decision Support in Acute Chest Pain | 4500 | 2027-06 () | not yet recruiting | D6 |
+| NCT07983768 | SPASIMUS | Multicenter Prospective Randomized Comparative Study of SPAS Versus Manual Positioning | 900 | 2027-06 () | recruiting | D1 |
 | NCT07566091 | NOVA | Noninferiority Trial Of Sirolimus With Ascorbic Acid Versus Everolimus in All-comers | 2034 | 2027-06-15 () | recruiting | D1, D6 |
 | NCT07958275 | PERFUSE-TIME | Prolonged Versus Standard Inflation Duration of a Perfusion Drug-Coated Balloon in De Novo Coronary  | 360 | 2027-06-15 () | not yet recruiting | D1, D6 |
 | NCT06282042 | EMCAMI | Early Transcatheter Mitral Valve Repair After Myocardial Infarction | 250 | 2027-06-16 () | recruiting | D4, D6 |
@@ -562,6 +562,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07064109 | MCM-CATE-ACS | Multi-omics Characterization and Model Construction of Colchicine Anti-inflammatory Therapy Efficacy | 380 | 2027-07-01 () | recruiting | D6 |
 | NCT06470022 | COMPARE-TAVI | Comparison of Evolut FX Versus Sapien 3 Ultra Resilia. | 1370 | 2027-07-14 () | active not recruiting | D1, D3, D6 |
 | NCT06590012 | SIAT | SIALIDASE INHIBITION AS ANTIATHEROSCLEROTIC THERAPY | 1228 | 2027-07-15 () | active not recruiting | D1, D6 |
+| NCT07524335 | ASCAD-P | Aspirin in Subclinical Coronary Artery Disease: A Pilot Randomised Controlled Trial | 240 | 2027-07-21 () | recruiting | D1, D6, D8 |
 | NCT06355986 | AF-ALERT3 | Computerized Decision Support to Prevent Stroke in Atrial Fibrillation | 2500 | 2027-07-30 () | not yet recruiting | D9 |
 | NCT07036965 | COMBINATION 2P | Comparison of Different Pulsed Field Ablation Catheters in Atrial Fibrillation | 292 | 2027-07-30 () | recruiting | D6, D9 |
 | NCT06123767 | NOTICE-CAS | Innovative Application of Pressure Gradient Measurement in Internal Carotid Stenosis in Patients Und | 200 | 2027-07-31 () | not yet recruiting | D1 |
@@ -942,6 +943,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07744035 | ATTRACTION | Ablation With Transcatheter Edge-to-edge Repair for Atrial Functional Mitral Regurgitation and Atria | 384 | 2028-09-01 () | not yet recruiting | D4, D5, D6 |
 | NCT07815119 | PEARL-LAAC | TEE-Guided Versus CCTA-Guided Preprocedural Imaging for Left Atrial Appendage Closure | 590 | 2028-09-01 () | recruiting | D9 |
 | NCT07865221 |  | Pulsed Field Ablation for Paroxysmal Atrial Fibrillation: Clinical Efficacy and Left Atrial Function | 220 | 2028-09 () | not yet recruiting | D7 |
+| NCT07982403 | PROMPT-STEMI | Sequential Fibrinolysis With mproUK Preceded by Low-Dose tPA Before Facilitated PCI Versus Primary P | 290 | 2028-09 () | recruiting | D1, D6 |
 | NCT05353140 |  | LAAO Versus NOAC in Patients with AF and PCI | 1386 | 2028-09-20 () | recruiting | D1, D4, D6, D8, D9 |
 | NCT07875179 | IMPROVE-STEMI | IMPROVE-STEMI: pPCI Plus Low-dose r-SK in STEMI | 3300 | 2028-09-28 () | not yet recruiting | D1, D6 |
 | NCT04381936 | RECOVERY | Randomised Evaluation of COVID-19 Therapy | 70000 | 2028-09-30 () | recruiting | D6 |
