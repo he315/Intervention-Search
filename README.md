@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-10 08:58 (Europe/London), daily.
-- Result: OK.
+- Last run: 2026-12-11 08:57 (Europe/London), daily.
+- Result: DEGRADED, source failure: europepmc.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 57913 (Tier A 117, Tier B 2185, Tier C 35870, Tier D 19737, untiered 4).
+- Records in the store: 57995 (Tier A 117, Tier B 2186, Tier C 35888, Tier D 19800, untiered 4).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-10 |
-| europepmc | ok | 2026-12-10 |
-| medrxiv | ok | 2026-12-10 |
-| crossref | ok | 2026-12-10 |
-| ctgov | ok | 2026-12-10 |
+| pubmed | ok | 2026-12-11 |
+| europepmc | error: HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?quer | 2026-12-10 |
+| medrxiv | ok | 2026-12-11 |
+| crossref | ok | 2026-12-11 |
+| ctgov | ok | 2026-12-11 |
 
 Warnings:
 
@@ -108,7 +108,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W50](outputs/weekly/2026-W50.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-10](outputs/daily/2026/2026-12-10.md)
+- Daily: [2026-12-11](outputs/daily/2026/2026-12-11.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
