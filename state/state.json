@@ -760,30 +760,30 @@
     }
   },
   "watermarks": {
-    "pubmed:D1": "2026-12-11",
-    "pubmed:D2": "2026-12-11",
-    "pubmed:D3": "2026-12-11",
-    "pubmed:D4": "2026-12-11",
-    "pubmed:D5": "2026-12-11",
-    "pubmed:D6": "2026-12-11",
-    "pubmed:D7": "2026-12-11",
-    "pubmed:D8": "2026-12-11",
-    "pubmed:D9": "2026-12-11",
-    "pubmed:corrections": "2026-12-11",
-    "europepmc:preprints": "2026-12-10",
-    "medrxiv": "2026-12-11",
-    "ctgov": "2026-12-11",
-    "crossref": "2026-12-11"
+    "pubmed:D1": "2026-12-12",
+    "pubmed:D2": "2026-12-12",
+    "pubmed:D3": "2026-12-12",
+    "pubmed:D4": "2026-12-12",
+    "pubmed:D5": "2026-12-12",
+    "pubmed:D6": "2026-12-12",
+    "pubmed:D7": "2026-12-12",
+    "pubmed:D8": "2026-12-12",
+    "pubmed:D9": "2026-12-12",
+    "pubmed:corrections": "2026-12-12",
+    "europepmc:preprints": "2026-12-12",
+    "medrxiv": "2026-12-12",
+    "ctgov": "2026-12-12",
+    "crossref": "2026-12-12"
   },
   "last_runs": {
-    "daily": "2026-12-11",
+    "daily": "2026-12-12",
     "weekly": "2026-W50",
     "monthly": "2026-12",
     "quarterly": null
   },
   "source_health": {
     "pubmed": "ok",
-    "europepmc": "error: HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3APPR+AND+TITLE%3A%22stent%22&format=json&pageSize=1: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable.",
+    "europepmc": "ok",
     "medrxiv": "ok",
     "crossref": "ok",
     "ctgov": "ok"

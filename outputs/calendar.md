@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 10 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 12 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -145,7 +145,9 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05893498 | ALL-RISE | Advancing Cath Lab Results With FFRangio Coronary Physiology Assessment | 1924 | 2026-05 () | active not recruiting | D1, D6 |
 | NCT06329635 |  | Treatment of Vasospasm of Aneurysmal Subarachnoid Hemorrhage With Intrathecal Nicardipine - FAST-IT  | 396 | 2026-05 () | recruiting | D4 |
 | NCT06231966 |  | Randomized Comparison of Efficacy and Safety of High-intensity Rosuvastatin/Ezetimibe Combination Ve | 2462 | 2026-05-06 () | recruiting | D1, D6 |
+| NCT03787745 | iPOST2 | Ischemic Postconditioning in STEMI Patients Treated With Primary PCI | 1800 | 2026-05-08 () | active not recruiting | D6 |
 | NCT04250116 |  | Appropriate Duration of Anti-Platelet and Thrombotic Strategy After 12 Months in Patients With Atria | 960 | 2026-05-08 () | completed | D1, D6, D8 |
+| NCT04775914 | DANAMI4 | STEMI Treatment Optimization by Ischemic Postconditioning and IVUS Guidance | 2500 | 2026-05-08 () | active not recruiting | D1, D6 |
 | NCT06171802 | EMPAVR | EMPagliflozin After Aortic Valve Replacement | 206 | 2026-05-08 () | completed | D3 |
 | NCT06358313 |  | Concomitant Use of Clopidogrel With Atorvastatin or Rosuvastatin in Patients With Small Vessel Strok | 600 | 2026-05-10 () | recruiting | D4, D6, D8 |
 | NCT04825743 | CELEBRATE | A Phase 3 Study of Zalunfiban in Subjects With ST-elevation MI | 2463 | 2026-05-13 () | active not recruiting | D6, D8 |
@@ -155,7 +157,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07398911 | DIGITAL | 3-Dimensional Simulation Guided Transcatheter Aortic Valve Replacement in Aortic Regurgitation(DIGIT | 354 | 2026-05-30 () | enrolling by invitation | D3, D6 |
 | NCT07536802 | AMPACT | Adenosine Pre-Medication in Primary Percutaneous Coronary Intervention | 1148 | 2026-05-30 () | recruiting | D1, D6 |
 | NCT03355456 |  | Low Voltage-Directed Catheter Ablation for Atrial Fibrillation | 250 | 2026-05-31 () | recruiting | D6 |
-| NCT03787745 | iPOST2 | Ischemic Postconditioning in STEMI Patients Treated With Primary PCI | 1800 | 2026-05-31 () | recruiting | D6 |
 | NCT05393557 | UPFRONT-STEMI | Upfront Premedication For Reduction of Microvascular Obstruction and No-reflow in Treating ST-segmen | 626 | 2026-05-31 () | unknown | D6 |
 | NCT07394959 | HISTORY | Hydration Guided by Remote Dielectric Sensing (ReDS) System for Preventing Acute Kidney Injury in El | 320 | 2026-05-31 () | recruiting | D1, D6 |
 | NCT04989257 |  | 24-month Ticagrelor-based Dual-antiplatelet Therapy Versus Clopidogrel-based Dual-antiplatelet theRa | 3488 | 2026-06 () | unknown | D1, D6, D8 |
@@ -205,7 +206,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07683585 | EDAM | Comparative Effectiveness of Dual Antihypertensive Regimens in Patients After Percutaneous Coronary  | 207 | 2026-07 () | recruiting | D1 |
 | NCT05500443 | DANCODE | The DANish COronary DEcalcification (DANCODE) Trial | 400 | 2026-07-04 () | completed | D1, D6 |
 | NCT06521463 | SIMPLAAFY | SIMPLAAFY Clinical Trial | 1857 | 2026-07-07 () | active not recruiting | D9 |
-| NCT03812653 | Sleep SMART | Sleep for Stroke Management and Recovery Trial | 1892 | 2026-07-08 () | completed | D6 |
+| NCT03812653 | Sleep SMART | Sleep for Stroke Management and Recovery Trial | 6218 | 2026-07-08 () | completed | D6 |
 | NCT04036409 | OPTIMAL Stroke | Optimal Blood Pressure for the prevenTIon of Major vAscuLar Events in Stroke Patients | 4368 | 2026-07-08 () | completed | D6 |
 | NCT04040634 |  | Optimal Blood Pressure for the prevenTIon of Major vAscuLar Events in Patients With DIABETES Mellitu | 9476 | 2026-07-08 () | completed | D6 |
 | NCT04695106 | ADONIS-PCI | Dual Antithrombotic Therapy With Dabigatran and Ticagrelor in Patients With ACS and Non-valvular AF  | 1194 | 2026-07-11 () | recruiting | D1, D6, D8 |
@@ -225,6 +226,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05253677 | P4 | Precise Procedural and PCI Plan (P4) | 1090 | 2026-08-04 () | active not recruiting | D1, D6 |
 | NCT04258813 | ONE TEAM | Onco-primary Care Networking to Support TEAM-based Care | 313 | 2026-08-05 () | completed | D6 |
 | NCT06400940 |  | Prospective, Post-registration, Interventional, Randomized, in Parallel Groups, Multicenter Eurasian | 640 | 2026-08-17 () | recruiting | D4, D8 |
+| NCT06742567 | POTAMI | Apixaban Prophylaxis for Prevention of Left Ventricular Thrombus Following Anterior Myocardial Infar | 608 | 2026-08-18 () | completed | D6, D8 |
 | NCT04499859 | ROSUZET-AMI | Low Dose Rosuvastatin Plus Ezetimibe Versus High-dose Rosuvastatin in AMI | 3548 | 2026-08-30 () | recruiting | D1, D6 |
 | NCT04893291 | TRANSFORM II | Sirolimus-coated Balloon Versus Drug-eluting Stent in Native Coronary Vessels - TRANSFORM II | 1820 | 2026-08-30 () | active not recruiting | D1, D6 |
 | NCT07381569 |  | To Study the Safety and Efficacy of A Novel Intrauterine Estrogen-Releasing System in Induced Aborti | 200 | 2026-08-30 () | not yet recruiting | D1 |
@@ -287,7 +289,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05198791 | StratMedMINOCA | Stratified Medicine of Eplerenone in Acute Myocardial Infarction or Injury and no Obstructive Corona | 379 | 2026-11-18 () | active not recruiting | D6, D7 |
 | NCT07185295 | POLYPHEM | Short-term Interruption Versus Continuous Anticoagulation in Colorectal Polypectomy | 481 | 2026-11-18 () | active not recruiting | D6, D8 |
 | NCT07863531 |  | Multi-center Research Clinical Trial Protocol for Etiology-pathology and Repair Classification of Mi | 200 | 2026-11-19 () | not yet recruiting | D3, D4 |
-| NCT07928583 |  | To Evaluate The Efficacy And Safety Of Rivaroxaban In Combination With Aspirin Compared With Aspirin | 200 | 2026-11-26 () | not yet recruiting | D6 |
 | NCT05682118 | ROAD-IFR | Impact of Dynamic CoROnary RoADmap System for Guidance of Instantaneous Wave-Free Ratio or Fractiona | 226 | 2026-11-27 () | recruiting | D1 |
 | NCT06501443 |  | LATAM LOWERS LDL-C | 520 | 2026-11-27 () | recruiting | D1, D6 |
 | NCT04381143 |  | ASPIrin in Reducing Events in Dialysis ( ASPIRED ) | 9082 | 2026-11-30 () | active not recruiting | D1, D6 |
@@ -397,6 +398,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06740539 |  | Atrial Fibrillation with Heart Failure with Preserved Ejection Fraction: Treatment Strategies-Cathet | 304 | 2027-01-01 () | not yet recruiting | D6 |
 | NCT06927908 |  | Cardiac Denervation in Aortic Arch Replacement | 570 | 2027-01-01 () | not yet recruiting | D9 |
 | NCT07105930 | OrFitA | Trial to Assess Non-inferiority of an Orbital Atherectomy Only Versus a Calcium-tailored Debulking A | 310 | 2027-01 () | recruiting | D1 |
+| NCT07988409 |  | Endovascular Recanalization for Nonacute Symptomatic Intracranial Large Vessel Occlusion With Anteri | 248 | 2027-01-01 () | not yet recruiting | D1, D4, D8 |
 | NCT06474819 | DEEP | Left Septal or Deep Septal Pacing to Prevent Pacing-induced Cardiomyopathy | 326 | 2027-01-12 () | recruiting | D5 |
 | NCT05952206 | ANGIODAPT | Ischemic and Bleeding Outcomes After Angiolite Stent Implantation and an Abbreviated Dual Antiplatel | 2312 | 2027-01-13 () | active not recruiting | D1, D6, D8 |
 | NCT04755387 |  | Ticagrelor De-escalation Strategy in AMI Patients | 2312 | 2027-01-15 () | recruiting | D6, D8 |
@@ -412,7 +414,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05786131 | CompleteNSTEMI | Complete Revascularization Versus Culprit Lesion Only PCI in NSTEMI | 3390 | 2027-01-31 () | recruiting | D1, D6 |
 | NCT07129421 | EMBLOK II | Evaluation of Safety and Effectiveness of the EMBLOK EPS Compared With No Cerebral Embolic Protectio | 560 | 2027-01-31 () | not yet recruiting | D3 |
 | NCT07860671 |  | SAVE-PCI Ⅱ: NyokAssist™ Small-Bore VAD vs. ECMO in Elective High-Risk PCI | 204 | 2027-01-31 () | recruiting | D1, D6 |
-| NCT04775914 | DANAMI4 | STEMI Treatment Optimization by Ischemic Postconditioning and IVUS Guidance | 2500 | 2027-02-01 () | recruiting | D1, D6 |
 | NCT05283850 | SPEAR | Surviving PEA in Roanoke (SPEAR) Study | 342 | 2027-02 () | recruiting | D4 |
 | NCT05540223 | BIOMAG-II | Safety and Clinical Performance of the Freesolve Resorbable Magnesium Scaffold System | 1861 | 2027-02 () | active not recruiting | D1, D6 |
 | NCT05946772 | CIT | Cyclosporine In Takotsubo Syndrome | 204 | 2027-02 () | recruiting | D6, D7 |
@@ -1081,11 +1082,13 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07713862 | MELOW | Midlife Empowerment and Longevity Through Optimizing Wellness | 200 | 2029-01 () | not yet recruiting | D4 |
 | NCT07737964 | ACHIEVE | ACetazolamide in Patients With Heart Failure, to Decrease Weight and relIEVE Symptoms. | 366 | 2029-01 () | not yet recruiting | D2 |
 | NCT07757425 |  | The Use of Artificial Intelligence-Enhanced Electrocardiograms in the Chest Pain Clinic to Risk Stra | 4000 | 2029-01 () | not yet recruiting | D6 |
+| NCT07928583 |  | To Evaluate The Efficacy And Safety Of Rivaroxaban In Combination With Aspirin Compared With Aspirin | 200 | 2029-01-05 () | not yet recruiting | D6 |
 | NCT07025629 | DAPA-ICU | Dapagliflozin for Cardio-renal Protection After ICU Discharge | 600 | 2029-01-15 () | recruiting | D6 |
 | NCT06376630 | ESMO-VASCMI | Study of Microvascular Dysfunction, CFR and Cardioprotective Effect of Early Administration of Esmol | 300 | 2029-01-29 () | recruiting | D1, D6 |
 | NCT06571149 | DO-IT | Safety and Efficacy of Intravenous Thrombolysis in Patients With Ischemic Stroke and Direct Oral Ant | 906 | 2029-01-31 () | recruiting | D4 |
 | NCT06776549 | J-NEURO | Hypothermia Versus Normothermia After Extracorporeal Cardiopulmonary Resuscitation for Out-of-hospit | 468 | 2029-01-31 () | recruiting | D2 |
 | NCT07938060 | SUNRISE | Study of the BioRISE Biolimus Drug-Coated Balloon Versus the SELUTION SLR Sirolimus-Coated Balloon i | 443 | 2029-01-31 () | not yet recruiting | D1, D6 |
+| NCT04501900 | SPARTA | The 3 Years vs 1 Year DAPT After XINSORB BRS Implantation | 2106 | 2029-02 () | not yet recruiting | D1, D6, D8 |
 | NCT06383390 |  | The Effect of Retatrutide Once Weekly on Cardiovascular Outcomes and Kidney Outcomes in Adults Livin | 10000 | 2029-02 () | active not recruiting | D6 |
 | NCT06777901 | AMBITION BTK | Auryon Atherectomy System With Standard Balloon Angioplasty Versus Standard Balloon Angioplasty Alon | 224 | 2029-02 () | recruiting | D6 |
 | NCT07315347 | HOME-PEK | Home Treatment of Patients With Active Cancer and Acute Pulmonary Embolism Without HESTIA Criteria. | 824 | 2029-02 () | recruiting | D9 |

@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-11 08:57 (Europe/London), daily.
-- Result: DEGRADED, source failure: europepmc.
+- Last run: 2026-12-12 08:55 (Europe/London), daily.
+- Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 57995 (Tier A 117, Tier B 2186, Tier C 35888, Tier D 19800, untiered 4).
+- Records in the store: 58076 (Tier A 117, Tier B 2188, Tier C 35914, Tier D 19853, untiered 4).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-11 |
-| europepmc | error: HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?quer | 2026-12-10 |
-| medrxiv | ok | 2026-12-11 |
-| crossref | ok | 2026-12-11 |
-| ctgov | ok | 2026-12-11 |
+| pubmed | ok | 2026-12-12 |
+| europepmc | ok | 2026-12-12 |
+| medrxiv | ok | 2026-12-12 |
+| crossref | ok | 2026-12-12 |
+| ctgov | ok | 2026-12-12 |
 
 Warnings:
 
@@ -95,7 +95,6 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT05027984 INTERCLIMA: Interventional Strategy for Non-culprit Lesions With Major Vulnerability Criteria at OCT in Patients With ACS; N 1425; primary completion 2027-01-31 (type not stated); active not recruiting
 - NCT05786131 CompleteNSTEMI: Complete Revascularization Versus Culprit Lesion Only PCI in NSTEMI; N 3390; primary completion 2027-01-31 (type not stated); recruiting
 - NCT07129421 EMBLOK II: Evaluation of Safety and Effectiveness of the EMBLOK EPS Compared With No Cerebral Embolic Protection During T; N 560; primary completion 2027-01-31 (type not stated); not yet recruiting
-- NCT04775914 DANAMI4: STEMI Treatment Optimization by Ischemic Postconditioning and IVUS Guidance; N 2500; primary completion 2027-02-01 (type not stated); recruiting
 - NCT05540223 BIOMAG-II: Safety and Clinical Performance of the Freesolve Resorbable Magnesium Scaffold System; N 1861; primary completion 2027-02 (type not stated); active not recruiting
 - NCT06215989 : Treatment of ACuTe Coronary Syndromes With Low-dose colchICine; N 6574; primary completion 2027-02 (type not stated); recruiting
 - NCT06535854 : Prevail Global Study; N 1205; primary completion 2027-02 (type not stated); recruiting
@@ -108,7 +107,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W50](outputs/weekly/2026-W50.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-11](outputs/daily/2026/2026-12-11.md)
+- Daily: [2026-12-12](outputs/daily/2026/2026-12-12.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
