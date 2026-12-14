@@ -2,7 +2,7 @@
 
 ## Status
 
-- Last run: 2026-12-14 08:56 (Europe/London), daily.
+- Last run: 2026-12-14 08:59 (Europe/London), daily.
 - Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
@@ -106,7 +106,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 ## Latest reports
 
-- Weekly: [2026-W50](outputs/weekly/2026-W50.md)
+- Weekly: [2026-W51](outputs/weekly/2026-W51.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
 - Daily: [2026-12-14](outputs/daily/2026/2026-12-14.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
