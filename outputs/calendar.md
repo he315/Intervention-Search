@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 14 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 15 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -45,7 +45,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06301776 |  | A Prospective, Experimental, Multicenter, Open-label, Randomized, Controlled Trial of 3-month Dual A | 560 | 2025-12-31 () | unknown | D8 |
 | NCT06316570 | TAPIS | Ticagrelor With Aspirin Dual Antiplatelet Therapy Combined With Intravenous Thrombolysis for Ischemi | 1382 | 2025-12-31 () | completed | D4 |
 | NCT06447701 | IRIS-sICAS | Interleukin-6 Receptor Inhibition for Symptomatic Intracranial Atherosclerosis | 486 | 2025-12-31 () | not yet recruiting | D4, D6 |
-| NCT06477757 |  | Inflammatory Response and Oxidative Stress in Cardiac Surgery: Min. Invasive vs. Conventional Extrac | 200 | 2025-12-31 () | not yet recruiting | D2 |
 | NCT06587971 |  | Intensive Treatment on Periodontitis in Aortic Stenosis | 920 | 2025-12-31 () | recruiting | D1, D3, D6 |
 | NCT06728605 | PANDA | Protective Effect of EECP Against Negative Inflammatory Response and Organ Dysfunction After Cardiov | 400 | 2025-12-31 () | not yet recruiting | D2, D6 |
 | NCT06980064 |  | Wearable Devices Assist in the Detection, Screening, and Management of Major Diseases in Middle-aged | 800 | 2025-12-31 () | not yet recruiting | D2, D6 |
@@ -268,7 +267,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05182658 | EMPA-REPAIR | Empagliflozin in Hypertrophic Cardiomyopathy | 234 | 2026-10-02 () | completed | D3 |
 | NCT05806346 |  | Goal-directed vs. Empirical Tranexamic Acid Administrationin Cardiovascular Surgery | 764 | 2026-10-10 () | completed | D2 |
 | NCT05764057 | DAPAPROTECTOR | DAPAgliflozine to Attenuate Cardiac RemOdeling afTEr aCuTe myOcardial Infarction | 450 | 2026-10-12 () | recruiting | D6 |
-| NCT04184635 | ANCHOR | Assessment of ECMO in Acute Myocardial Infarction Cardiogenic Shock | 400 | 2026-10-14 () | recruiting | D2, D6 |
 | NCT06920563 |  | Remote Postpartum Blood Pressure Monitoring and Cardiovascular Education | 296 | 2026-10-16 () | recruiting | D6 |
 | NCT05702034 | LIBREXIA-STROK | A Study of Milvexian in Participants After an Acute Ischemic Stroke or High-Risk Transient Ischemic  | 12523 | 2026-10-21 () | completed | D6, D8 |
 | NCT07403669 | CHAPERONE-CKM | Cardiovascular Kidney and Metabolic Health Assessment and Patient Empowerment | 300 | 2026-10-22 () | recruiting | D6 |
@@ -311,7 +309,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05015660 |  | Conduction System Pacing With Left Bundle Branch Pacing as Compared to Standard Right Ventricular Pa | 1300 | 2026-12-01 () | recruiting | D4, D5 |
 | NCT05073419 | AID MI | Arrhythmia Detection After MI | 200 | 2026-12 () | recruiting | D6 |
 | NCT05105321 | CDPP | Cardiovascular Diseases and Diabetes Prevention Programme in Metabolic Syndrome (CDPP) | 5200 | 2026-12 () | not yet recruiting | D6 |
-| NCT05267886 | DOREMI-2 | CAPITAL DOREMI 2: Inotrope Versus Placebo Therapy for Cardiogenic Shock | 346 | 2026-12 () | recruiting | D2, D6 |
 | NCT05325034 | GOAL-ASIA | Guideline Oriented Approach To Lipid Lowering In Asia-Pacific | 2000 | 2026-12 () | recruiting | D6 |
 | NCT05638867 |  | NOAC Therapy Guided by PARIS Risk Score and D-dimer in Patients With ACS After PCI | 3944 | 2026-12 () | recruiting | D1, D6, D8 |
 | NCT05763862 |  | Genotype Guided Antiplatelet Therapy In Ischemic Stroke | 350 | 2026-12 () | active not recruiting | D6, D8 |
@@ -390,6 +387,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
+| NCT05267886 | DOREMI-2 | CAPITAL DOREMI 2: Inotrope Versus Placebo Therapy for Cardiogenic Shock | 346 | 2027-01 () | active not recruiting | D2, D6 |
 | NCT05305612 | STOP CLOT | Optimal PeriproCeduraL AnticOagulation in Structural Transseptal Interventions | 410 | 2027-01 () | enrolling by invitation | D4, D6, D8, D9 |
 | NCT05564754 | STEPCARE | Sedation, Temperature and Pressure After Cardiac Arrest and Resuscitation | 3500 | 2027-01 () | active not recruiting | D4 |
 | NCT06114615 |  | Digital Monitoring for Patients Post Coronary Interventions to Reduce Risk for Recurrent Adverse Car | 200 | 2027-01-01 () | recruiting | D1 |
@@ -561,6 +559,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07027202 | EULODIA | Early Preventive Left Ventricle Unloading After VA-ECMO for Refractory Cardiogenic Shock | 298 | 2027-07 () | recruiting | D2, D6 |
 | NCT07032025 |  | Mechanical Thrombectomy for Acute Pulmonary Embolism | 200 | 2027-07-01 () | not yet recruiting | D9 |
 | NCT07064109 | MCM-CATE-ACS | Multi-omics Characterization and Model Construction of Colchicine Anti-inflammatory Therapy Efficacy | 380 | 2027-07-01 () | recruiting | D6 |
+| NCT04184635 | ANCHOR | Assessment of ECMO in Acute Myocardial Infarction Cardiogenic Shock | 400 | 2027-07-14 () | active not recruiting | D2, D6 |
 | NCT06470022 | COMPARE-TAVI | Comparison of Evolut FX Versus Sapien 3 Ultra Resilia. | 1370 | 2027-07-14 () | active not recruiting | D1, D3, D6 |
 | NCT06590012 | SIAT | SIALIDASE INHIBITION AS ANTIATHEROSCLEROTIC THERAPY | 1228 | 2027-07-15 () | active not recruiting | D1, D6 |
 | NCT07524335 | ASCAD-P | Aspirin in Subclinical Coronary Artery Disease: A Pilot Randomised Controlled Trial | 240 | 2027-07-21 () | recruiting | D1, D6, D8 |
@@ -583,6 +582,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06586203 | GENOCORDIA | Clinical Utility of a Genomic Predictor Test on the Management of Cardiorenal Complications of Type  | 2714 | 2027-08-23 () | recruiting | D6 |
 | NCT05892510 |  | Post-thrombectomy Intra-arterial Tenecteplase for Acute manaGement of Non-retrievable Thrombus and N | 462 | 2027-08-30 () | recruiting | D4 |
 | NCT07290699 | INCLINE-AMI | Intensive Cholesterol-Lowering Within 24 Hours of PCI Perioperative Period | 2442 | 2027-08-30 () | not yet recruiting | D1, D6, D8 |
+| NCT07992777 |  | OpusOne Percutaneous Ventricular Assist System Study | 262 | 2027-08-30 () | recruiting | D1, D2, D6 |
 | NCT04743765 | HIP ATTACK-2 | HIP Fracture Accelerated Surgical TreaTment And Care tracK 2 Trial | 1100 | 2027-08-31 () | recruiting | D1, D6, D7 |
 | NCT05149755 |  | Evolut™ EXPAND TAVR II Pivotal Trial | 650 | 2027-09 () | active not recruiting | D3 |
 | NCT05268094 | COMPASS | Comparison of Methods of Pulmonary Blood Flow Augmentation in Neonates: Shunt Versus Stent (The COMP | 300 | 2027-09-01 () | active not recruiting | D1 |
@@ -971,7 +971,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07675005 |  | The Prospective, Multicenter, Randomized Controlled Trial of the VentriCure Interventional Left Vent | 220 | 2028-10-30 () | not yet recruiting | D1, D6 |
 | NCT07544147 |  | Inhaled Nitric Oxide for Prevention of Postoperative AKI in High-Risk Cardiac Surgery Patients | 330 | 2028-10-31 () | not yet recruiting | D6 |
 | NCT07599306 | CARDIO-PICS | Effectiveness of a Structured Multidimensional Tele-rehabilitation Intervention in Cardiac Patients  | 326 | 2028-10-31 () | recruiting | D6 |
-| NCT07612774 | CAPRA-EVO | CAPRA-EVO: a Randomized Serial PCCT Trial of Early Evolocumab After ACS | 232 | 2028-10-31 () | recruiting | D1, D6 |
+| NCT07612774 | CAPRA-EVO | CAPRA-EVO: a Randomized Serial PCCT Trial of Early Evolocumab After ACS | 232 | 2028-10-31 () | not yet recruiting | D1, D6 |
 | NCT07879430 | ADAPT-DCB | 1-Month Versus 6-Month Dual Antiplatelet Therapy After Successful Drug-Coated Balloon-Only Percutane | 1258 | 2028-10-31 () | not yet recruiting | D1, D6, D8 |
 | NCT07912671 | OPPO-WATCH | Out-Patient Proactive Observation With Wearable-Assisted Tracking for Cardiovascular Health Manageme | 400 | 2028-10-31 () | not yet recruiting | D1, D6, D8 |
 | NCT03563417 | ISCHEMIA-CTO | ISCHEMIA-CTO Trial - Revascularisation or Optimal Medical Therapy of CTO | 1560 | 2028-11-01 () | recruiting | D1, D6 |
@@ -1246,4 +1246,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07938281 |  | Artificial Intelligence-enabled Management of Atrial Fibrillation(ABLE-AF Trial) | 1006 | 2029-12-01 () | not yet recruiting | D6 |
 | NCT07943026 | TAILOR | Personalized Antiplatelet Therapy to Prevent Recurrent Cardiovascular Events After Ischemic Stroke | 1506 | 2029-12 () | not yet recruiting | D4, D6, D8 |
 | NCT06175377 | DAPT-CTO | Antiplatelet Therapy After Successful Percutaneous Coronary Intervention for Chronically Occluded Co | 500 | 2029-12-05 () | recruiting | D1, D6, D8 |
+| NCT07968753 | AIR-NSTEMI | Imaging-Physiology Guided Revascularization in NSTEMI | 1550 | 2029-12-09 () | recruiting | D1, D6 |
+| NCT07064473 |  | EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People W | 11800 | 2029-12-14 () | recruiting | D6 |
+| NCT07821008 | TALISCHER-SAH | TicAgreLor Versus Placebo to Prevent Cerebral ISCHemia in anEuRysmal Low Grade SAH A Double Blinded  | 274 | 2029-12-14 () | not yet recruiting | D4 |
 
