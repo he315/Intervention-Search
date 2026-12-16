@@ -760,23 +760,23 @@
     }
   },
   "watermarks": {
-    "pubmed:D1": "2026-12-15",
-    "pubmed:D2": "2026-12-15",
-    "pubmed:D3": "2026-12-15",
-    "pubmed:D4": "2026-12-15",
-    "pubmed:D5": "2026-12-15",
-    "pubmed:D6": "2026-12-15",
-    "pubmed:D7": "2026-12-15",
-    "pubmed:D8": "2026-12-15",
-    "pubmed:D9": "2026-12-15",
-    "pubmed:corrections": "2026-12-15",
-    "europepmc:preprints": "2026-12-15",
-    "medrxiv": "2026-12-15",
-    "ctgov": "2026-12-15",
-    "crossref": "2026-12-15"
+    "pubmed:D1": "2026-12-16",
+    "pubmed:D2": "2026-12-16",
+    "pubmed:D3": "2026-12-16",
+    "pubmed:D4": "2026-12-16",
+    "pubmed:D5": "2026-12-16",
+    "pubmed:D6": "2026-12-16",
+    "pubmed:D7": "2026-12-16",
+    "pubmed:D8": "2026-12-16",
+    "pubmed:D9": "2026-12-16",
+    "pubmed:corrections": "2026-12-16",
+    "europepmc:preprints": "2026-12-16",
+    "medrxiv": "2026-12-16",
+    "ctgov": "2026-12-16",
+    "crossref": "2026-12-16"
   },
   "last_runs": {
-    "daily": "2026-12-15",
+    "daily": "2026-12-16",
     "weekly": "2026-W51",
     "monthly": "2026-12",
     "quarterly": null

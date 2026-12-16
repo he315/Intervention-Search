@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 15 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 16 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -280,13 +280,13 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06125925 |  | Catheter Ablation in Atrial Fibrillation Patients With HFpEF (STABLE-SR IV Trial) | 436 | 2026-11 () | unknown | D2, D6 |
 | NCT06530641 |  | Evaluation of Clinical Impact of the Type of Cardioplegia Used in the Patient Undergoing Major Cardi | 600 | 2026-11 () | recruiting | D2, D6 |
 | NCT06559241 | RECAST-MT | Remote Ischemic Conditioning for Acute Ischemic Stroke Treated With Mechanical Thrombectomy（RECAST-M | 2105 | 2026-11 () | recruiting | D4 |
-| NCT07385092 | COME ON NOW | Continuous Vital Sign Monitoring Versus Routine Spot-checks in Patients After Non-cardiac Surgery | 264 | 2026-11-01 () | recruiting | D6 |
 | NCT07928960 | SoundDistal | Conventional or Ultrasound Guided Puncture Technique for the Distal Radial Artery, Direct Comparison | 600 | 2026-11-01 () | completed | D1 |
 | NCT04229056 | COMPEX | COMPuter-assisted Self-training to Improve EXecutive Function | 307 | 2026-11-05 () | active not recruiting | D4 |
 | NCT06702657 | ICAS LVO-MT | A Randomized Clinical Trial on Urgent Angioplasty for IntraCranial Atherosclerotic Stenosis-related  | 612 | 2026-11-15 () | not yet recruiting | D4 |
 | NCT05198791 | StratMedMINOCA | Stratified Medicine of Eplerenone in Acute Myocardial Infarction or Injury and no Obstructive Corona | 379 | 2026-11-18 () | active not recruiting | D6, D7 |
 | NCT07185295 | POLYPHEM | Short-term Interruption Versus Continuous Anticoagulation in Colorectal Polypectomy | 481 | 2026-11-18 () | active not recruiting | D6, D8 |
 | NCT07863531 |  | Multi-center Research Clinical Trial Protocol for Etiology-pathology and Repair Classification of Mi | 200 | 2026-11-19 () | not yet recruiting | D3, D4 |
+| NCT07385092 | COME ON NOW | Continuous Vital Sign Monitoring Versus Routine Spot-checks in Patients After Non-cardiac Surgery | 291 | 2026-11-22 () | completed | D6 |
 | NCT05682118 | ROAD-IFR | Impact of Dynamic CoROnary RoADmap System for Guidance of Instantaneous Wave-Free Ratio or Fractiona | 226 | 2026-11-27 () | recruiting | D1 |
 | NCT06501443 |  | LATAM LOWERS LDL-C | 520 | 2026-11-27 () | recruiting | D1, D6 |
 | NCT04381143 |  | ASPIrin in Reducing Events in Dialysis ( ASPIRED ) | 9082 | 2026-11-30 () | active not recruiting | D1, D6 |
@@ -321,7 +321,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06689839 | SHIELD | Trial of the F2 Filter and Delivery System for Embolic Protection During TAVR | 500 | 2026-12 () | recruiting | D3 |
 | NCT06696079 | RELACS | Restarting Early Versus Later Anticoagulation for Chronic Subdural Hematoma With Atrial Fibrillation | 332 | 2026-12 () | recruiting | D4 |
 | NCT06756945 | LEAST | Low-dose Evaluation of Aspirin After STEMI Patients With PCI: A Multicenter, Double-blind, Randomize | 3612 | 2026-12 () | not yet recruiting | D6, D8 |
-| NCT06816888 | Echo Prompts | Impact of Automatic Prompts in Echocardiographic Reports on Referral to Cardiology | 300 | 2026-12-01 () | active not recruiting | D3, D4 |
 | NCT06917664 |  | Treatment of Moderate Ischemic Mitral Regurgitation in Patients With Coronary Artery Disease | 220 | 2026-12 () | recruiting | D4, D6 |
 | NCT07053618 |  | Interventional Left Ventricular Assist System for PCI in CHIP Patients | 286 | 2026-12-01 () | recruiting | D1, D2, D6 |
 | NCT07181356 | L-RICP-AMI | Effects of Long-term Remote Ischemic Preconditioning on Clinical Outcome in Patients With Acute Myoc | 2146 | 2026-12-01 () | recruiting | D6 |
@@ -505,6 +504,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06732648 |  | The Efficacy and Safety of HRS8179 in Severe Cerebral Edema Following Large Hemispheric Infarction | 725 | 2027-06 () | recruiting | D4 |
 | NCT06787651 |  | Comparison of RIMA-SVG and Ao-SVG Techniques in Coronary Artery Bypass Grafting | 300 | 2027-06-01 () | recruiting | D6 |
 | NCT06793670 | LUNA | Landiolol in Mitral Valve Surgery | 1500 | 2027-06 () | recruiting | D2, D4 |
+| NCT06816888 | Echo Prompts | Impact of Automatic Prompts in Echocardiographic Reports on Referral to Cardiology | 300 | 2027-06-01 () | recruiting | D3, D4 |
 | NCT06871774 |  | Comparison of Single vs. Dual Perclose Devices for Large-Bore Access Closure in TAVR | 300 | 2027-06 () | recruiting | D3 |
 | NCT06969118 |  | RCT of Minimalist vs Standard Procedure for LAAC in NVAF Patients | 200 | 2027-06-01 () | not yet recruiting | D9 |
 | NCT06996223 |  | A Multicenter, Prospective, Randomized Controlled Trial to Evaluate the Efficacy of PCSK-9 Inhibitor | 316 | 2027-06-01 () | not yet recruiting | D3 |
@@ -1249,4 +1249,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07968753 | AIR-NSTEMI | Imaging-Physiology Guided Revascularization in NSTEMI | 1550 | 2029-12-09 () | recruiting | D1, D6 |
 | NCT07064473 |  | EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People W | 11800 | 2029-12-14 () | recruiting | D6 |
 | NCT07821008 | TALISCHER-SAH | TicAgreLor Versus Placebo to Prevent Cerebral ISCHemia in anEuRysmal Low Grade SAH A Double Blinded  | 274 | 2029-12-14 () | not yet recruiting | D4 |
+| NCT07286578 |  | A Prospective, Multicenter, Randomized Controlled Trial to Investigate the Value of Coronary CT Angi | 700 | 2029-12-15 () | recruiting | D1, D6 |
+| NCT07876492 | ROXI-DAISEN | A Study to Evaluate Cenvacibart (REGN7508) for Secondary Stroke Prevention in Adult Participants | 6106 | 2029-12-15 () | not yet recruiting | D6, D8 |
+| NCT07975331 | PEGASIO | Personalised Versus Standardized Blood Pressure Targets in Patients With Chronic Arterial Hypertensi | 1160 | 2029-12-15 () | not yet recruiting | D6, D7 |
 
