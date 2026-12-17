@@ -1,133 +1,118 @@
 {
   "kind": "daily",
-  "date": "2026-12-16",
-  "started_london": "2026-12-16 08:53",
-  "warnings": [],
+  "date": "2026-12-17",
+  "started_london": "2026-12-17 08:53",
+  "warnings": [
+    "crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-13%2Cuntil-created-date%3A2026-12-17%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation: "
+  ],
   "sources": {
     "pubmed:D1": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "retrieved": 65,
-      "new": 23,
+      "retrieved": 79,
+      "new": 27,
       "updated": 3
     },
     "pubmed:D2": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "retrieved": 16,
-      "new": 3,
-      "updated": 0
+      "retrieved": 20,
+      "new": 8,
+      "updated": 3
     },
     "pubmed:D3": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "retrieved": 28,
+      "retrieved": 27,
       "new": 5,
       "updated": 0
     },
     "pubmed:D4": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
       "retrieved": 8,
-      "new": 0,
-      "updated": 1
+      "new": 1,
+      "updated": 0
     },
     "pubmed:D5": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "retrieved": 13,
-      "new": 2,
-      "updated": 0
+      "retrieved": 10,
+      "new": 1,
+      "updated": 1
     },
     "pubmed:D6": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "retrieved": 60,
-      "new": 19,
-      "updated": 7
+      "retrieved": 73,
+      "new": 12,
+      "updated": 17
     },
     "pubmed:D7": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
       "retrieved": 7,
-      "new": 0,
-      "updated": 2
+      "new": 2,
+      "updated": 0
     },
     "pubmed:D8": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "retrieved": 17,
-      "new": 2,
-      "updated": 2
+      "retrieved": 22,
+      "new": 0,
+      "updated": 8
     },
     "pubmed:D9": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "retrieved": 15,
-      "new": 4,
-      "updated": 0
+      "retrieved": 16,
+      "new": 3,
+      "updated": 1
     },
     "pubmed:corrections": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "notices": 307,
-      "flagged": 2
-    },
-    "europepmc": {
-      "window": [
-        "2026-12-12",
-        "2026-12-16"
-      ],
-      "retrieved": 22,
-      "new": 2,
-      "updated": 1
+      "notices": 367,
+      "flagged": 1
     },
     "medrxiv": {
       "window": [
-        "2026-12-12",
-        "2026-12-16"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "retrieved": 8,
-      "new": 0,
+      "retrieved": 12,
+      "new": 1,
       "updated": 1
     },
-    "crossref": {
-      "window": [
-        "2026-12-12",
-        "2026-12-16"
-      ],
-      "retrieved": 132,
-      "new": 2
-    },
     "ctgov": {
-      "updated": 37,
-      "changes": 29
+      "updated": 25,
+      "changes": 18
     }
   },
-  "status": "OK",
+  "status": "DEGRADED",
   "health": {
     "pubmed": "ok",
-    "europepmc": "ok",
+    "europepmc": "error: HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3APPR+AND+TITLE%3A%22stent%22&format=json&pageSize=1: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable.",
     "medrxiv": "ok",
     "crossref": "ok",
     "ctgov": "ok"
@@ -135,81 +120,80 @@
   "owner_decisions_applied": [],
   "unparsed_decisions": [],
   "correction_alerts": [],
+  "status_reason": "source failure: europepmc",
   "new_record_ids": [
-    "43187904",
-    "43187957",
-    "43188056",
-    "43188101",
-    "43188183",
-    "43188369",
-    "43188415",
-    "43188418",
-    "43188635",
-    "43188705",
-    "43188723",
-    "43188887",
-    "43188916",
-    "43188960",
-    "43189109",
-    "43189175",
-    "43189361",
-    "43189452",
-    "43189481",
-    "43189564",
-    "43189642",
-    "43190052",
-    "43190096",
-    "43190152",
-    "43190185",
-    "43190452",
-    "43190466",
-    "43190492",
-    "43190583",
-    "43190626",
-    "43190748",
-    "43190812",
-    "43190929",
-    "43191073",
-    "43191222",
-    "43191312",
-    "43191342",
-    "43191452",
-    "43191454",
-    "43191458",
-    "43191462",
-    "43191465",
-    "43191526",
-    "43191547",
-    "43191642",
-    "43191648",
-    "43191649",
-    "43191788",
-    "43191868",
-    "43191894",
-    "43192143",
-    "43192203",
-    "43192652",
-    "43192725",
-    "43192880",
-    "43192923",
-    "43192978",
-    "43193152",
-    "doi:10.1002/ccd.71096",
-    "doi:10.1161/circ.154.suppl_1.5366",
-    "doi:10.21203/rs.3.rs-11524460/v1",
-    "doi:10.21203/rs.3.rs-11843909/v1"
+    "43193817",
+    "43193865",
+    "43193866",
+    "43193874",
+    "43194199",
+    "43194516",
+    "43194636",
+    "43194645",
+    "43194690",
+    "43194848",
+    "43194876",
+    "43194930",
+    "43195015",
+    "43195088",
+    "43195407",
+    "43195484",
+    "43195607",
+    "43195627",
+    "43195797",
+    "43195897",
+    "43195951",
+    "43195981",
+    "43196035",
+    "43196067",
+    "43196113",
+    "43196185",
+    "43196278",
+    "43196376",
+    "43196397",
+    "43196437",
+    "43196446",
+    "43196484",
+    "43196521",
+    "43196531",
+    "43196789",
+    "43196877",
+    "43196884",
+    "43196886",
+    "43196890",
+    "43196892",
+    "43196893",
+    "43197338",
+    "43197339",
+    "43197380",
+    "43197438",
+    "43197738",
+    "43197927",
+    "43198307",
+    "43198490",
+    "43198520",
+    "43198688",
+    "43198780",
+    "43198829",
+    "43198877",
+    "43199140",
+    "43199172",
+    "43199190",
+    "43199227",
+    "43199251",
+    "doi:10.64898/2026.12.14.26370486"
   ],
-  "batch": 42,
-  "backlog_after_export": 42,
-  "seconds_fetch": 233.5,
-  "appraisals_applied": 42,
-  "n_new": 62,
+  "batch": 40,
+  "backlog_after_export": 40,
+  "seconds_fetch": 200.1,
+  "appraisals_applied": 40,
+  "n_new": 60,
   "tier_counts": {
     "A": 0,
-    "B": 0,
-    "C": 10,
-    "D": 52,
+    "B": 2,
+    "C": 22,
+    "D": 36,
     "untiered": 0
   },
-  "finished_london": "2026-12-16 08:57"
+  "finished_london": "2026-12-17 08:57"
 }

@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 16 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 17 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -27,8 +27,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
-| NCT07399379 | RACAR | Augmented Reality as Discharge Information for Hospitalized Cardiology Patients | 303 | 2025-12-16 () | completed | D6 |
-| NCT07572422 | TIRE | Use of Various Types of Introducers in Conventional Radial Access | 3307 | 2025-12-16 () | completed | D1 |
 | NCT04931771 | FAST III | Fractional Flow Reserve or 3D-Quantitative-Coronary-Angiography Based Vessel-FFR Guided Revasculariz | 2235 | 2025-12-17 () | completed | D1, D6 |
 | NCT03920176 | SCOT-HEART 2 | Computed Tomography Coronary Angiography for the Prevention of Myocardial Infarction (The SCOT-HEART | 6139 | 2025-12-19 () | active not recruiting | D1, D6 |
 | NCT04946734 | SPRING | Efficacy and Safety of PFO Closure vs Medical Therapy in Alleviating Migraine | 440 | 2025-12-29 () | completed | D8, D9 |
@@ -939,7 +937,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07276282 | ZEPHYR | Effects of Ziltivekimab on Coronary Atherosclerotic Burden in Patients With Acute Myocardial Infarct | 332 | 2028-09-01 () | recruiting | D1, D6 |
 | NCT07514624 | CRMF-MFR | CRIC Combined With MFT for MFR in Patients With Incomplete Revascularization of CAD | 480 | 2028-09-01 () | not yet recruiting | D6 |
 | NCT07569328 |  | Low-dose Colchicine for CABG Graft Failure Prevention | 622 | 2028-09-01 () | not yet recruiting | D1, D6 |
-| NCT07727135 | DanRUSH | Rapid or Ultra-rapid Diagnosis of Myocardial Infarction Using High-Sensitivity Cardiac Troponin on H | 28000 | 2028-09-01 () | not yet recruiting | D1, D6, D7 |
+| NCT07727135 | DanRUSH | Rapid or Ultra-rapid Diagnosis of Myocardial Infarction Using High-Sensitivity Cardiac Troponin on H | 28000 | 2028-09-01 () | recruiting | D1, D6, D7 |
 | NCT07743697 | SEAL-TAVI | Comparing Suture vs. Combined Closure Strategies for Large Blood Vessel Access in Patients Undergoin | 705 | 2028-09 () | not yet recruiting | D3 |
 | NCT07744035 | ATTRACTION | Ablation With Transcatheter Edge-to-edge Repair for Atrial Functional Mitral Regurgitation and Atria | 384 | 2028-09-01 () | not yet recruiting | D4, D5, D6 |
 | NCT07815119 | PEARL-LAAC | TEE-Guided Versus CCTA-Guided Preprocedural Imaging for Left Atrial Appendage Closure | 590 | 2028-09-01 () | recruiting | D9 |
@@ -1023,6 +1021,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07868692 | RAPID-CABG | Fasciotomy and Predilation for Radial Artery Grafts in CABG | 314 | 2028-12 () | recruiting | D6, D7 |
 | NCT07876479 | RDN-DA | The Effect of Ablation Duration of Renal Denervation on Antihypertensive Efficacy | 220 | 2028-12 () | recruiting | D9 |
 | NCT07912450 |  | Study on the Efficacy and Safety of Non-Invasive Brain-Computer Interface With MRI-Guided Multi-Chan | 378 | 2028-12 () | enrolling by invitation | D4 |
+| NCT05485961 | POSIBIL6ESKD | Combined Dose-Finding and CV Outcomes Study With CSL300 (Clazakizumab) in Adult Subjects With ESKD U | 3110 | 2028-12-06 () | recruiting | D6 |
 | NCT07840365 | INTEGRAL | Optimal Anti-Thrombotic Management Following Percutaneous Left Atrial Appendage Occlusion | 234 | 2028-12-15 () | recruiting | D9 |
 | NCT05723926 | INTERCEPT | Carotid Implants for PreveNtion of STrokE ReCurrEnce From Large Vessel Occlusion in Atrial Fibrillat | 2000 | 2028-12-20 () | recruiting | D8 |
 | NCT05923489 |  | Routine Angiography Follow-Up After Percutaneous Coronary Intervention in High-Risk Patients | 2618 | 2028-12-30 () | recruiting | D1, D6 |
@@ -1140,7 +1139,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07642427 | aSAH-ASA | Early Prophylactic Aspirin for Aneurysmal Subarachnoid Hemorrhage | 388 | 2029-05 () | not yet recruiting | D4 |
 | NCT07707427 | S-TRACK | Serpentine vs Traditional Hydrophilic Guidewire Tracking in Complex Radial Anatomy | 204 | 2029-05 () | recruiting | D1 |
 | NCT07811427 | HOLISTIC | Heart-Kidney-Diabetes Multidisciplinary Care MOdels for CardiovascuLar Health In Patients With Chron | 570 | 2029-05 () | not yet recruiting | D6 |
-| NCT05485961 | POSIBIL6ESKD | Combined Dose-Finding and CV Outcomes Study With CSL300 (Clazakizumab) in Adult Subjects With ESKD U | 3110 | 2029-05-22 () | recruiting | D6 |
 | NCT07125417 |  | Non-antithrombotic Versus. Single Antiplatelet Therapy Following Left Atrial Appendage Closure | 500 | 2029-05-31 () | recruiting | D6, D8, D9 |
 | NCT07774689 |  | AI-ECG for Preoperative Cardiovascular Risk Stratification Before General Surgery | 3200 | 2029-05-31 () | not yet recruiting | D6 |
 | NCT04298723 | CLEARANCE | Comparison of LAA-Closure vs Oral Anticoagulation in Patients With NVAF and Status Post Intracranial | 530 | 2029-06 () | recruiting | D6, D8, D9 |
@@ -1242,7 +1240,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06437600 | MAGIC | Immediate Angioplasty For Acute Ischemic Stroke With Severe Intracranial Atherosclerotic Stenosis | 412 | 2029-12 () | recruiting | D4 |
 | NCT07405671 | ReCAST AF | Flecainide Safety in Patients With Coronary Artery Disease and Atrial Fibrillation | 988 | 2029-12 () | recruiting | D6 |
 | NCT07454980 |  | Pivotal Trial to Evaluate TraNsvenous TrIcuspid Valve ReplacemenT With LuX-Valve Plus System (The TR | 680 | 2029-12 () | recruiting | D5, D6 |
-| NCT07929467 | LEAP HF | Leadless Versus Conventional Pacemakers: Effects on Heart Function and Heart Failure | 760 | 2029-12 () | not yet recruiting | D6 |
+| NCT07929467 | LEAP HF | Leadless Versus Conventional Pacemakers: Effects on Heart Function and Heart Failure | 760 | 2029-12 () | recruiting | D6 |
 | NCT07938281 |  | Artificial Intelligence-enabled Management of Atrial Fibrillation(ABLE-AF Trial) | 1006 | 2029-12-01 () | not yet recruiting | D6 |
 | NCT07943026 | TAILOR | Personalized Antiplatelet Therapy to Prevent Recurrent Cardiovascular Events After Ischemic Stroke | 1506 | 2029-12 () | not yet recruiting | D4, D6, D8 |
 | NCT06175377 | DAPT-CTO | Antiplatelet Therapy After Successful Percutaneous Coronary Intervention for Chronically Occluded Co | 500 | 2029-12-05 () | recruiting | D1, D6, D8 |
