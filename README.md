@@ -2,23 +2,22 @@
 
 ## Status
 
-- Last run: 2026-12-17 08:57 (Europe/London), daily.
+- Last run: 2026-12-18 08:59 (Europe/London), daily.
 - Result: DEGRADED, source failure: europepmc.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58317 (Tier A 117, Tier B 2196, Tier C 35994, Tier D 20006, untiered 4).
+- Records in the store: 58411 (Tier A 118, Tier B 2198, Tier C 36011, Tier D 20080, untiered 4).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-17 |
+| pubmed | ok | 2026-12-18 |
 | europepmc | error: HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?quer | 2026-12-16 |
-| medrxiv | ok | 2026-12-17 |
-| crossref | ok | 2026-12-16 |
-| ctgov | ok | 2026-12-17 |
+| medrxiv | ok | 2026-12-18 |
+| crossref | ok | 2026-12-18 |
+| ctgov | ok | 2026-12-18 |
 
 Warnings:
 
-- crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-13%2Cuntil-created-date%3A2026-12-17%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation:
 - CONTACT_EMAIL is not set in the environment, so NCBI, Crossref and OpenAlex requests carry no contact address.
 
 ## Top ten priorities
@@ -44,7 +43,7 @@ By domain: D1 6, D2 7, D3 5, D4 5, D5 3, D6 6, D7 5, D8 6, D9 5.
 
 ## Tier A in the past seven days
 
-None.
+- [Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology.](https://pubmed.ncbi.nlm.nih.gov/43203162/) (Journal of the American College of Cardiology)
 
 ## Next eight weeks
 
@@ -100,7 +99,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT06215989 : Treatment of ACuTe Coronary Syndromes With Low-dose colchICine; N 6574; primary completion 2027-02 (type not stated); recruiting
 - NCT06535854 : Prevail Global Study; N 1205; primary completion 2027-02 (type not stated); recruiting
 - NCT06848283 CAROTID-CARE: Randomized Controlled Trial on Carotid Atherosclerosis Screening in Asymptomatic Smokers and Hypertensive Adul; N 4780; primary completion 2027-02 (type not stated); not yet recruiting
-- NCT06989775 : BoxX-NoAF Clinical Trial; N 960; primary completion 2027-02 (type not stated); recruiting
+- NCT06989775 : BoxX-NoAF Clinical Trial; N 960; primary completion 2027-02 (type not stated); active not recruiting
 - NCT07320625 : Efficacy of Montelukast on STEMl Patients; N 512; primary completion 2027-02-01 (type not stated); recruiting
 - NCT04020263 LevoHeartShock: Effect of Early Use of Levosimendan Versus Placebo on Top of a Conventional Strategy of Inotrope Use on a Comb; N 610; primary completion 2027-02-03 (type not stated); recruiting
 
@@ -108,7 +107,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W51](outputs/weekly/2026-W51.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-17](outputs/daily/2026/2026-12-17.md)
+- Daily: [2026-12-18](outputs/daily/2026/2026-12-18.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 

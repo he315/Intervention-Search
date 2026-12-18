@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 17 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 18 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -27,7 +27,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
-| NCT04931771 | FAST III | Fractional Flow Reserve or 3D-Quantitative-Coronary-Angiography Based Vessel-FFR Guided Revasculariz | 2235 | 2025-12-17 () | completed | D1, D6 |
 | NCT03920176 | SCOT-HEART 2 | Computed Tomography Coronary Angiography for the Prevention of Myocardial Infarction (The SCOT-HEART | 6139 | 2025-12-19 () | active not recruiting | D1, D6 |
 | NCT04946734 | SPRING | Efficacy and Safety of PFO Closure vs Medical Therapy in Alleviating Migraine | 440 | 2025-12-29 () | completed | D8, D9 |
 | NCT06723002 | ACS_ATHEROLIV | Effect of Olive Leaf Extracts on Endothelial Dysfunction in Patients With Acute Coronary Syndrome | 300 | 2025-12-30 () | not yet recruiting | D1, D6 |
@@ -417,7 +416,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06215989 |  | Treatment of ACuTe Coronary Syndromes With Low-dose colchICine | 6574 | 2027-02 () | recruiting | D6 |
 | NCT06535854 |  | Prevail Global Study | 1205 | 2027-02 () | recruiting | D1, D6 |
 | NCT06848283 | CAROTID-CARE | Randomized Controlled Trial on Carotid Atherosclerosis Screening in Asymptomatic Smokers and Hyperte | 4780 | 2027-02 () | not yet recruiting | D6 |
-| NCT06989775 |  | BoxX-NoAF Clinical Trial | 960 | 2027-02 () | recruiting | D9 |
+| NCT06989775 |  | BoxX-NoAF Clinical Trial | 960 | 2027-02 () | active not recruiting | D9 |
 | NCT07320625 |  | Efficacy of Montelukast on STEMl Patients | 512 | 2027-02-01 () | recruiting | D1, D6, D7 |
 | NCT07521800 | DRAGON-TAVI | Remote ECG Monitoring Post TAVI | 250 | 2027-02-01 () | recruiting | D3, D6 |
 | NCT07597031 | Feas Platf | Feasibility Study of a Digital Interactive Life-style Platform for Individuals After Rehabilitation | 240 | 2027-02-01 () | recruiting | D6 |
@@ -452,7 +451,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05704296 | CONFIG2 | Saphenous Vein as Y-composite Versus Aortocoronary Conduit for CABG | 290 | 2027-03-31 () | recruiting | D1, D6 |
 | NCT05751577 | TRACS | TRanscatheter Aortic-Valve Implantation With or Without On-site Cardiac Surgery: the TRACS Trial | 657 | 2027-03-31 () | active not recruiting | D3, D6 |
 | NCT06559891 | THRIVE | THRIVE- THerapeutic IntravasculaR Ultrasound (TIVUS™) REnal Denervation System Versus Sham for the A | 261 | 2027-03-31 () | recruiting | D1, D9 |
-| NCT06944509 | RADIQAL | RADIQAL Study (Radiation Dose and Image Quality Trial) | 824 | 2027-03-31 () | active not recruiting | D1 |
 
 ### 2027 Q2
 
@@ -606,6 +604,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07545369 | TAVR | ULTRA-EVOLUT RCT: A Comparison of Latest-Generation TAVR Valves | 200 | 2027-09-12 () | not yet recruiting | D3 |
 | NCT07004530 |  | the MCCE vs EGD Trial | 238 | 2027-09-24 () | not yet recruiting | D6 |
 | NCT05488665 | COMPLETE | The COMPLETE Treatment of Bifurcation With Two-stent Techniques: Randomized Comparison of Crush Vers | 512 | 2027-09-27 () | recruiting | D1, D6 |
+| NCT06944509 | RADIQAL | RADIQAL Study (Radiation Dose and Image Quality Trial) | 824 | 2027-09-30 () | active not recruiting | D1 |
 | NCT07090941 | BOLT | EVT in Acute Basilar Artery Occlusion With Large Infarction Core | 372 | 2027-09-30 () | recruiting | D4 |
 | NCT07563673 | ELASTIC | Early Low-dose ASpirin Use After Intravenous Thrombolysis for Acute Ischemic Cerebral Infarction（ELA | 210 | 2027-09-30 () | not yet recruiting | D4 |
 | NCT07749014 | TEMPO-STEMI | Timing of Empagliflozin in Primary PCI: Pre-Reperfusion Versus Post-Reperfusion Versus Placebo in So | 480 | 2027-09-30 () | not yet recruiting | D1, D6, D7 |
@@ -857,7 +856,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07592312 | CT-PROVE | Computed Tomography Angiography Based Procedural Planning in PeRcutaneOus Coronary InterVEntion | 200 | 2028-05-20 () | not yet recruiting | D1, D2, D6 |
 | NCT07641231 | RAPID-STEMI | Reperfusion Approach in Predicted In-hospital Delay for Primary PCI in STEMI | 240 | 2028-05-20 () | not yet recruiting | D1, D2, D6, D8 |
 | NCT06711016 | TDMCO-ECPR | Target-directed Management of Cerebral Oxygenation in Patients After Receiving ECPR | 654 | 2028-05-30 () | recruiting | D2 |
-| NCT06898086 | PURETAVI | Transfemoral TAVI With or Without Coronary Angiogram in Patients With Severe Aortic Stenosis (PURE T | 620 | 2028-05-31 () | enrolling by invitation | D3, D6 |
+| NCT06898086 | PURETAVI | Transfemoral TAVI With or Without Coronary Angiogram in Patients With Severe Aortic Stenosis (PURE T | 620 | 2028-05-31 () | recruiting | D3, D6 |
 | NCT07523750 | PERSIGMA RCT | A Study of VARIPULSE Pulsed Field Ablation (PFA) Catheter and FARAWAVE PFA Catheter in the Treatment | 566 | 2028-05-31 () | recruiting | D6 |
 | NCT07827287 | Eight-CLOVER | Utility of the Perclose ProGlide™ Suture-Mediated Closure Device After Cardiologic Procedures Via th | 200 | 2028-05-31 () | enrolling by invitation | D9 |
 | NCT04240366 | LALA-LAND-AF | Additional Left Atrial Appendage Isolation During Balloon Ablation for Persistent or Long-standing P | 350 | 2028-06 () | active not recruiting | D9 |
@@ -1077,7 +1076,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06854458 | SPINS2 | The Multicenter Stress Cardiac Magnetic Resonance Quantitative Perfusion Imaging in the United State | 1000 | 2029-01 () | recruiting | D1, D2, D6 |
 | NCT07252245 | ARTICA-2 | Pre Hospital Triage of Patients at Intermediate and High Risk for ACS | 1048 | 2029-01-01 () | recruiting | D6 |
 | NCT07548346 | REVIVE-CVST | MENA Regional Endovascular Intervention for Venous Cerebral Venous Sinus Thrombosis | 440 | 2029-01 () | recruiting | D4, D8 |
-| NCT07644247 | STAR | STudy of Aspirin Removal in Patients Supported by the Fully Magnetically Levitated CH-VAD Pump | 370 | 2029-01-01 () | not yet recruiting | D6, D8 |
+| NCT07644247 | STAR | STudy of Aspirin Removal in Patients Supported by the Fully Magnetically Levitated CH-VAD Pump | 370 | 2029-01-01 () | recruiting | D6, D8 |
 | NCT07713862 | MELOW | Midlife Empowerment and Longevity Through Optimizing Wellness | 200 | 2029-01 () | not yet recruiting | D4 |
 | NCT07737964 | ACHIEVE | ACetazolamide in Patients With Heart Failure, to Decrease Weight and relIEVE Symptoms. | 366 | 2029-01 () | not yet recruiting | D2 |
 | NCT07757425 |  | The Use of Artificial Intelligence-Enhanced Electrocardiograms in the Chest Pain Clinic to Risk Stra | 4000 | 2029-01 () | not yet recruiting | D6 |
@@ -1128,7 +1127,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07567625 |  | Non-stenting Treatment Strategy for Acute Myocardial Infarction With Non-severe Stenosis(EROSION IV) | 2000 | 2029-04 () | recruiting | D1, D6, D8 |
 | NCT07569640 |  | HFrEF Polypill in Sri Lanka RCT | 1672 | 2029-04 () | recruiting | D6 |
 | NCT07661862 |  | PERCEIVE-Outreach: A Scalable, Risk-Based Model for Managing Persistent Cardiovascular Impact in Lon | 577 | 2029-04-01 () | recruiting | D5, D6 |
-| NCT07841132 | CEST-PROTECT | CEST-PROTECT: Proximal Flow Control With a Balloon Guide Catheter Plus Distal Embolic Protection: a  | 500 | 2029-04 () | recruiting | D4 |
+| NCT07841132 | CEST-PROTECT | CEST-PROTECT: Proximal Flow Control With a Balloon Guide Catheter Plus Distal Embolic Protection: a  | 500 | 2029-04-01 () | recruiting | D4 |
 | NCT05335928 | ATRIUM | Abatacept in Immune Checkpoint Inhibitor Myocarditis | 390 | 2029-04-09 () | recruiting | D2 |
 | NCT05739383 |  | A Study of Inclisiran to Prevent Cardiovascular Events in High-risk Primary Prevention Patients. | 14012 | 2029-04-16 () | active not recruiting | D1, D6 |
 | NCT07579169 | DOSE-PCI | Comparison of Operator Radiation Exposure During Percutaneous Coronary Intervention Between Left Dis | 748 | 2029-04-21 () | recruiting | D1 |
