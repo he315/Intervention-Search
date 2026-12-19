@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-18 08:59 (Europe/London), daily.
-- Result: DEGRADED, source failure: europepmc.
+- Last run: 2026-12-19 08:55 (Europe/London), daily.
+- Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58411 (Tier A 118, Tier B 2198, Tier C 36011, Tier D 20080, untiered 4).
+- Records in the store: 58476 (Tier A 118, Tier B 2200, Tier C 36033, Tier D 20121, untiered 4).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-18 |
-| europepmc | error: HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?quer | 2026-12-16 |
-| medrxiv | ok | 2026-12-18 |
-| crossref | ok | 2026-12-18 |
-| ctgov | ok | 2026-12-18 |
+| pubmed | ok | 2026-12-19 |
+| europepmc | ok | 2026-12-19 |
+| medrxiv | ok | 2026-12-19 |
+| crossref | ok | 2026-12-19 |
+| ctgov | ok | 2026-12-19 |
 
 Warnings:
 
@@ -59,7 +59,6 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT03620266 BioDiaMI: Effects of Bilberry and Oat Intake After Type 2 Diabetes and/or MI; N 900; primary completion 2026-12-31 (type not stated); active not recruiting
 - NCT04212494 : Thrombus Aspiration in STEMI Patients With High Thrombus Burden; N 3838; primary completion 2026-12-31 (type not stated); recruiting
 - NCT04262206 PREVENTABLE: Pragmatic Evaluation of Events And Benefits of Lipid-lowering in Older Adults; N 20000; primary completion 2026-12-31 (type not stated); recruiting
-- NCT04884802 : The GUARDIAN Trial; N 6254; primary completion 2026-12-31 (type not stated); recruiting
 - NCT04934683 : The GUARDIAN Trial - Induction Agent Sub-Study; N 6254; primary completion 2026-12-31 (type not stated); enrolling by invitation
 - NCT04934748 : The GUARDIAN Trial - Vasopressor Sub-Study; N 6254; primary completion 2026-12-31 (type not stated); enrolling by invitation
 - NCT04937699 MATE: Sequential MonotherApy of TicagrElor and Clopidogrel After Coronary Intervention; N 2690; primary completion 2026-12-31 (type not stated); recruiting
@@ -107,7 +106,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W51](outputs/weekly/2026-W51.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-18](outputs/daily/2026/2026-12-18.md)
+- Daily: [2026-12-19](outputs/daily/2026/2026-12-19.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 

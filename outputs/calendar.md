@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 18 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 19 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -339,7 +339,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT04212494 |  | Thrombus Aspiration in STEMI Patients With High Thrombus Burden | 3838 | 2026-12-31 () | recruiting | D1, D6 |
 | NCT04262206 | PREVENTABLE | Pragmatic Evaluation of Events And Benefits of Lipid-lowering in Older Adults | 20000 | 2026-12-31 () | recruiting | D1, D6 |
 | NCT04331769 |  | Clinical Evaluation of the AccuCinch® Ventricular Restoration System in Patients Who Present With Sy | 400 | 2026-12-31 () | suspended | D2, D5, D6 |
-| NCT04884802 |  | The GUARDIAN Trial | 6254 | 2026-12-31 () | recruiting | D7 |
 | NCT04934683 |  | The GUARDIAN Trial - Induction Agent Sub-Study | 6254 | 2026-12-31 () | enrolling by invitation | D7 |
 | NCT04934748 |  | The GUARDIAN Trial - Vasopressor Sub-Study | 6254 | 2026-12-31 () | enrolling by invitation | D7 |
 | NCT04937699 | MATE | Sequential MonotherApy of TicagrElor and Clopidogrel After Coronary Intervention | 2690 | 2026-12-31 () | recruiting | D1, D6, D8 |
@@ -582,7 +581,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT04743765 | HIP ATTACK-2 | HIP Fracture Accelerated Surgical TreaTment And Care tracK 2 Trial | 1100 | 2027-08-31 () | recruiting | D1, D6, D7 |
 | NCT05149755 |  | Evolut™ EXPAND TAVR II Pivotal Trial | 650 | 2027-09 () | active not recruiting | D3 |
 | NCT05268094 | COMPASS | Comparison of Methods of Pulmonary Blood Flow Augmentation in Neonates: Shunt Versus Stent (The COMP | 300 | 2027-09-01 () | active not recruiting | D1 |
-| NCT05292651 | PERFECTPSP | Optimal Stent Deployment Strategy of Contemporary Stents | 248 | 2027-09-01 () | recruiting | D1, D6 |
 | NCT05459233 | ECHOCATH | Valve Hemodynamic Optimization Based on Doppler-Echocardiography vs Catheterization Measurements Fol | 310 | 2027-09-01 () | recruiting | D3, D6 |
 | NCT05476991 | RIISC-THETIS | Evaluation of Low Dose Colchicine and Ticagrelor in Prevention of Ischemic Stroke in Patients With S | 2800 | 2027-09-01 () | recruiting | D1, D6, D8 |
 | NCT05485376 | PACCS | Pulmonary Artery Catheter in Cardiogenic Shock Trial | 400 | 2027-09-01 () | recruiting | D2, D6 |
@@ -712,6 +710,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT04258488 | RENOVATE | Long-term Anticoagulation With Oral Factor Xa Inhibitor Versus Vitamin K Antagonist After Mechanical | 1300 | 2027-12-31 () | recruiting | D3, D6, D8 |
 | NCT04416581 | PROTECT-HBR | Potassium-Competitive Acid Blocker Versus pROton-Pump Inhibitor for GastroproTECTion Strategies In P | 3320 | 2027-12-31 () | recruiting | D1, D6, D8 |
 | NCT04813159 | RIC-AFRICA | Remote Ischaemic Conditioning in STEMI Patients in AFRICA | 1400 | 2027-12-31 () | recruiting | D6 |
+| NCT04884802 |  | The GUARDIAN Trial | 6254 | 2027-12-31 () | recruiting | D7 |
 | NCT04977076 | SLIM-2 | Comparison Between Direct Oral Anticoagulation (DOAC) Interruption and DOAC Continuation in Patients | 1270 | 2027-12-31 () | recruiting | D1, D8 |
 | NCT05418556 | OPTIMIZE-APT | OPTIMIZE-APT: Tailored Versus Conventional Antiplatelet Therapy After Intravascular Imaging-guided D | 3944 | 2027-12-31 () | recruiting | D1, D2, D6, D8 |
 | NCT05527717 | RESCUE-SHOCK | Revascularization Strategy of Multivessel Disease for Patients with Acute Myocardial Infarction Comp | 560 | 2027-12-31 () | recruiting | D2, D6 |
