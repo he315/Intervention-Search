@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "record": "43212911",
+    "qid": "Q-024",
+    "hits": [
+      "glp-1",
+      "semaglutide",
+      "obesity"
+    ],
+    "trial_overlap": []
+  }
+]

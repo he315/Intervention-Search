@@ -760,30 +760,30 @@
     }
   },
   "watermarks": {
-    "pubmed:D1": "2026-12-19",
-    "pubmed:D2": "2026-12-19",
-    "pubmed:D3": "2026-12-19",
-    "pubmed:D4": "2026-12-19",
-    "pubmed:D5": "2026-12-19",
-    "pubmed:D6": "2026-12-19",
-    "pubmed:D7": "2026-12-19",
-    "pubmed:D8": "2026-12-19",
-    "pubmed:D9": "2026-12-19",
-    "pubmed:corrections": "2026-12-19",
+    "pubmed:D1": "2026-12-20",
+    "pubmed:D2": "2026-12-20",
+    "pubmed:D3": "2026-12-20",
+    "pubmed:D4": "2026-12-20",
+    "pubmed:D5": "2026-12-20",
+    "pubmed:D6": "2026-12-20",
+    "pubmed:D7": "2026-12-20",
+    "pubmed:D8": "2026-12-20",
+    "pubmed:D9": "2026-12-20",
+    "pubmed:corrections": "2026-12-20",
     "europepmc:preprints": "2026-12-19",
-    "medrxiv": "2026-12-19",
-    "ctgov": "2026-12-19",
-    "crossref": "2026-12-19"
+    "medrxiv": "2026-12-20",
+    "ctgov": "2026-12-20",
+    "crossref": "2026-12-20"
   },
   "last_runs": {
-    "daily": "2026-12-19",
+    "daily": "2026-12-20",
     "weekly": "2026-W51",
     "monthly": "2026-12",
     "quarterly": null
   },
   "source_health": {
     "pubmed": "ok",
-    "europepmc": "ok",
+    "europepmc": "error: HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3APPR+AND+TITLE%3A%22stent%22&format=json&pageSize=1: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable.",
     "medrxiv": "ok",
     "crossref": "ok",
     "ctgov": "ok"
