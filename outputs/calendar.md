@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 19 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 21 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -27,7 +27,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
-| NCT03920176 | SCOT-HEART 2 | Computed Tomography Coronary Angiography for the Prevention of Myocardial Infarction (The SCOT-HEART | 6139 | 2025-12-19 () | active not recruiting | D1, D6 |
 | NCT04946734 | SPRING | Efficacy and Safety of PFO Closure vs Medical Therapy in Alleviating Migraine | 440 | 2025-12-29 () | completed | D8, D9 |
 | NCT06723002 | ACS_ATHEROLIV | Effect of Olive Leaf Extracts on Endothelial Dysfunction in Patients With Acute Coronary Syndrome | 300 | 2025-12-30 () | not yet recruiting | D1, D6 |
 | NCT03514108 | DANHEART | DANHEART (H-HeFT and Met-HeFT) | 1100 | 2025-12-31 () | completed | D1, D6 |
@@ -604,7 +603,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05488665 | COMPLETE | The COMPLETE Treatment of Bifurcation With Two-stent Techniques: Randomized Comparison of Crush Vers | 512 | 2027-09-27 () | recruiting | D1, D6 |
 | NCT06944509 | RADIQAL | RADIQAL Study (Radiation Dose and Image Quality Trial) | 824 | 2027-09-30 () | active not recruiting | D1 |
 | NCT07090941 | BOLT | EVT in Acute Basilar Artery Occlusion With Large Infarction Core | 372 | 2027-09-30 () | recruiting | D4 |
-| NCT07563673 | ELASTIC | Early Low-dose ASpirin Use After Intravenous Thrombolysis for Acute Ischemic Cerebral Infarction（ELA | 210 | 2027-09-30 () | not yet recruiting | D4 |
 | NCT07749014 | TEMPO-STEMI | Timing of Empagliflozin in Primary PCI: Pre-Reperfusion Versus Post-Reperfusion Versus Placebo in So | 480 | 2027-09-30 () | not yet recruiting | D1, D6, D7 |
 | NCT07776184 | CICUDEL | Multi-Component Delirium Prevention Bundle in Older Cardiac Intensive Care Unit Patients | 200 | 2027-09-30 () | active not recruiting | D6 |
 | NCT07884136 |  | RBD1119 in Coronary Artery Disease (CAD) | 200 | 2027-09-30 () | recruiting | D6, D8 |

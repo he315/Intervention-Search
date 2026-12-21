@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-20 08:56 (Europe/London), daily.
-- Result: DEGRADED, source failure: europepmc.
+- Last run: 2026-12-21 08:58 (Europe/London), daily.
+- Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58509 (Tier A 118, Tier B 2201, Tier C 36048, Tier D 20138, untiered 4).
+- Records in the store: 58544 (Tier A 118, Tier B 2203, Tier C 36061, Tier D 20158, untiered 4).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-20 |
-| europepmc | error: HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?quer | 2026-12-19 |
-| medrxiv | ok | 2026-12-20 |
-| crossref | ok | 2026-12-20 |
-| ctgov | ok | 2026-12-20 |
+| pubmed | ok | 2026-12-21 |
+| europepmc | ok | 2026-12-21 |
+| medrxiv | ok | 2026-12-21 |
+| crossref | ok | 2026-12-21 |
+| ctgov | ok | 2026-12-21 |
 
 Warnings:
 
@@ -101,12 +101,14 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT06989775 : BoxX-NoAF Clinical Trial; N 960; primary completion 2027-02 (type not stated); active not recruiting
 - NCT07320625 : Efficacy of Montelukast on STEMl Patients; N 512; primary completion 2027-02-01 (type not stated); recruiting
 - NCT04020263 LevoHeartShock: Effect of Early Use of Levosimendan Versus Placebo on Top of a Conventional Strategy of Inotrope Use on a Comb; N 610; primary completion 2027-02-03 (type not stated); recruiting
+- NCT06084000 STENTLESS: STrategies of Scheduled Drug-coated Balloons (DCB) Versus Conventional DES for the interveNTional Therapy of d; N 2700; primary completion 2027-02-15 (type not stated); active not recruiting
+- NCT06425614 COLTRANE: COmbined pLaTelet and eRythrocyte AutotransfusioN During Cardiac surgEry (COLTRANE) Trial; N 570; primary completion 2027-02-15 (type not stated); recruiting
 
 ## Latest reports
 
-- Weekly: [2026-W51](outputs/weekly/2026-W51.md)
+- Weekly: [2026-W52](outputs/weekly/2026-W52.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-20](outputs/daily/2026/2026-12-20.md)
+- Daily: [2026-12-21](outputs/daily/2026/2026-12-21.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
