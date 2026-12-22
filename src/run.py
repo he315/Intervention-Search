@@ -425,6 +425,7 @@ def cmd_add_records(args):
     for r in recs:
         r["sources"] = sorted(set(r["sources"]) | {"manual"})
     n_new, n_upd, kept = ing.ingest(recs)
+    appraise.queue(list(store.get_records(kept, idx).values()))
     missing = sorted(set(args.pmids) - {r["pmid"] for r in recs})
     print(f"added {n_new}, updated {n_upd}; stored {len(kept)}; not stored (out of scope or not found): {sorted(set(args.pmids) - set(kept))}; not returned by PubMed: {missing}")
     return 0

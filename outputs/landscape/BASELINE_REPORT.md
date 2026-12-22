@@ -1,5 +1,7 @@
 # Baseline report
 
+Update, 22 December 2026. The last baseline step, guideline extraction, is complete with exceptions. Positions and evidence gaps from 19 open-licence documents are in outputs/landscape/guidelines.md. The ESC, ACC/AHA and NICE guideline texts themselves were not read, for the reasons listed there. The nine domain landscapes predate the extracts and will take them in at the January 2027 rewrite.
+
 Prepared 11 November 2026.
 
 ## Status

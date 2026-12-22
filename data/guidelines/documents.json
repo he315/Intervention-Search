@@ -1,0 +1,238 @@
+[
+ {
+  "pmid": "37622654",
+  "document": "2023 ESC acute coronary syndromes guideline",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403; the ESC guideline pages state that use of guideline content in software or AI models needs a formal licence",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "39210710",
+  "document": "2024 ESC chronic coronary syndromes guideline",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403; the ESC guideline pages state that use of guideline content in software or AI models needs a formal licence",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "40878295",
+  "document": "2025 ESC/EACTS valvular heart disease guideline",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403; the ESC guideline pages state that use of guideline content in software or AI models needs a formal licence",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42661426",
+  "document": "2026 ESC cardiovascular disease and chronic kidney disease guideline",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403; the ESC guideline pages state that use of guideline content in software or AI models needs a formal licence",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42661421",
+  "document": "Fifth Universal Definition of Myocardial Infarction",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403; the ESC guideline pages state that use of guideline content in software or AI models needs a formal licence",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "40013746",
+  "document": "2025 ACC/AHA acute coronary syndromes guideline",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403 and no open-licence full text was found",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "34882435",
+  "document": "2021 ACC/AHA/SCAI coronary revascularisation guideline",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403 and no open-licence full text was found",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "33332150",
+  "document": "2020 ACC/AHA valvular heart disease guideline",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403 and no open-licence full text was found",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "41712677",
+  "document": "2026 AHA/ACC pulmonary embolism guideline",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403 and no open-licence full text was found",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "37471501",
+  "document": "2023 AHA/ACC chronic coronary disease guideline",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403 and no open-licence full text was found",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "40100174",
+  "document": "2025 ACC cardiogenic shock guidance",
+  "status": "not extracted",
+  "reason": "publisher host returns HTTP 403 and no open-licence full text was found",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": null,
+  "document": "NICE guidance (acute coronary syndromes NG185, heart valve disease NG208, atrial fibrillation NG196)",
+  "status": "not extracted",
+  "reason": "pages are reachable, but the NICE terms and conditions (section 18.3, https://www.nice.org.uk/terms-and-conditions) require an approved application before content is used for AI purposes",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42135060",
+  "document": "Intracoronary imaging for left main percutaneous coronary intervention: a clinical consensus statement of the European Association of Percutaneous Cardiovascular Interventions (EAPCI) of the ESC and the European Bifurcation Club (EBC).",
+  "pmcid": "PMC13634641",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "40630254",
+  "document": "SCAI/EAPCI/ACVC Expert Consensus Statement on Cardiogenic Shock in Women: This statement was endorsed by the Heart Failure Society of America (HFSA).",
+  "pmcid": "PMC12230466",
+  "licence": "CC BY-NC-ND",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "41168121",
+  "document": "European Journal of Heart Failure expert consensus statement on transcatheter treatment of mitral regurgitation in heart failure.",
+  "pmcid": "PMC12765465",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "41040442",
+  "document": "2025 SCAI/HRS Clinical Practice Guidelines on Transcatheter Left Atrial Appendage Occlusion.",
+  "pmcid": "PMC12485513",
+  "licence": "CC BY-NC-ND",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42489384",
+  "document": "Intervention in Acute Pulmonary Embolism: A Comparison of the 2026 AHA/ACC and 2019 ESC Guidelines.",
+  "pmcid": "PMC13400101",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42064867",
+  "document": "2025 ESC/EACTS valvular heart disease guidelines: practical updates on mitral and tricuspid regurgitation.",
+  "pmcid": "PMC13128274",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "41853094",
+  "document": "Renal denervation for hypertension management: convergence and divergence across international guidelines.",
+  "pmcid": "PMC12993013",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "39131947",
+  "document": "SCAI Guidelines for the Management of Patent Foramen Ovale.",
+  "pmcid": "PMC11307505",
+  "licence": "CC BY-NC-ND",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "41693087",
+  "document": "National Heart Foundation of Australia and Cardiac Society of Australia and New Zealand: Australian Clinical Guideline for Diagnosing and Managing Acute Coronary Syndromes 2025.",
+  "pmcid": "PMC12907536",
+  "licence": "CC BY-NC-ND",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "39132214",
+  "document": "SCAI Expert Consensus Statement on the Management of Calcified Coronary Lesions.",
+  "pmcid": "PMC11307856",
+  "licence": "CC BY-NC-ND",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "39131655",
+  "document": "SCAI Expert Consensus Statement on Management of In-Stent Restenosis and Stent Thrombosis.",
+  "pmcid": "PMC11308135",
+  "licence": "CC BY-NC-ND",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "39649824",
+  "document": "SCAI Expert Consensus Statement on the Management of Patients With STEMI Referred for Primary PCI.",
+  "pmcid": "PMC11624394",
+  "licence": "CC BY-NC-ND",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "41994317",
+  "document": "Experts' recommendations for the management of adult patients with cardiogenic shock.",
+  "pmcid": "PMC13081668",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42022610",
+  "document": "Possible Implications for Clinical Practice and Resource Use When Applying the 2022 ESC Guidelines for Perioperative Troponin Testing After Non-Cardiac Surgery in a Swiss Hospital: An Observational Retrospective Study.",
+  "pmcid": "PMC13097370",
+  "licence": "CC BY-NC-ND",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42983469",
+  "document": "New ESC/EACTS guidelines for the management of aortic valve disease: key takeaways and implications of long-term TAVR results based on recent explant and redo-TAVR registry outcomes.",
+  "pmcid": "PMC13732879",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42123138",
+  "document": "A Contemporary Approach to the Management of Asymptomatic Severe Aortic Stenosis.",
+  "pmcid": "PMC13163651",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42093891",
+  "document": "Beta-blockers after myocardial infarction with preserved or mildly reduced ejection fraction: existing evidence, knowledge gaps, and an EF-stratified framework.",
+  "pmcid": "PMC13139080",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "42514147",
+  "document": "Transcatheter Aortic Valve Replacement in Patients Aged 65 Years and Younger: Unresolved Issues and Future Directions.",
+  "pmcid": "PMC13412208",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ },
+ {
+  "pmid": "41341906",
+  "document": "Coronary Revascularization in the Era of TAVR: Timing, Strategy, and Outcomes.",
+  "pmcid": "PMC12669480",
+  "licence": "CC BY",
+  "status": "read",
+  "checked": "2026-12-22"
+ }
+]

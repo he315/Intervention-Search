@@ -2,7 +2,7 @@
   "schema_version": 1,
   "baseline": {
     "start_date": "2026-10-10",
-    "status": "in_progress",
+    "status": "complete",
     "chunks": {
       "trials": "done",
       "evidence:D1:2016": "done",
@@ -111,7 +111,7 @@
       "recent:D8": "done",
       "recent:D9": "done"
     },
-    "completed_on": null,
+    "completed_on": "2026-12-22",
     "chunk_results": {
       "trials": {
         "trials": 13351,
@@ -750,14 +750,14 @@
       }
     },
     "retrieval_pending": 0,
-    "synthesis_pending": [
-      "guideline extracts (8.4)"
-    ],
+    "synthesis_pending": [],
     "synthesis_done": {
       "baseline_report": "2026-11-11",
       "briefs Q-018 and Q-024": "2026-11-12",
-      "appraisal backlog drain": "2026-11-20"
-    }
+      "appraisal backlog drain": "2026-11-20",
+      "guideline extracts (8.4)": "2026-12-22"
+    },
+    "exceptions": "ESC, ACC/AHA and NICE guideline texts not read directly (data/guidelines/documents.json); positions come from 19 open-licence documents."
   },
   "watermarks": {
     "pubmed:D1": "2026-12-22",

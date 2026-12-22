@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 21 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 22 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -159,6 +159,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT05782738 | T-REX | Reverse T-stenting and Minimal Protrusion With External Minicrush for Treatment of Complex Coronary  | 361 | 2026-06-01 () | not yet recruiting | D1 |
 | NCT05884840 | HELENA | New Cardiovascular Risk Screening Strategy. | 54000 | 2026-06 () | unknown | D6 |
 | NCT06077864 |  | A Study to Test the Effect of Survodutide (BI 456906) on Cardiovascular Safety in People With Overwe | 5530 | 2026-06-01 () | completed | D1, D6 |
+| NCT06509893 | TICALONE | Ticagrelore Alone Post PCI | 5400 | 2026-06-01 () | completed | D1, D6, D8 |
 | NCT06822712 |  | Efficacy and Safety of Sirolimus-coated Coronary Balloon Dilatation Catheter for De Novo Coronary Bi | 250 | 2026-06 () | recruiting | D1 |
 | NCT06924736 |  | SONICURE（SONICracker for the Treatment of UndeRExpansion） | 200 | 2026-06-01 () | not yet recruiting | D1 |
 | NCT06944301 |  | Comparison of Myocardial Injury After Noncardiac Surgery (MINS) Incidence in Supine vs. Prone Positi | 400 | 2026-06-01 () | not yet recruiting | D7 |
@@ -510,7 +511,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07650578 | MILOU | Evaluation of Calcified Coronary Lesion Preparation With the Naviscore Scoring Balloon | 200 | 2027-06 () | not yet recruiting | D1, D6 |
 | NCT07697638 | SHINE | Coronary Laser Atherectomy System for Treatment of Coronary Artery Stenosis (SHINE) | 218 | 2027-06-01 () | not yet recruiting | D1, D6 |
 | NCT07864038 | AIDE-CP1 | AI-based Decision Support in Acute Chest Pain | 4500 | 2027-06 () | not yet recruiting | D6 |
-| NCT07983768 | SPASIMUS | Multicenter Prospective Randomized Comparative Study of SPAS Versus Manual Positioning | 900 | 2027-06 () | recruiting | D1 |
+| NCT07983768 | SPASIMUS | SPAS Versus Manual Coronary Stent Positioning | 900 | 2027-06 () | recruiting | D1 |
 | NCT07566091 | NOVA | Noninferiority Trial Of Sirolimus With Ascorbic Acid Versus Everolimus in All-comers | 2034 | 2027-06-15 () | recruiting | D1, D6 |
 | NCT07958275 | PERFUSE-TIME | Prolonged Versus Standard Inflation Duration of a Perfusion Drug-Coated Balloon in De Novo Coronary  | 360 | 2027-06-15 () | not yet recruiting | D1, D6 |
 | NCT06282042 | EMCAMI | Early Transcatheter Mitral Valve Repair After Myocardial Infarction | 250 | 2027-06-16 () | recruiting | D4, D6 |
@@ -706,7 +707,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT03573089 | PHOSPHATE | Pragmatic Randomised Trial of High Or Standard PHosphAte Targets in End-stage Kidney Disease (PHOSPH | 3600 | 2027-12-31 () | recruiting | D1, D6 |
 | NCT04097145 | CLASP II TR | Edwards PASCAL Transcatheter Valve Repair System Pivotal Clinical Trial | 1270 | 2027-12-31 () | active not recruiting | D5 |
 | NCT04258488 | RENOVATE | Long-term Anticoagulation With Oral Factor Xa Inhibitor Versus Vitamin K Antagonist After Mechanical | 1300 | 2027-12-31 () | recruiting | D3, D6, D8 |
-| NCT04416581 | PROTECT-HBR | Potassium-Competitive Acid Blocker Versus pROton-Pump Inhibitor for GastroproTECTion Strategies In P | 3320 | 2027-12-31 () | recruiting | D1, D6, D8 |
+| NCT04416581 | PROTECT-HBR | Potassium-Competitive Acid Blocker Versus pROton-Pump Inhibitor for GastroproTECTion Strategies In P | 3364 | 2027-12-31 () | active not recruiting | D1, D6, D8 |
 | NCT04813159 | RIC-AFRICA | Remote Ischaemic Conditioning in STEMI Patients in AFRICA | 1400 | 2027-12-31 () | recruiting | D6 |
 | NCT04884802 |  | The GUARDIAN Trial | 6254 | 2027-12-31 () | recruiting | D7 |
 | NCT04977076 | SLIM-2 | Comparison Between Direct Oral Anticoagulation (DOAC) Interruption and DOAC Continuation in Patients | 1270 | 2027-12-31 () | recruiting | D1, D8 |
@@ -1001,7 +1002,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT06168942 |  | A Pivotal Investigational Device Exemption Study on Laminar Left Atrial Appendage Elimination | 1500 | 2028-12-01 () | active not recruiting | D9 |
 | NCT06541483 |  | Multicentre Clinical Study of Ultra-Fast-Track Anaesthesia for Minimally Invasive Heart Valve Surger | 1200 | 2028-12 () | not yet recruiting | D2, D7 |
 | NCT06746233 | BOOST-AMI | Drug-Eluting Balloon or Drug-Eluting Stent in Acute Myocardial Infarction: A Randomized Controlled T | 598 | 2028-12 () | recruiting | D1, D6 |
-| NCT06785727 | SAFEST - RCT | StAtins in Frail OldEr Patients with Ischemic Stroke or Transient Ischemic Attack - the Randomized C | 612 | 2028-12-01 () | not yet recruiting | D4, D6 |
 | NCT06812533 |  | Alleviant ALLAY-HFrEF Study | 350 | 2028-12 () | recruiting | D9 |
 | NCT07153744 | MUST Ⅱ | Efficacy and Safety of Shexiang Baoxin Pill(MUSKARDIA) in the Treatment of Acute Myocardial Infarcti | 9588 | 2028-12 () | not yet recruiting | D1, D6, D8 |
 | NCT07353749 |  | Efficacy and Safety of Methylprednisolone After Flow-Diverter Stent Implantation in Unruptured Intra | 864 | 2028-12-01 () | not yet recruiting | D4, D6 |
@@ -1017,7 +1017,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07868692 | RAPID-CABG | Fasciotomy and Predilation for Radial Artery Grafts in CABG | 314 | 2028-12 () | recruiting | D6, D7 |
 | NCT07876479 | RDN-DA | The Effect of Ablation Duration of Renal Denervation on Antihypertensive Efficacy | 220 | 2028-12 () | recruiting | D9 |
 | NCT07912450 |  | Study on the Efficacy and Safety of Non-Invasive Brain-Computer Interface With MRI-Guided Multi-Chan | 378 | 2028-12 () | enrolling by invitation | D4 |
-| NCT05485961 | POSIBIL6ESKD | Combined Dose-Finding and CV Outcomes Study With CSL300 (Clazakizumab) in Adult Subjects With ESKD U | 3110 | 2028-12-06 () | recruiting | D6 |
 | NCT07840365 | INTEGRAL | Optimal Anti-Thrombotic Management Following Percutaneous Left Atrial Appendage Occlusion | 234 | 2028-12-15 () | recruiting | D9 |
 | NCT05723926 | INTERCEPT | Carotid Implants for PreveNtion of STrokE ReCurrEnce From Large Vessel Occlusion in Atrial Fibrillat | 2000 | 2028-12-20 () | recruiting | D8 |
 | NCT05923489 |  | Routine Angiography Follow-Up After Percutaneous Coronary Intervention in High-Risk Patients | 2618 | 2028-12-30 () | recruiting | D1, D6 |
@@ -1135,6 +1134,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07642427 | aSAH-ASA | Early Prophylactic Aspirin for Aneurysmal Subarachnoid Hemorrhage | 388 | 2029-05 () | not yet recruiting | D4 |
 | NCT07707427 | S-TRACK | Serpentine vs Traditional Hydrophilic Guidewire Tracking in Complex Radial Anatomy | 204 | 2029-05 () | recruiting | D1 |
 | NCT07811427 | HOLISTIC | Heart-Kidney-Diabetes Multidisciplinary Care MOdels for CardiovascuLar Health In Patients With Chron | 570 | 2029-05 () | not yet recruiting | D6 |
+| NCT05485961 | POSIBIL6ESKD | Combined Dose-Finding and CV Outcomes Study With CSL300 (Clazakizumab) in Adult Subjects With ESKD U | 3110 | 2029-05-22 () | recruiting | D6 |
 | NCT07125417 |  | Non-antithrombotic Versus. Single Antiplatelet Therapy Following Left Atrial Appendage Closure | 500 | 2029-05-31 () | recruiting | D6, D8, D9 |
 | NCT07774689 |  | AI-ECG for Preoperative Cardiovascular Risk Stratification Before General Surgery | 3200 | 2029-05-31 () | not yet recruiting | D6 |
 | NCT04298723 | CLEARANCE | Comparison of LAA-Closure vs Oral Anticoagulation in Patients With NVAF and Status Post Intracranial | 530 | 2029-06 () | recruiting | D6, D8, D9 |
@@ -1200,6 +1200,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07687485 | TRIUMPH | Tricuspid Regurgitation Treatment With LAPLACE Transcatheter Tricuspid Valve Replacement System | 700 | 2029-09 () | recruiting | D5, D6 |
 | NCT07729111 | ACCELERATE-CMR | ACCELERATE-CMR for Coronary Artery Disease Detection | 2022 | 2029-09 () | not yet recruiting | D1 |
 | NCT07799779 | SEsiR-ACS | Early Intensive Lipid-Lowering With Inclisiran for Plaque Stabilization in Acute Coronary Syndrome | 294 | 2029-09 () | not yet recruiting | D1, D6 |
+| NCT07921303 |  | Validation Of anatomY-specific Aortic Valve Implantation Guided by Software Using EncantoR (VOYAGER  | 1100 | 2029-09 () | not yet recruiting | D3 |
 | NCT05761067 | STICH-3 | STICH-3.0 International Trial Consortium | 2800 | 2029-09-14 () | recruiting | D1, D6 |
 | NCT02915198 | VA-IMPACT | Investigation of Metformin in Pre-Diabetes on Atherosclerotic Cardiovascular OuTcomes | 7410 | 2029-09-28 () | recruiting | D1, D6 |
 | NCT06627322 | REMATCH | A Registry-based Randomized Controlled Trial in Type 2 Diabetes With Cardiovascular Risk Factors (RE | 5950 | 2029-09-30 () | recruiting | D6 |

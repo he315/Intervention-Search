@@ -1,179 +1,180 @@
 {
-  "kind": "daily",
-  "date": "2026-12-22",
-  "started_london": "2026-12-22 08:53",
-  "warnings": [
-    "crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-18%2Cuntil-created-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation: "
-  ],
-  "sources": {
-    "pubmed:D1": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 53,
-      "new": 16,
-      "updated": 4
-    },
-    "pubmed:D2": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 21,
-      "new": 3,
-      "updated": 2
-    },
-    "pubmed:D3": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 23,
-      "new": 7,
-      "updated": 3
-    },
-    "pubmed:D4": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 10,
-      "new": 3,
-      "updated": 3
-    },
-    "pubmed:D5": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 7,
-      "new": 1,
-      "updated": 1
-    },
-    "pubmed:D6": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 54,
-      "new": 7,
-      "updated": 7
-    },
-    "pubmed:D7": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 10,
-      "new": 0,
-      "updated": 1
-    },
-    "pubmed:D8": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 7,
-      "new": 1,
-      "updated": 0
-    },
-    "pubmed:D9": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 7,
-      "new": 3,
-      "updated": 1
-    },
-    "pubmed:corrections": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "notices": 228,
-      "flagged": 0
-    },
-    "europepmc": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 18,
-      "new": 0,
-      "updated": 0
-    },
-    "medrxiv": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 12,
-      "new": 1,
-      "updated": 0
-    },
-    "ctgov": {
-      "updated": 33,
-      "changes": 24
-    }
+ "kind": "daily",
+ "date": "2026-12-22",
+ "started_london": "2026-12-22 08:53",
+ "warnings": [
+  "crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-18%2Cuntil-created-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation: ",
+  "Late appraisal: PMID 42998238 (ISCHEMIA-CKD EXTEND, Circulation) was stored on 7 December without a tier and is now Tier A, linked to Q-001; all-cause mortality at 8 years did not differ (adjusted HR 1.05, 95% CI 0.87 to 1.28)."
+ ],
+ "sources": {
+  "pubmed:D1": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 53,
+   "new": 16,
+   "updated": 4
   },
-  "status": "OK",
-  "health": {
-    "pubmed": "ok",
-    "europepmc": "ok",
-    "medrxiv": "ok",
-    "crossref": "ok",
-    "ctgov": "ok"
+  "pubmed:D2": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 21,
+   "new": 3,
+   "updated": 2
   },
-  "owner_decisions_applied": [],
-  "unparsed_decisions": [],
-  "correction_alerts": [],
-  "new_record_ids": [
-    "43218217",
-    "43218226",
-    "43218315",
-    "43218512",
-    "43218684",
-    "43218755",
-    "43218788",
-    "43218792",
-    "43218803",
-    "43218807",
-    "43218812",
-    "43218813",
-    "43218846",
-    "43218962",
-    "43218998",
-    "43218999",
-    "43219311",
-    "43219336",
-    "43219337",
-    "43219408",
-    "43219470",
-    "43219550",
-    "43219691",
-    "43219975",
-    "43220020",
-    "43220443",
-    "43220788",
-    "43221238",
-    "43221992",
-    "43222151",
-    "43222152",
-    "43222337",
-    "43222862",
-    "43223105",
-    "43223220",
-    "43223415",
-    "43223417",
-    "43223497",
-    "43223498",
-    "43223605",
-    "43223655",
-    "doi:10.64898/2026.12.18.26369965"
-  ],
-  "batch": 33,
-  "backlog_after_export": 33,
-  "seconds_fetch": 133.8
+  "pubmed:D3": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 23,
+   "new": 7,
+   "updated": 3
+  },
+  "pubmed:D4": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 10,
+   "new": 3,
+   "updated": 3
+  },
+  "pubmed:D5": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 7,
+   "new": 1,
+   "updated": 1
+  },
+  "pubmed:D6": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 54,
+   "new": 7,
+   "updated": 7
+  },
+  "pubmed:D7": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 10,
+   "new": 0,
+   "updated": 1
+  },
+  "pubmed:D8": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 7,
+   "new": 1,
+   "updated": 0
+  },
+  "pubmed:D9": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 7,
+   "new": 3,
+   "updated": 1
+  },
+  "pubmed:corrections": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "notices": 228,
+   "flagged": 0
+  },
+  "europepmc": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 18,
+   "new": 0,
+   "updated": 0
+  },
+  "medrxiv": {
+   "window": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "retrieved": 12,
+   "new": 1,
+   "updated": 0
+  },
+  "ctgov": {
+   "updated": 33,
+   "changes": 24
+  }
+ },
+ "status": "OK",
+ "health": {
+  "pubmed": "ok",
+  "europepmc": "ok",
+  "medrxiv": "ok",
+  "crossref": "ok",
+  "ctgov": "ok"
+ },
+ "owner_decisions_applied": [],
+ "unparsed_decisions": [],
+ "correction_alerts": [],
+ "new_record_ids": [
+  "43218217",
+  "43218226",
+  "43218315",
+  "43218512",
+  "43218684",
+  "43218755",
+  "43218788",
+  "43218792",
+  "43218803",
+  "43218807",
+  "43218812",
+  "43218813",
+  "43218846",
+  "43218962",
+  "43218998",
+  "43218999",
+  "43219311",
+  "43219336",
+  "43219337",
+  "43219408",
+  "43219470",
+  "43219550",
+  "43219691",
+  "43219975",
+  "43220020",
+  "43220443",
+  "43220788",
+  "43221238",
+  "43221992",
+  "43222151",
+  "43222152",
+  "43222337",
+  "43222862",
+  "43223105",
+  "43223220",
+  "43223415",
+  "43223417",
+  "43223497",
+  "43223498",
+  "43223605",
+  "43223655",
+  "doi:10.64898/2026.12.18.26369965"
+ ],
+ "batch": 33,
+ "backlog_after_export": 33,
+ "seconds_fetch": 133.8
 }

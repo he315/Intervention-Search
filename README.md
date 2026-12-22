@@ -2,11 +2,11 @@
 
 ## Status
 
-- Last run: 2026-12-22 08:58 (Europe/London), daily.
+- Last run: 2026-12-22 09:13 (Europe/London), daily.
 - Result: OK.
-- Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
+- Baseline: complete on 22 December 2026; 58586 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58586 (Tier A 118, Tier B 2206, Tier C 36076, Tier D 20182, untiered 4).
+- Records in the store: 58586 (Tier A 119, Tier B 2206, Tier C 36078, Tier D 20183, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
@@ -19,6 +19,7 @@
 Warnings:
 
 - crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-18%2Cuntil-created-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation:
+- Late appraisal: PMID 42998238 (ISCHEMIA-CKD EXTEND, Circulation) was stored on 7 December without a tier and is now Tier A, linked to Q-001; all-cause mortality at 8 years did not differ (adjusted HR 1.05, 95% CI 0.87 to 1.28).
 - CONTACT_EMAIL is not set in the environment, so NCBI, Crossref and OpenAlex requests carry no contact address.
 
 ## Top ten priorities
@@ -50,7 +51,7 @@ By domain: D1 6, D2 7, D3 5, D4 5, D5 3, D6 6, D7 5, D8 6, D9 5.
 
 Congresses:
 
-- BCIS ACI 2027, 20 January 2027 to 22 January 2027, London, United Kingdom. Programme: None
+- BCIS ACI 2027, 20 January 2027 to 22 January 2027, London, United Kingdom. Programme: not yet published
 
 Randomised trials with at least 500 participants whose primary completion date falls in the period (registry dates, often estimated):
 

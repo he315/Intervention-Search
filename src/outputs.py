@@ -283,7 +283,7 @@ def calendar_lines(today, weeks=8, min_enrolment=300):
         out.append("Congresses:")
         out.append("")
         for c in upcoming:
-            out.append(f"- {c['name']}, {prose_date(c['start'])} to {prose_date(c.get('end') or c['start'])}, {c.get('location', '')}. Programme: {c.get('programme_url', 'not yet published')}")
+            out.append(f"- {c['name']}, {prose_date(c['start'])} to {prose_date(c.get('end') or c['start'])}, {c.get('location', '')}. Programme: {c.get('programme_url') or 'not yet published'}")
         out.append("")
     if ts:
         out.append(f"Randomised trials with at least {min_enrolment} participants whose primary completion date falls in the period (registry dates, often estimated):")

@@ -3,7 +3,8 @@
   "date": "2026-12-22",
   "started_london": "2026-12-22 08:53",
   "warnings": [
-    "crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-18%2Cuntil-created-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation: "
+    "crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-18%2Cuntil-created-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation: ",
+    "Late appraisal: PMID 42998238 (ISCHEMIA-CKD EXTEND, Circulation) was stored on 7 December without a tier and is now Tier A, linked to Q-001; all-cause mortality at 8 years did not differ (adjusted HR 1.05, 95% CI 0.87 to 1.28)."
   ],
   "sources": {
     "pubmed:D1": {
@@ -176,7 +177,7 @@
   "batch": 33,
   "backlog_after_export": 33,
   "seconds_fetch": 133.8,
-  "appraisals_applied": 33,
+  "appraisals_applied": 37,
   "n_new": 42,
   "tier_counts": {
     "A": 0,
@@ -185,5 +186,5 @@
     "D": 24,
     "untiered": 0
   },
-  "finished_london": "2026-12-22 08:58"
+  "finished_london": "2026-12-22 09:13"
 }
