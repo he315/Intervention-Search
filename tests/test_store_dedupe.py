@@ -76,6 +76,25 @@ def test_crossref_record_links_to_pubmed_record(tmp_repo):
     assert "D1" in both["40139890"]["domains"]
 
 
+def test_appraised_crossref_record_passes_its_tier_to_the_pubmed_record(tmp_repo):
+    idx = store.Index()
+    idx.rebuild()
+    ing = Ingestor(idx, [])
+    block = {"one_line": "x"}
+    cr = {"id": "doi:10.1016/j.jacc.2025.01.029", "pmid": None, "doi": "10.1016/j.jacc.2025.01.029",
+          "sources": ["crossref"], "title": "Invasive vs Conservative Management of Patients With Chronic Total Occlusion",
+          "abstract": "", "authors": [], "journal": "JACC", "pub_types": ["journal-article"], "dates": {"entrez": "2025-03-20"},
+          "is_preprint": False, "flags": {}, "domains": ["D1"]}
+    ing.ingest([cr])
+    store.update_records({cr["id"]: {"tier": "B", "tier_method": "model", "appraisal": block,
+                                     "appraised_on": "2025-03-20", "question_ids": ["Q-001"]}}, idx)
+    pm = [r for r in _pubmed_records() if r["pmid"] == "40139890"]
+    ing.ingest([dict(r) for r in pm], domain="D1")
+    got = store.get_records(["40139890"], idx)["40139890"]
+    assert (got["tier"], got["tier_method"], got["appraisal"]) == ("B", "model", block)
+    assert got["question_ids"] == ["Q-001"]
+
+
 def test_classify_design_and_prescreen():
     recs = {r["pmid"]: r for r in _pubmed_records()}
     r = classify.classify(dict(recs["40139890"], domains=["D1"]))

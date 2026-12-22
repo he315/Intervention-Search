@@ -41,6 +41,15 @@ class Ingestor:
                                for rid, r in recs.items() if not r.get("published_as_id")}
         return self._preprints
 
+    def _carry_appraisal(self, source_id, rec):
+        """Reuse the appraisal of a Crossref-first copy, so one paper is not read twice."""
+        old = store.get_records([source_id], self.index).get(source_id) or {}
+        if rec.get("tier") or old.get("tier_method") != "model":
+            return
+        for k in ("tier", "tier_method", "appraisal", "appraised_on", "question_ids"):
+            if old.get(k):
+                rec[k] = old[k]
+
     def ingest(self, records, domain=None, baseline=False):
         """Returns (n_new, n_updated, new_ids)."""
         keep, side_updates = [], {}
@@ -64,6 +73,7 @@ class Ingestor:
                 if existing and existing != r["id"] and existing.startswith("doi:"):
                     side_updates.setdefault(existing, {}).update({"flags": {"duplicate_of": r["id"]}})
                     self.log.append(f"linked {existing} to PubMed record {r['id']} by DOI")
+                    self._carry_appraisal(existing, r)
             keep.append(r)
         # preprint linkage
         pp = None

@@ -2,22 +2,23 @@
 
 ## Status
 
-- Last run: 2026-12-21 08:58 (Europe/London), daily.
+- Last run: 2026-12-22 08:58 (Europe/London), daily.
 - Result: OK.
 - Baseline: in_progress; retrieval chunks pending 0; synthesis steps pending: guideline extracts (8.4).
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58544 (Tier A 118, Tier B 2203, Tier C 36061, Tier D 20158, untiered 4).
+- Records in the store: 58586 (Tier A 118, Tier B 2206, Tier C 36076, Tier D 20182, untiered 4).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-21 |
-| europepmc | ok | 2026-12-21 |
-| medrxiv | ok | 2026-12-21 |
+| pubmed | ok | 2026-12-22 |
+| europepmc | ok | 2026-12-22 |
+| medrxiv | ok | 2026-12-22 |
 | crossref | ok | 2026-12-21 |
-| ctgov | ok | 2026-12-21 |
+| ctgov | ok | 2026-12-22 |
 
 Warnings:
 
+- crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-18%2Cuntil-created-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation:
 - CONTACT_EMAIL is not set in the environment, so NCBI, Crossref and OpenAlex requests carry no contact address.
 
 ## Top ten priorities
@@ -108,7 +109,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W52](outputs/weekly/2026-W52.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-21](outputs/daily/2026/2026-12-21.md)
+- Daily: [2026-12-22](outputs/daily/2026/2026-12-22.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
