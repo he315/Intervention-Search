@@ -92,7 +92,8 @@ def classify_design(rec):
 # ---- domains (text rules) -----------------------------------------------------
 DOMAIN_RULES = {
     "D1": [_rx(r"percutaneous coronary", r"coronary angioplasty", r"drug[- ]eluting stent", r"drug[- ]coated balloon",
-               r"(paclitaxel|sirolimus)[- ]coated balloon", r"coronary stent", r"bioresorbable scaffold", r"bioadaptor",
+               r"(paclitaxel|sirolimus)[- ]coated balloon", r"coronary stent", r"resorbable (magnesium |polymer(ic)? |vascular )?scaffold", r"bioadaptor",
+               r"microvascular resistance reserve",
                r"intravascular lithotripsy", r"coronary atherectomy", r"fractional flow reserve", r"wave-free ratio",
                r"quantitative flow ratio", r"chronic total occlusion", r"left main (coronary|stenting|disease|PCI)",
                r"coronary bifurcation", r"bifurcation (lesion|stenting)", r"in-stent restenosis",
@@ -107,7 +108,7 @@ DOMAIN_RULES = {
                r"cardiac arrest.{0,80}(coronary angiography|percutaneous coronary|extracorporeal)")],
     "D3": [_rx(r"\bTAVI\b", r"\bTAVR\b", r"transcatheter aortic", r"valve-in-valve", r"aortic stenosis.{0,80}(replacement|intervention|surgery)",
                r"aortic valve replacement", r"leaflet thrombosis", r"hypo-?attenuated leaflet", r"cerebral embolic protection",
-               r"bicuspid.{0,60}(transcatheter|TAVI|TAVR)")],
+               r"bicuspid.{0,60}(transcatheter|TAVI|TAVR)", r"\bSAPIEN 3\b")],
     "D4": [_rx(r"mitral.{0,80}(transcatheter|edge-to-edge|TEER|MitraClip|PASCAL|repair|replacement|annuloplasty)",
                r"(transcatheter|edge-to-edge|TEER).{0,40}mitral", r"\bMitraClip\b", r"\bTMVR\b",
                r"acute mitral regurgitation", r"papillary muscle rupture")],

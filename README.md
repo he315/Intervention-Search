@@ -4,9 +4,9 @@
 
 - Last run: 2026-12-23 09:15 (Europe/London), daily.
 - Result: OK.
-- Baseline: complete on 22 December 2026; 58656 records in the store.
+- Baseline: complete on 22 December 2026; 58664 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58656 (Tier A 119, Tier B 2210, Tier C 36100, Tier D 20227, untiered 0).
+- Records in the store: 58664 (Tier A 119, Tier B 2210, Tier C 36100, Tier D 20235, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
