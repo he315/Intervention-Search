@@ -2,24 +2,22 @@
 
 ## Status
 
-- Last run: 2026-12-22 09:13 (Europe/London), daily.
+- Last run: 2026-12-23 09:15 (Europe/London), daily.
 - Result: OK.
-- Baseline: complete on 22 December 2026; 58586 records in the store.
+- Baseline: complete on 22 December 2026; 58656 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58586 (Tier A 119, Tier B 2206, Tier C 36078, Tier D 20183, untiered 0).
+- Records in the store: 58656 (Tier A 119, Tier B 2210, Tier C 36100, Tier D 20227, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-22 |
-| europepmc | ok | 2026-12-22 |
-| medrxiv | ok | 2026-12-22 |
-| crossref | ok | 2026-12-21 |
-| ctgov | ok | 2026-12-22 |
+| pubmed | ok | 2026-12-23 |
+| europepmc | ok | 2026-12-23 |
+| medrxiv | ok | 2026-12-23 |
+| crossref | ok | 2026-12-23 |
+| ctgov | ok | 2026-12-23 |
 
 Warnings:
 
-- crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-18%2Cuntil-created-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation:
-- Late appraisal: PMID 42998238 (ISCHEMIA-CKD EXTEND, Circulation) was stored on 7 December without a tier and is now Tier A, linked to Q-001; all-cause mortality at 8 years did not differ (adjusted HR 1.05, 95% CI 0.87 to 1.28).
 - CONTACT_EMAIL is not set in the environment, so NCBI, Crossref and OpenAlex requests carry no contact address.
 
 ## Top ten priorities
@@ -110,7 +108,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W52](outputs/weekly/2026-W52.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-22](outputs/daily/2026/2026-12-22.md)
+- Daily: [2026-12-23](outputs/daily/2026/2026-12-23.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 

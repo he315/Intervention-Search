@@ -1,122 +1,127 @@
 {
   "kind": "daily",
-  "date": "2026-12-22",
-  "started_london": "2026-12-22 08:53",
-  "warnings": [
-    "crossref fetch failed: HTTP 429 for https://api.crossref.org/journals/0028-4793/works?filter=from-created-date%3A2026-12-18%2Cuntil-created-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=500&cursor=%2A&select=DOI%2Ctitle%2Ctype%2Cpublished-online%2Cpublished-print%2Ccreated%2Ccontainer-title%2CISSN%2Cauthor%2Cabstract%2Crelation: ",
-    "Late appraisal: PMID 42998238 (ISCHEMIA-CKD EXTEND, Circulation) was stored on 7 December without a tier and is now Tier A, linked to Q-001; all-cause mortality at 8 years did not differ (adjusted HR 1.05, 95% CI 0.87 to 1.28)."
-  ],
+  "date": "2026-12-23",
+  "started_london": "2026-12-23 09:10",
+  "warnings": [],
   "sources": {
     "pubmed:D1": {
       "window": [
-        "2026-12-18",
-        "2026-12-22"
+        "2026-12-20",
+        "2026-12-23"
       ],
       "retrieved": 53,
-      "new": 16,
-      "updated": 4
+      "new": 0,
+      "updated": 0
     },
     "pubmed:D2": {
       "window": [
-        "2026-12-18",
-        "2026-12-22"
+        "2026-12-20",
+        "2026-12-23"
       ],
-      "retrieved": 21,
-      "new": 3,
-      "updated": 2
+      "retrieved": 16,
+      "new": 0,
+      "updated": 0
     },
     "pubmed:D3": {
       "window": [
-        "2026-12-18",
-        "2026-12-22"
+        "2026-12-20",
+        "2026-12-23"
       ],
-      "retrieved": 23,
-      "new": 7,
-      "updated": 3
+      "retrieved": 22,
+      "new": 0,
+      "updated": 0
     },
     "pubmed:D4": {
       "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 10,
-      "new": 3,
-      "updated": 3
-    },
-    "pubmed:D5": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 7,
-      "new": 1,
-      "updated": 1
-    },
-    "pubmed:D6": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
-      ],
-      "retrieved": 54,
-      "new": 7,
-      "updated": 7
-    },
-    "pubmed:D7": {
-      "window": [
-        "2026-12-18",
-        "2026-12-22"
+        "2026-12-20",
+        "2026-12-23"
       ],
       "retrieved": 10,
       "new": 0,
-      "updated": 1
+      "updated": 0
+    },
+    "pubmed:D5": {
+      "window": [
+        "2026-12-20",
+        "2026-12-23"
+      ],
+      "retrieved": 6,
+      "new": 0,
+      "updated": 0
+    },
+    "pubmed:D6": {
+      "window": [
+        "2026-12-20",
+        "2026-12-23"
+      ],
+      "retrieved": 46,
+      "new": 0,
+      "updated": 0
+    },
+    "pubmed:D7": {
+      "window": [
+        "2026-12-20",
+        "2026-12-23"
+      ],
+      "retrieved": 8,
+      "new": 0,
+      "updated": 0
     },
     "pubmed:D8": {
       "window": [
-        "2026-12-18",
-        "2026-12-22"
+        "2026-12-20",
+        "2026-12-23"
       ],
-      "retrieved": 7,
-      "new": 1,
+      "retrieved": 9,
+      "new": 0,
       "updated": 0
     },
     "pubmed:D9": {
       "window": [
-        "2026-12-18",
-        "2026-12-22"
+        "2026-12-20",
+        "2026-12-23"
       ],
-      "retrieved": 7,
-      "new": 3,
-      "updated": 1
+      "retrieved": 10,
+      "new": 0,
+      "updated": 0
     },
     "pubmed:corrections": {
       "window": [
-        "2026-12-18",
-        "2026-12-22"
+        "2026-12-20",
+        "2026-12-23"
       ],
-      "notices": 228,
+      "notices": 207,
       "flagged": 0
     },
     "europepmc": {
       "window": [
-        "2026-12-18",
-        "2026-12-22"
+        "2026-12-20",
+        "2026-12-23"
       ],
-      "retrieved": 18,
+      "retrieved": 38,
       "new": 0,
-      "updated": 0
+      "updated": 1
     },
     "medrxiv": {
       "window": [
-        "2026-12-18",
-        "2026-12-22"
+        "2026-12-20",
+        "2026-12-23"
       ],
-      "retrieved": 12,
-      "new": 1,
-      "updated": 0
+      "retrieved": 14,
+      "new": 0,
+      "updated": 1
+    },
+    "crossref": {
+      "window": [
+        "2026-12-18",
+        "2026-12-23"
+      ],
+      "retrieved": 96,
+      "new": 8
     },
     "ctgov": {
-      "updated": 33,
-      "changes": 24
+      "updated": 0,
+      "changes": 0
     }
   },
   "status": "OK",
@@ -131,60 +136,88 @@
   "unparsed_decisions": [],
   "correction_alerts": [],
   "new_record_ids": [
-    "43218217",
-    "43218226",
-    "43218315",
-    "43218512",
-    "43218684",
-    "43218755",
-    "43218788",
-    "43218792",
-    "43218803",
-    "43218807",
-    "43218812",
-    "43218813",
-    "43218846",
-    "43218962",
-    "43218998",
-    "43218999",
-    "43219311",
-    "43219336",
-    "43219337",
-    "43219408",
-    "43219470",
-    "43219550",
-    "43219691",
-    "43219975",
-    "43220020",
-    "43220443",
-    "43220788",
-    "43221238",
-    "43221992",
-    "43222151",
-    "43222152",
-    "43222337",
-    "43222862",
-    "43223105",
-    "43223220",
-    "43223415",
-    "43223417",
-    "43223497",
-    "43223498",
-    "43223605",
-    "43223655",
-    "doi:10.64898/2026.12.18.26369965"
+    "43224180",
+    "43224196",
+    "43224421",
+    "43224543",
+    "43224546",
+    "43224625",
+    "43224899",
+    "43224940",
+    "43224996",
+    "43225131",
+    "43225173",
+    "43225248",
+    "43225417",
+    "43225470",
+    "43225478",
+    "43225509",
+    "43225519",
+    "43225578",
+    "43225605",
+    "43225680",
+    "43225760",
+    "43225780",
+    "43225792",
+    "43225798",
+    "43225845",
+    "43225879",
+    "43225996",
+    "43226015",
+    "43226046",
+    "43226279",
+    "43226507",
+    "43226715",
+    "43226831",
+    "43226886",
+    "43227010",
+    "43227116",
+    "43227157",
+    "43227200",
+    "43227225",
+    "43227326",
+    "43227541",
+    "43228000",
+    "43228001",
+    "43228002",
+    "43228003",
+    "43228176",
+    "43228260",
+    "43228430",
+    "43228630",
+    "43228660",
+    "43228685",
+    "doi:10.1002/ccd.71101",
+    "doi:10.1002/ccd.71102",
+    "doi:10.1002/ccd.71109",
+    "doi:10.1002/ccd.71136",
+    "doi:10.1016/j.jscai.2026.105741",
+    "doi:10.1016/j.jscai.2026.105775",
+    "doi:10.1016/j.jscai.2026.105792",
+    "doi:10.1016/j.jscai.2026.105794",
+    "doi:10.21203/rs.3.rs-10523120/v1",
+    "doi:10.21203/rs.3.rs-11387870/v1",
+    "doi:10.21203/rs.3.rs-11467537/v1",
+    "doi:10.21203/rs.3.rs-11581662/v1",
+    "doi:10.21203/rs.3.rs-11600387/v1",
+    "doi:10.21203/rs.3.rs-11653337/v1",
+    "doi:10.21203/rs.3.rs-11747236/v1",
+    "doi:10.21203/rs.3.rs-11804977/v1",
+    "doi:10.21203/rs.3.rs-11849511/v1",
+    "doi:10.21203/rs.3.rs-11999926/v1",
+    "doi:10.21203/rs.3.rs-12017492/v1"
   ],
-  "batch": 33,
-  "backlog_after_export": 33,
-  "seconds_fetch": 133.8,
-  "appraisals_applied": 37,
-  "n_new": 42,
+  "batch": 3,
+  "backlog_after_export": 3,
+  "seconds_fetch": 69.7,
+  "appraisals_applied": 3,
+  "n_new": 70,
   "tier_counts": {
     "A": 0,
-    "B": 3,
-    "C": 15,
-    "D": 24,
+    "B": 4,
+    "C": 22,
+    "D": 44,
     "untiered": 0
   },
-  "finished_london": "2026-12-22 09:13"
+  "finished_london": "2026-12-23 09:15"
 }
