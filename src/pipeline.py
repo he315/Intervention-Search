@@ -196,17 +196,16 @@ def fetch_medrxiv(s, ing, today):
 
 
 def fetch_crossref(s, ing, today):
+    """All tiered journals in one query: Crossref's public pool refuses many small requests."""
     start = st.window_start(s, "crossref", None)
-    js = config.journals().get("journals", [])
-    total, kept_all, new_all = 0, [], 0
-    for j in js:
-        if not j.get("issn"):
-            continue
-        items = crossref.works(crossref.works_issn(j), start, today)
-        total += len(items)
-        recs = [x for x in (crossref.parse_item(it, j["name"], j["tier"]) for it in items) if x]
-        recs = [r for r in recs if text_domains(r)]
-        n_new, _, kept = ing.ingest(recs)
-        new_all += n_new
-        kept_all += kept
-    return {"window": [start.isoformat(), today.isoformat()], "retrieved": total, "new": new_all, "ids": kept_all}
+    js = [j for j in config.journals().get("journals", []) if j.get("issn")]
+    # every stored ISSN: publishers move deposits between print and online ISSNs
+    items = crossref.works_for_issns([i for j in js for i in j["issn"]], start, today)
+    recs = []
+    for it in items:
+        j = crossref.journal_of(it, js)
+        rec = crossref.parse_item(it, j["name"], j["tier"]) if j else None
+        if rec and text_domains(rec):
+            recs.append(rec)
+    n_new, _, kept = ing.ingest(recs)
+    return {"window": [start.isoformat(), today.isoformat()], "retrieved": len(items), "new": n_new, "ids": kept}

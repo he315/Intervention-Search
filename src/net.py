@@ -17,14 +17,13 @@ from . import config
 _LAST_CALL = {}
 
 # Minimum seconds between requests per host. NCBI allows 3 per second without
-# a key and 10 with one (we use 9); Crossref's public pool allows 5 per second
-# (we use 4); ClinicalTrials.gov asks for about 50 per minute; everything else
-# defaults to 1 per second.
+# a key and 10 with one (we use 9); Crossref returned 429 on several
+# December 2026 runs at 4 per second, so it now gets 1;
+# ClinicalTrials.gov asks for about 50 per minute; everything else defaults to 1
+# per second.
 def _min_interval(host):
     if host.endswith("ncbi.nlm.nih.gov"):
         return 1 / 9 if os.environ.get("NCBI_API_KEY") else 0.36
-    if host == "api.crossref.org":
-        return 0.25
     if host == "clinicaltrials.gov":
         return 1.25
     if host == "api.openalex.org":

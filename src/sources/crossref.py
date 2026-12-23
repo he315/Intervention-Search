@@ -43,20 +43,43 @@ def works_issn(journal):
     return journal.get("crossref_issn") or (journal.get("issn") or [None])[0]
 
 
+SELECT = "DOI,title,type,published-online,published-print,created,container-title,ISSN,author,abstract,relation"
+
+
 def works(issn, from_date, until_date, date_field="created", max_items=5000):
     """Items for one ISSN created (or published online) within a window."""
-    filt = f"from-{date_field}-date:{from_date.isoformat()},until-{date_field}-date:{until_date.isoformat()},type:journal-article"
+    return _paged(f"{BASE}/journals/{issn}/works", _window(from_date, until_date, date_field), 500, max_items)
+
+
+def works_for_issns(issns, from_date, until_date, date_field="created", max_items=20000):
+    """Items for any of several ISSNs in one query (repeated issn filters are combined with OR)."""
+    filt = ",".join(f"issn:{i}" for i in issns) + "," + _window(from_date, until_date, date_field)
+    return _paged(f"{BASE}/works", filt, 500, max_items, retries=5)
+
+
+def journal_of(item, journals):
+    """The configured journal an item belongs to, matched on any of its ISSNs."""
+    issns = set(item.get("ISSN") or [])
+    for j in journals:
+        if issns & (set(j.get("issn") or []) | {works_issn(j)}):
+            return j
+    return None
+
+
+def _window(from_date, until_date, date_field):
+    return f"from-{date_field}-date:{from_date.isoformat()},until-{date_field}-date:{until_date.isoformat()},type:journal-article"
+
+
+def _paged(url, filt, rows, max_items, retries=3):
     cursor = "*"
     items = []
     while len(items) < max_items:
-        text = net.request(f"{BASE}/journals/{issn}/works", params={
-            "filter": filt, "rows": 500, "cursor": cursor,
-            "select": "DOI,title,type,published-online,published-print,created,container-title,ISSN,author,abstract,relation"})
+        text = net.request(url, params={"filter": filt, "rows": rows, "cursor": cursor, "select": SELECT}, retries=retries)
         m = json.loads(text)["message"]
         batch = m.get("items") or []
         items.extend(batch)
         nxt = m.get("next-cursor")
-        if not batch or not nxt or len(batch) < 500:
+        if not batch or not nxt or len(batch) < rows:
             break
         cursor = nxt
     return items
