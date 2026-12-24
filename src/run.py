@@ -62,6 +62,12 @@ def apply_owner_decisions(s, today):
     return [d["text"] for d in todo], bad
 
 
+def mark_failed(health, source, error):
+    """A source that passes the health check but fails its fetch is not healthy."""
+    if health.get(source) == "ok":
+        health[source] = f"fetch failed: {str(error)[:200]}"
+
+
 # ---- daily -------------------------------------------------------------------------------
 def cmd_daily(args):
     t0 = time.monotonic()
@@ -77,7 +83,8 @@ def cmd_daily(args):
     log = []
     ing = pipeline.Ingestor(idx, log)
     new_ids = []
-    ok = run["health"]
+    failures = []
+    ok = dict(run["health"])
     if ok.get("pubmed") == "ok":
         for d in config.DOMAINS:
             try:
@@ -86,6 +93,7 @@ def cmd_daily(args):
                 run["sources"][f"pubmed:{d}"] = res
                 st.set_watermark(s, "pubmed", d, today)
             except Exception as e:
+                failures.append(("pubmed", f"{d}: {e}"))
                 run["warnings"].append(f"PubMed {d} fetch failed: {e}")
                 _log_error(f"PubMed {d} fetch failed: {e}. Watermark not advanced.")
         try:
@@ -94,6 +102,7 @@ def cmd_daily(args):
             run["sources"]["pubmed:corrections"] = res
             st.set_watermark(s, "pubmed", "corrections", today)
         except Exception as e:
+            failures.append(("pubmed", f"corrections sweep: {e}"))
             run["warnings"].append(f"Corrections sweep failed: {e}")
     for name, fn, key in (("europepmc", pipeline.fetch_preprints, ("europepmc", "preprints")),
                           ("medrxiv", pipeline.fetch_medrxiv, ("medrxiv", None)),
@@ -106,6 +115,7 @@ def cmd_daily(args):
             run["sources"][name] = res
             st.set_watermark(s, key[0], key[1], today)
         except Exception as e:
+            failures.append((name, e))
             run["warnings"].append(f"{name} fetch failed: {e}")
             _log_error(f"{name} fetch failed: {e}. Watermark not advanced.")
     if ok.get("ctgov") == "ok":
@@ -114,8 +124,12 @@ def cmd_daily(args):
             run["sources"]["ctgov"] = trials.delta_update(start, today)
             st.set_watermark(s, "ctgov", None, today)
         except Exception as e:
+            failures.append(("ctgov", e))
             run["warnings"].append(f"ClinicalTrials.gov update failed: {e}")
-    failed = [k for k, v in ok.items() if v != "ok"]
+    for name, e in failures:
+        mark_failed(run["health"], name, e)
+    s["source_health"] = run["health"]
+    failed = [k for k, v in run["health"].items() if v != "ok"]
     if failed:
         run["status"] = "DEGRADED"
         run["status_reason"] = "source failure: " + ", ".join(failed)
