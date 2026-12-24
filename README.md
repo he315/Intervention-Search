@@ -2,22 +2,23 @@
 
 ## Status
 
-- Last run: 2026-12-23 09:15 (Europe/London), daily.
-- Result: OK.
-- Baseline: complete on 22 December 2026; 58664 records in the store.
+- Last run: 2026-12-24 08:56 (Europe/London), daily.
+- Result: DEGRADED, source failure: medrxiv.
+- Baseline: complete on 22 December 2026; 58714 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58664 (Tier A 119, Tier B 2210, Tier C 36100, Tier D 20235, untiered 0).
+- Records in the store: 58714 (Tier A 119, Tier B 2213, Tier C 36112, Tier D 20270, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-23 |
-| europepmc | ok | 2026-12-23 |
-| medrxiv | ok | 2026-12-23 |
-| crossref | ok | 2026-12-23 |
-| ctgov | ok | 2026-12-23 |
+| pubmed | ok | 2026-12-24 |
+| europepmc | ok | 2026-12-24 |
+| medrxiv | fetch failed: non-JSON body after 4 attempts from https://api.biorxiv.org/detail | 2026-12-23 |
+| crossref | ok | 2026-12-24 |
+| ctgov | ok | 2026-12-24 |
 
 Warnings:
 
+- medrxiv fetch failed: non-JSON body after 4 attempts from https://api.biorxiv.org/details/medrxiv/2026-12-20/2026-12-24/0: ''
 - CONTACT_EMAIL is not set in the environment, so NCBI, Crossref and OpenAlex requests carry no contact address.
 
 ## Top ten priorities
@@ -108,7 +109,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W52](outputs/weekly/2026-W52.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-23](outputs/daily/2026/2026-12-23.md)
+- Daily: [2026-12-24](outputs/daily/2026/2026-12-24.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
