@@ -106,6 +106,21 @@ def test_classify_design_and_prescreen():
     assert classify.classify_design(ma) == "nma"
 
 
+def test_narrative_review_mentioning_trials_is_not_a_trial():
+    review = {"title": "Device Selection for Patent Foramen Ovale Closure.", "pub_types": ["Journal Article", "Review"],
+              "abstract": "After the neutral results of the first randomized trials, closure was established. "
+                          "This narrative review appraises current closure systems. "
+                          "The first randomized trial demonstrated noninferior closure."}
+    assert classify.classify_design(review) == "narrative_review"
+    # An original trial or a pooled analysis mis-tagged as Review keeps its design.
+    trial = dict(review, abstract="Patients were randomly assigned to closure. This review of records was blinded.")
+    assert classify.classify_design(trial) == "rct"
+    pooled = dict(review, title="PFO closure: a systematic review and meta-analysis")
+    assert classify.classify_design(pooled) == "ma"
+    typed = dict(review, pub_types=["Review", "Randomized Controlled Trial"])
+    assert classify.classify_design(typed) == "rct"
+
+
 def test_text_domains():
     rec = {"title": "Microaxial flow pump in infarct-related cardiogenic shock", "abstract": ""}
     assert "D2" in classify.text_domains(rec)

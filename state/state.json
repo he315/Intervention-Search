@@ -760,23 +760,23 @@
     "exceptions": "ESC, ACC/AHA and NICE guideline texts not read directly (data/guidelines/documents.json); positions come from 19 open-licence documents."
   },
   "watermarks": {
-    "pubmed:D1": "2026-12-24",
-    "pubmed:D2": "2026-12-24",
-    "pubmed:D3": "2026-12-24",
-    "pubmed:D4": "2026-12-24",
-    "pubmed:D5": "2026-12-24",
-    "pubmed:D6": "2026-12-24",
-    "pubmed:D7": "2026-12-24",
-    "pubmed:D8": "2026-12-24",
-    "pubmed:D9": "2026-12-24",
-    "pubmed:corrections": "2026-12-24",
-    "europepmc:preprints": "2026-12-24",
-    "medrxiv": "2026-12-23",
-    "ctgov": "2026-12-24",
-    "crossref": "2026-12-24"
+    "pubmed:D1": "2026-12-25",
+    "pubmed:D2": "2026-12-25",
+    "pubmed:D3": "2026-12-25",
+    "pubmed:D4": "2026-12-25",
+    "pubmed:D5": "2026-12-25",
+    "pubmed:D6": "2026-12-25",
+    "pubmed:D7": "2026-12-25",
+    "pubmed:D8": "2026-12-25",
+    "pubmed:D9": "2026-12-25",
+    "pubmed:corrections": "2026-12-25",
+    "europepmc:preprints": "2026-12-25",
+    "medrxiv": "2026-12-25",
+    "ctgov": "2026-12-25",
+    "crossref": "2026-12-25"
   },
   "last_runs": {
-    "daily": "2026-12-24",
+    "daily": "2026-12-25",
     "weekly": "2026-W52",
     "monthly": "2026-12",
     "quarterly": null
@@ -784,7 +784,7 @@
   "source_health": {
     "pubmed": "ok",
     "europepmc": "ok",
-    "medrxiv": "fetch failed: non-JSON body after 4 attempts from https://api.biorxiv.org/details/medrxiv/2026-12-20/2026-12-24/0: ''",
+    "medrxiv": "ok",
     "crossref": "ok",
     "ctgov": "ok"
   },

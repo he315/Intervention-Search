@@ -1,15 +1,9 @@
 # Calendar
 
-Updated 23 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 25 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
-- PCR London Valves 2026: 22 November 2026 to 24 November 2026, London, United Kingdom. Source: https://www.pcronline.com/Courses/PCR-London-Valves (accessed 2026-11-16).
-  - Late-breaker: Transcatheter tricuspid valve repair: meta-analysis of TRILUMINATE, Tri.fr and TRIC-I-HF (Top Late-Breaking Trials Part 1, 22 November 2026). Scoop risk for Q-020 (heterogeneity of transcatheter tricuspid treatment effect): a pooled analysis of the tricuspid TEER randomised trials will be presented; re-check Q-020 G3 and G5 once the presentation or paper appears. Not itself a rapid-synthesis opportunity because it is already a synthesis.
-  - Late-breaker: 30-day outcomes of transcatheter paravalvular leak closure: the PARADIGM study. Single-arm 30-day outcomes; no randomised comparator, so no rapid synthesis is publishable.
-  - Late-breaker: Transcatheter posterior leaflet restoration: the EXPLORE MR study. Early device study; no rapid synthesis.
-  - Late-breaker: Transseptal transcatheter mitral valve replacement with a novel bioprosthesis. Early device study; no rapid synthesis.
-  - Late-breaker: Thirty-day outcomes of single-stage transfemoral TMVR in symptomatic mitral valve disease. Single-arm 30-day outcomes; no rapid synthesis.
 - BCIS ACI 2027: 20 January 2027 to 22 January 2027, London, United Kingdom. Source: https://www.millbrook-events.co.uk/event/BCISACI27/summary (accessed 2026-10-10).
 - CRT 2027: 6 March 2027 to 9 March 2027, Washington DC, USA. Source: https://crtmeeting.org/attend-crt/about-crt/ (accessed 2026-10-10).
 - ACC.27 (Together With WCC): 10 April 2027 to 12 April 2027, Houston, USA. Source: https://accscientificsession.acc.org/ (accessed 2026-10-10).

@@ -40,7 +40,22 @@ CASE_REPORT_RX = _rx(r"\bcase report\b", r"^a case of\b", r"\ba rare case\b", r"
 GUIDELINE_RX = _rx(r"\bguideline", r"\bguidance\b")
 CONSENSUS_RX = _rx(r"consensus", r"scientific statement", r"position (statement|paper)", r"expert opinion",
                    r"clinical (expert )?statement", r"joint statement", r"\bstatement from\b")
+SELF_REVIEW_RX = _rx(r"\b(narrative|critical|focused|state-of-the-art|clinical|comprehensive|this|the present) review\b",
+                     r"\bwe (critically )?review\b", r"\bwere reviewed\b")
+SYSTEMATIC_RX = _rx(r"systematic(ally)? (literature )?(review|search)", r"\bpooled\b", r"random-effects", r"\bPRISMA\b",
+                    r"were randomly (assigned|allocated)", r"underwent randomi[sz]ation")
+PRIMARY_PT = {"Randomized Controlled Trial", "Pragmatic Clinical Trial", "Meta-Analysis",
+              "Network Meta-Analysis", "Systematic Review"}
 REVIEW_RX = _rx(r"state[- ]of[- ]the[- ]art review", r"\breview\b", r"\boverview\b")
+
+
+def is_narrative_review(pts, title, text):
+    """PubMed type Review whose own text says it is a review, with no sign of
+    pooling or of an original trial. Without this, a review that mentions
+    randomised trials is counted as one."""
+    return ("Review" in pts and not PRIMARY_PT & pts
+            and not META_RX.search(title) and not SR_RX.search(title)
+            and not SYSTEMATIC_RX.search(text) and bool(SELF_REVIEW_RX.search(text)))
 
 
 def classify_design(rec):
@@ -59,6 +74,8 @@ def classify_design(rec):
         return "guideline"
     if {"Consensus Development Conference", "Consensus Development Conference, NIH", "Consensus Statement"} & pts or CONSENSUS_RX.search(title):
         return "consensus_or_statement"
+    if is_narrative_review(pts, title, title + " " + abstract):
+        return "narrative_review"
     is_meta = "Meta-Analysis" in pts or "Network Meta-Analysis" in pts or META_RX.search(title) or META_RX.search(abstract[:600])
     if is_meta:
         if "Network Meta-Analysis" in pts or NMA_RX.search(text):
