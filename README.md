@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-25 08:56 (Europe/London), daily.
+- Last run: 2026-12-26 08:54 (Europe/London), daily.
 - Result: OK.
-- Baseline: complete on 22 December 2026; 58805 records in the store.
+- Baseline: complete on 22 December 2026; 58814 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58805 (Tier A 119, Tier B 2215, Tier C 36139, Tier D 20332, untiered 0).
+- Records in the store: 58814 (Tier A 119, Tier B 2215, Tier C 36141, Tier D 20339, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-25 |
-| europepmc | ok | 2026-12-25 |
-| medrxiv | ok | 2026-12-25 |
-| crossref | ok | 2026-12-25 |
-| ctgov | ok | 2026-12-25 |
+| pubmed | ok | 2026-12-26 |
+| europepmc | ok | 2026-12-26 |
+| medrxiv | ok | 2026-12-26 |
+| crossref | ok | 2026-12-26 |
+| ctgov | ok | 2026-12-26 |
 
 Warnings:
 
@@ -43,7 +43,7 @@ By domain: D1 6, D2 7, D3 5, D4 5, D5 3, D6 6, D7 5, D8 6, D9 5.
 
 ## Tier A in the past seven days
 
-- [Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology.](https://pubmed.ncbi.nlm.nih.gov/43203162/) (Journal of the American College of Cardiology)
+None.
 
 ## Next eight weeks
 
@@ -108,7 +108,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W52](outputs/weekly/2026-W52.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-25](outputs/daily/2026/2026-12-25.md)
+- Daily: [2026-12-26](outputs/daily/2026/2026-12-26.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
