@@ -1,23 +1,23 @@
 # Research priorities
 
-Refreshed 25 December 2026. Ranked by composite score among questions that pass all five gates and are not limited to a subspecialty journal. Feasibility is reported for every question but carries 5% of the weight.
+Refreshed 27 December 2026. Ranked by composite score among questions that pass all five gates and are not limited to a subspecialty journal. Feasibility is reported for every question but carries 5% of the weight.
 
 ## Top ten
 
 ### 1. Q-026: Does systematic coronary imaging with guideline-directed prevention improve outcomes after type 2 myocardial infarction?
 
-Composite 76.0. Status: candidate. Domains: D7. Target journal: Circulation or European Heart Journal.
+Composite 75.0. Status: candidate. Domains: D7. Target journal: Circulation or European Heart Journal.
 
 Design: Registry-based randomised trial embedded in a national MI or hospital-episode registry
 
-Why now: Observational studies report high MACE after type 2 MI and a high prevalence of previously unrecognised coronary disease, yet no randomised evidence exists.
+Why now: Observational studies report high MACE after type 2 MI and a high prevalence of previously unrecognised coronary disease, yet no randomised evidence exists. The Fifth Universal Definition (2026, PMID 42666939) replaced type 2 MI with secondary MI, confirmed by coronary or cardiac imaging where feasible, and asks for research on how the new criteria affect treatment and outcomes.
 
 Feasibility for the owner: Requires a registry consortium and funding; emulation is feasible in the short term.
 
 Next three actions:
 
 1. Extract coronary imaging yield and outcome estimates from PMID 35341327 and PMID 37777947 for sample size inputs
-2. Approach a registry partner about embedding randomisation
+2. Ask the TARGET-Type 2 investigators how their eligibility criteria will change under the Fifth Universal Definition, and approach a registry partner about embedding randomisation
 3. Draft a target trial specification as a fallback emulation
 
 Full brief: [register/briefs/Q-026.md](register/briefs/Q-026.md)

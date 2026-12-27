@@ -1,6 +1,6 @@
 # Guideline positions and evidence gaps
 
-Prepared 22 December 2026 from 19 open-licence full texts in Europe PMC. It holds 54 items, stored with sources in data/guidelines/extracts.jsonl.
+Prepared 22 December 2026 and updated 27 December 2026, from 20 open-licence full texts in Europe PMC. It holds 58 items, stored with sources in data/guidelines/extracts.jsonl.
 
 Most ESC and ACC/AHA positions below are secondary: they are taken from open-licence papers that report the guideline, not from the guideline itself. They need checking against the original before being quoted in a manuscript. Primary means that the cited document is the one making the recommendation. Classes and levels are as reported in the source, and "not stated" means that the source did not give one.
 
@@ -12,7 +12,6 @@ The following defining documents were not read.
 - 2024 ESC chronic coronary syndromes guideline (PMID 39210710): publisher host returns HTTP 403; the ESC guideline pages state that use of guideline content in software or AI models needs a formal licence.
 - 2025 ESC/EACTS valvular heart disease guideline (PMID 40878295): publisher host returns HTTP 403; the ESC guideline pages state that use of guideline content in software or AI models needs a formal licence.
 - 2026 ESC cardiovascular disease and chronic kidney disease guideline (PMID 42661426): publisher host returns HTTP 403; the ESC guideline pages state that use of guideline content in software or AI models needs a formal licence.
-- Fifth Universal Definition of Myocardial Infarction (PMID 42661421): publisher host returns HTTP 403; the ESC guideline pages state that use of guideline content in software or AI models needs a formal licence.
 - 2025 ACC/AHA acute coronary syndromes guideline (PMID 40013746): publisher host returns HTTP 403 and no open-licence full text was found.
 - 2021 ACC/AHA/SCAI coronary revascularisation guideline (PMID 34882435): publisher host returns HTTP 403 and no open-licence full text was found.
 - 2020 ACC/AHA valvular heart disease guideline (PMID 33332150): publisher host returns HTTP 403 and no open-licence full text was found.
@@ -93,6 +92,10 @@ The following defining documents were not read.
 
 - Troponin surveillance around noncardiac surgery: Measure high-sensitivity troponin before surgery and at 24 and 48 hours after it in the patients the guideline selects. 2022 ESC noncardiac surgery guideline (class or strength I, level or certainty B); secondary, PMID 42022610. Linked: Q-028, Q-030.
 - Gap. Type 2 myocardial infarction: The guideline primarily addresses infarction caused by atherosclerotic plaque events, and its published summary contains no recommendation specific to type 2 infarction. 2025 Australian acute coronary syndromes guideline (class or strength not addressed); primary, PMID 41693087. Linked: Q-026, Q-027.
+- Confirming secondary myocardial infarction: Where imaging is feasible and appropriate, the diagnosis is confirmed by obstructive coronary disease without acute coronary pathology, or by a new regional wall motion abnormality or absence of viable myocardium in an ischaemic pattern. Clinical judgement is accepted when imaging is not appropriate. Fifth Universal Definition of Myocardial Infarction (2026) (consensus document, no class or level); primary, PMID 42666939. Linked: Q-026, Q-027.
+- Troponin around noncardiac surgery: If troponin is to be measured after surgery, a value before surgery is essential to separate chronic from perioperative injury, and imaging is needed to confirm primary or secondary infarction. Fifth Universal Definition of Myocardial Infarction (2026) (consensus document, no class or level); primary, PMID 42666939. Linked: Q-028, Q-030.
+- Gap. Secondary myocardial infarction: The document calls for research on how the new criteria for secondary infarction affect treatment, management and outcomes, and on the utility of CT coronary angiography in possible secondary infarction. Fifth Universal Definition of Myocardial Infarction (2026) (consensus document, no class or level); primary, PMID 42666939. Linked: Q-026.
+- Gap. Procedure-related myocardial infarction: Whether procedure-related infarction has the same prognostic meaning after PCI and after cardiac surgery is unknown, and the troponin thresholds suggested for triggering imaging are described as arbitrary. Fifth Universal Definition of Myocardial Infarction (2026) (consensus document, no class or level); primary, PMID 42666939.
 
 ## D8 Antithrombotic therapy around interventions
 

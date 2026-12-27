@@ -1,6 +1,6 @@
 # Research question register
 
-Rendered 25 December 2026. Source of truth: register/questions.jsonl. Composite is out of 100.
+Rendered 27 December 2026. Source of truth: register/questions.jsonl. Composite is out of 100.
 
 Status counts: candidate 15, merged 1, parked 23.
 
@@ -8,7 +8,7 @@ Status counts: candidate 15, merged 1, parked 23.
 
 | ID | Title | Domains | Composite | Gates | Design | Brief |
 |---|---|---|---|---|---|---|
-| Q-026 | Does systematic coronary imaging with guideline-directed prevention improve outcomes after type 2 myocardial infarction? | D7 | 76.0 | all passed | Registry-based randomised trial embedded in a national MI or hospital-episode re | [brief](briefs/Q-026.md) |
+| Q-026 | Does systematic coronary imaging with guideline-directed prevention improve outcomes after type 2 myocardial infarction? | D7 | 75.0 | all passed | Registry-based randomised trial embedded in a national MI or hospital-episode re | [brief](briefs/Q-026.md) |
 | Q-010 | First-line inotrope and vasopressor strategy in SCAI stage C to D cardiogenic shock: registry-embedded multi-arm randomised trial | D2 | 73.0 | all passed | Registry-embedded multi-arm adaptive randomised trial in the planned UK shock pl | [brief](briefs/Q-010.md) |
 | Q-028 | Does routine postoperative troponin surveillance with a protocolised response reduce cardiovascular events after major noncardiac surgery? | D7 | 72.0 | all passed | Stepped-wedge cluster registry-based trial using hospital episode and audit data | [brief](briefs/Q-028.md) |
 | Q-001 | Time-varying effects of revascularisation versus medical therapy on spontaneous MI and cardiac death in stable coronary disease: reconstructed-IPD network meta-analysis | D1 | 70.0 | all passed | Reconstructed individual patient data network meta-analysis from published Kapla | [brief](briefs/Q-001.md) |

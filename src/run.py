@@ -17,7 +17,7 @@ from datetime import date, timedelta
 
 from . import config, store, state as st, appraise, register, owner, outputs, trials, verify_citations, net
 from . import pipeline, baseline as baseline_mod, trends, validate
-from .sources import pubmed, europepmc, openalex
+from .sources import pubmed, europepmc, openalex, ctgov
 
 
 def _index(rebuild=True):
@@ -122,7 +122,7 @@ def cmd_daily(args):
         try:
             start = st.window_start(s, "ctgov", None)
             run["sources"]["ctgov"] = trials.delta_update(start, today)
-            st.set_watermark(s, "ctgov", None, today)
+            st.set_watermark(s, "ctgov", None, min(today, ctgov.data_date() or today))
         except Exception as e:
             failures.append(("ctgov", e))
             run["warnings"].append(f"ClinicalTrials.gov update failed: {e}")

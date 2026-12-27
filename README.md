@@ -2,27 +2,29 @@
 
 ## Status
 
-- Last run: 2026-12-26 08:54 (Europe/London), daily.
+- Last run: 2026-12-27 08:57 (Europe/London), daily.
 - Result: OK.
-- Baseline: complete on 22 December 2026; 58814 records in the store.
+- Baseline: complete on 22 December 2026; 58828 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58814 (Tier A 119, Tier B 2215, Tier C 36141, Tier D 20339, untiered 0).
+- Records in the store: 58828 (Tier A 120, Tier B 2215, Tier C 36157, Tier D 20336, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-26 |
-| europepmc | ok | 2026-12-26 |
-| medrxiv | ok | 2026-12-26 |
-| crossref | ok | 2026-12-26 |
-| ctgov | ok | 2026-12-26 |
+| pubmed | ok | 2026-12-27 |
+| europepmc | ok | 2026-12-27 |
+| medrxiv | ok | 2026-12-27 |
+| crossref | ok | 2026-12-27 |
+| ctgov | ok | 2026-12-22 |
 
 Warnings:
 
+- Late finding: the Fifth Universal Definition of Myocardial Infarction (PMID 42661421, Circulation, 27 August 2026) had been stored at Tier D without being read, because PubMed holds no abstract and the design rule did not recognise it. It is now Tier A. It replaces type 2 MI with secondary MI, so the population and comparator of Q-026 (rank 1) were rewritten and its composite moved from 76.0 to 75.0.
+- ClinicalTrials.gov has not refreshed since 22 December 2026, so its watermark is held at that date.
 - CONTACT_EMAIL is not set in the environment, so NCBI, Crossref and OpenAlex requests carry no contact address.
 
 ## Top ten priorities
 
-1. Q-026: Does systematic coronary imaging with guideline-directed prevention improve outcomes after type 2 myocardial infarction?, composite 76.0 ([brief](register/briefs/Q-026.md))
+1. Q-026: Does systematic coronary imaging with guideline-directed prevention improve outcomes after type 2 myocardial infarction?, composite 75.0 ([brief](register/briefs/Q-026.md))
 2. Q-010: First-line inotrope and vasopressor strategy in SCAI stage C to D cardiogenic shock: registry-embedded multi-arm randomised trial, composite 73.0 ([brief](register/briefs/Q-010.md))
 3. Q-028: Does routine postoperative troponin surveillance with a protocolised response reduce cardiovascular events after major noncardiac surgery?, composite 72.0 ([brief](register/briefs/Q-028.md))
 4. Q-001: Time-varying effects of revascularisation versus medical therapy on spontaneous MI and cardiac death in stable coronary disease: reconstructed-IPD network meta-analysis, composite 70.0 ([brief](register/briefs/Q-001.md))
@@ -108,7 +110,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W52](outputs/weekly/2026-W52.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-26](outputs/daily/2026/2026-12-26.md)
+- Daily: [2026-12-27](outputs/daily/2026/2026-12-27.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 

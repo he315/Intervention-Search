@@ -1,5 +1,6 @@
 """ClinicalTrials.gov API v2: interventional studies in scope."""
 import json
+from datetime import date
 
 from .. import net
 
@@ -9,6 +10,19 @@ FIELDS = ("NCTId,BriefTitle,OfficialTitle,Acronym,OverallStatus,Phase,DesignInfo
           "LocationCountry,StudyFirstSubmitDate,StudyType,Condition,InterventionName,LastUpdatePostDate")
 STATUSES_NOT_WITHDRAWN = ("NOT_YET_RECRUITING,RECRUITING,ENROLLING_BY_INVITATION,ACTIVE_NOT_RECRUITING,"
                           "SUSPENDED,TERMINATED,COMPLETED,UNKNOWN")
+
+
+def data_date():
+    """Date of the registry's last data refresh, or None when it is not given.
+
+    The registry can stand still for days over a holiday. A watermark set to the
+    run date would then pass updates that appear later with earlier post dates.
+    """
+    stamp = json.loads(net.request(f"{BASE}/version")).get("dataTimestamp") or ""
+    try:
+        return date.fromisoformat(stamp[:10])
+    except ValueError:
+        return None
 
 
 def search(term, since="2010-01-01", page_size=1000, max_pages=100, extra_filter=None):

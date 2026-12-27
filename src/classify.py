@@ -39,7 +39,8 @@ COHORT_RX = _rx(r"registry", r"registries", r"cohort", r"retrospective", r"prosp
 CASE_REPORT_RX = _rx(r"\bcase report\b", r"^a case of\b", r"\ba rare case\b", r"\bcase series\b")
 GUIDELINE_RX = _rx(r"\bguideline", r"\bguidance\b")
 CONSENSUS_RX = _rx(r"consensus", r"scientific statement", r"position (statement|paper)", r"expert opinion",
-                   r"clinical (expert )?statement", r"joint statement", r"\bstatement from\b")
+                   r"clinical (expert )?statement", r"joint statement", r"\bstatement from\b",
+                   r"^(the )?\w+ universal definition of \w+( \w+)? \(20\d\d\)", r"\bappropriate use criteria for\b")
 SELF_REVIEW_RX = _rx(r"\b(narrative|critical|focused|state-of-the-art|clinical|comprehensive|this|the present) review\b",
                      r"\bwe (critically )?review\b", r"\bwere reviewed\b")
 SYSTEMATIC_RX = _rx(r"systematic(ally)? (literature )?(review|search)", r"\bpooled\b", r"random-effects", r"\bPRISMA\b",
