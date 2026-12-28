@@ -2,24 +2,24 @@
 
 ## Status
 
-- Last run: 2026-12-27 08:57 (Europe/London), daily.
+- Last run: 2026-12-28 08:55 (Europe/London), daily.
 - Result: OK.
-- Baseline: complete on 22 December 2026; 58828 records in the store.
+- Baseline: complete on 22 December 2026; 58829 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58828 (Tier A 120, Tier B 2215, Tier C 36157, Tier D 20336, untiered 0).
+- Records in the store: 58829 (Tier A 120, Tier B 2215, Tier C 36157, Tier D 20337, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-27 |
-| europepmc | ok | 2026-12-27 |
-| medrxiv | ok | 2026-12-27 |
-| crossref | ok | 2026-12-27 |
+| pubmed | ok | 2026-12-28 |
+| europepmc | ok | 2026-12-28 |
+| medrxiv | ok | 2026-12-28 |
+| crossref | ok | 2026-12-28 |
 | ctgov | ok | 2026-12-22 |
 
 Warnings:
 
-- Late finding: the Fifth Universal Definition of Myocardial Infarction (PMID 42661421, Circulation, 27 August 2026) had been stored at Tier D without being read, because PubMed holds no abstract and the design rule did not recognise it. It is now Tier A. It replaces type 2 MI with secondary MI, so the population and comparator of Q-026 (rank 1) were rewritten and its composite moved from 76.0 to 75.0.
 - ClinicalTrials.gov has not refreshed since 22 December 2026, so its watermark is held at that date.
+- ISRCTN returned HTTP 503 during the weekly snapshot; its 345 trials are carried forward from 21 December 2026.
 - CONTACT_EMAIL is not set in the environment, so NCBI, Crossref and OpenAlex requests carry no contact address.
 
 ## Top ten priorities
@@ -108,9 +108,9 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 ## Latest reports
 
-- Weekly: [2026-W52](outputs/weekly/2026-W52.md)
+- Weekly: [2026-W53](outputs/weekly/2026-W53.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-27](outputs/daily/2026/2026-12-27.md)
+- Daily: [2026-12-28](outputs/daily/2026/2026-12-28.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 

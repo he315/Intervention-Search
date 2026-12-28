@@ -1,16 +1,13 @@
 {
   "kind": "daily",
-  "date": "2026-12-27",
-  "started_london": "2026-12-27 08:56",
-  "warnings": [
-    "Late finding: the Fifth Universal Definition of Myocardial Infarction (PMID 42661421, Circulation, 27 August 2026) had been stored at Tier D without being read, because PubMed holds no abstract and the design rule did not recognise it. It is now Tier A. It replaces type 2 MI with secondary MI, so the population and comparator of Q-026 (rank 1) were rewritten and its composite moved from 76.0 to 75.0.",
-    "ClinicalTrials.gov has not refreshed since 22 December 2026, so its watermark is held at that date."
-  ],
+  "date": "2026-12-28",
+  "started_london": "2026-12-28 08:53",
+  "warnings": [],
   "sources": {
     "pubmed:D1": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
       "retrieved": 34,
       "new": 0,
@@ -19,7 +16,7 @@
     "pubmed:D2": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
       "retrieved": 10,
       "new": 0,
@@ -28,7 +25,7 @@
     "pubmed:D3": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
       "retrieved": 24,
       "new": 0,
@@ -37,7 +34,7 @@
     "pubmed:D4": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
       "retrieved": 6,
       "new": 0,
@@ -46,7 +43,7 @@
     "pubmed:D5": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
       "retrieved": 3,
       "new": 0,
@@ -55,25 +52,25 @@
     "pubmed:D6": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
-      "retrieved": 36,
-      "new": 0,
+      "retrieved": 37,
+      "new": 1,
       "updated": 0
     },
     "pubmed:D7": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
-      "retrieved": 7,
+      "retrieved": 8,
       "new": 0,
-      "updated": 0
+      "updated": 1
     },
     "pubmed:D8": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
       "retrieved": 11,
       "new": 0,
@@ -82,7 +79,7 @@
     "pubmed:D9": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
       "retrieved": 5,
       "new": 0,
@@ -91,15 +88,15 @@
     "pubmed:corrections": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
-      "notices": 104,
+      "notices": 116,
       "flagged": 0
     },
     "europepmc": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
       "retrieved": 27,
       "new": 0,
@@ -108,16 +105,16 @@
     "medrxiv": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
-      "retrieved": 1,
+      "retrieved": 2,
       "new": 0,
       "updated": 0
     },
     "crossref": {
       "window": [
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-28"
       ],
       "retrieved": 17,
       "new": 0
@@ -139,22 +136,9 @@
   "unparsed_decisions": [],
   "correction_alerts": [],
   "new_record_ids": [
-    "43242228",
-    "43242446",
-    "43242528",
-    "43242530",
-    "43242639",
-    "43242653",
-    "43242654",
-    "43242659",
-    "43242693",
-    "43242700",
-    "43242737",
-    "43243068",
-    "43243291",
-    "43243293"
+    "43243562"
   ],
-  "batch": 12,
-  "backlog_after_export": 12,
-  "seconds_fetch": 41.0
+  "batch": 0,
+  "backlog_after_export": 0,
+  "seconds_fetch": 70.1
 }
