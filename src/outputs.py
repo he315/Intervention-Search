@@ -210,6 +210,9 @@ def weekly(index, questions, today):
                 if week_start.isoformat() <= c["date"] <= today.isoformat():
                     changes.append(c)
     lines += ["", "## Trial changes", ""]
+    changes, omitted = scoped_changes(changes)
+    if omitted:
+        lines += [f"{omitted} further changes to studies outside the cardiovascular scope are held in data/trials/changes.jsonl.", ""]
     if not changes:
         lines.append("No registry changes detected this week.")
     by_kind = defaultdict(list)
@@ -233,6 +236,14 @@ def weekly(index, questions, today):
         lines.append(f"- {q['id']} {_clean(q.get('title'))}: {h['status'].replace('_', ' ')} on {prose_date(h['date'])} ({_clean(h['reason'])})")
     lines.append("")
     return wk, "\n".join(lines)
+
+
+def scoped_changes(changes):
+    """(changes to in-scope trials, number left out). Judged on the stored trial, which has
+    conditions and interventions, and on the title alone when the trial is not held."""
+    held = {trials.key(t): t for t in trials.read_jsonl_gz(trials.CURRENT)}
+    kept = [c for c in changes if trials.in_scope(held.get(c["id"]) or c)]
+    return kept, len(changes) - len(kept)
 
 
 def emerging_topics(index, end, min_count=5):

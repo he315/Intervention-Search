@@ -122,3 +122,34 @@ def test_calendar_scope_filter_keeps_cardiac_drops_unrelated():
              "primary_outcomes": [{"measure": "Postoperative delirium"}]}
     assert trials.in_scope(mi)
     assert not trials.in_scope(neuro)
+
+
+def test_isrctn_failure_carries_previous_rows_forward(tmp_repo, monkeypatch):
+    from src import trials
+    from src.sources import ctgov, isrctn
+    fx = Path(__file__).parent / "fixtures"
+    held = isrctn.parse((fx / "isrctn_query.xml").read_text())[0]
+    held["domains"] = ["D6"]
+    trials.write_jsonl_gz(trials.CURRENT, [held])
+    calls = []
+
+    def fail(cond, limit=500):
+        calls.append(cond)
+        raise RuntimeError("HTTP 503")
+    monkeypatch.setattr(ctgov, "search", lambda *a, **k: [])
+    monkeypatch.setattr(isrctn, "search", fail)
+    errors = []
+    snap = trials.full_snapshot(errors=errors)
+    assert snap == {held["isrctn"]: held}
+    assert len(errors) == 1 and "503" in errors[0]
+    assert len(calls) == 2
+
+
+def test_weekly_trial_changes_leave_out_unrelated_studies(tmp_repo):
+    from src import outputs, trials
+    # Both rows are real changes logged in December 2026.
+    glioma = {"id": "NCT04732065", "change": "completion", "domains": ["D4"],
+              "title": "ONC206 for Treatment of Newly Diagnosed, Recurrent Diffuse Midline Gliomas, and Other Recurrent Malignant CNS Tumors"}
+    pci = {"id": "NCT06509893", "change": "status", "domains": ["D1"], "title": "Ticagrelore Alone Post PCI"}
+    kept, omitted = outputs.scoped_changes([glioma, pci])
+    assert [c["id"] for c in kept] == ["NCT06509893"] and omitted == 1

@@ -223,8 +223,12 @@ def cmd_weekly(args):
     idx = _index()
     if not args.no_snapshot:
         try:
-            snap = trials.full_snapshot()
+            errors = []
+            snap = trials.full_snapshot(errors=errors)
             n = trials.write_snapshot(snap, today)
+            for e in errors:
+                print("trial snapshot:", e)
+                _log_error(f"weekly trial snapshot: {e}")
             print(f"trial snapshot: {len(snap)} studies, {n} changes")
         except Exception as e:
             print("trial snapshot failed:", e)

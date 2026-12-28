@@ -4,6 +4,7 @@ data/trials/current.jsonl.gz holds the latest state of every in-scope trial.
 Daily runs refresh trials updated in the window; weekly runs write a dated
 snapshot and diff it against the previous one into data/trials/changes.jsonl.
 """
+from concurrent.futures import ThreadPoolExecutor
 import gzip
 import json
 import re
@@ -57,30 +58,61 @@ def key(t):
     return t.get("nct") or t.get("isrctn")
 
 
-def full_snapshot(domains=None, since="2010-01-01", include_isrctn=True):
-    """Fetch every in-scope interventional study registered since `since`."""
-    by_key = {}
-    for d, term in TERMS.items():
+def _isrctn_rows(domains=None):
+    """(trials by identifier, first error or None). Stops after two failed queries in a
+    row, because each one already includes the helper's retries."""
+    by_key, error, run_of_failures = {}, None, 0
+    for d in TERMS:
         if domains and d not in domains:
             continue
-        for s in ctgov.search(term, since=since):
-            t = ctgov.parse_study(s)
-            if not t.get("nct"):
+        for cond in ISRCTN_CONDITIONS.get(d, []):
+            try:
+                rows = isrctn.search(cond)
+                run_of_failures = 0
+            except Exception as e:
+                error = error or f"{type(e).__name__}: {' '.join(str(e).split())[:200]}"
+                run_of_failures += 1
+                if run_of_failures == 2:
+                    return by_key, error
                 continue
-            prev = by_key.get(t["nct"])
-            t["domains"] = sorted(set((prev or {}).get("domains", [])) | {d})
-            t["source"] = "ctgov"
-            by_key[t["nct"]] = t
-        if include_isrctn:
-            for cond in ISRCTN_CONDITIONS.get(d, []):
-                try:
-                    for t in isrctn.search(cond):
-                        if t.get("isrctn"):
-                            prev = by_key.get(t["isrctn"])
-                            t["domains"] = sorted(set((prev or {}).get("domains", [])) | {d})
-                            by_key[t["isrctn"]] = t
-                except Exception:
-                    pass
+            for t in rows:
+                if t.get("isrctn"):
+                    prev = by_key.get(t["isrctn"])
+                    t["domains"] = sorted(set((prev or {}).get("domains", [])) | {d})
+                    by_key[t["isrctn"]] = t
+    return by_key, error
+
+
+def full_snapshot(domains=None, since="2010-01-01", include_isrctn=True, errors=None):
+    """Fetch every in-scope interventional study registered since `since`.
+
+    The two registries are different hosts with separate rate limits, so ISRCTN is
+    queried on its own thread. If any ISRCTN query fails, the ISRCTN rows already held
+    are carried forward and the error is appended to `errors`; dropping them would make
+    them reappear as new registrations at the next successful snapshot."""
+    by_key = {}
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        job = pool.submit(_isrctn_rows, domains) if include_isrctn else None
+        for d, term in TERMS.items():
+            if domains and d not in domains:
+                continue
+            for s in ctgov.search(term, since=since):
+                t = ctgov.parse_study(s)
+                if not t.get("nct"):
+                    continue
+                prev = by_key.get(t["nct"])
+                t["domains"] = sorted(set((prev or {}).get("domains", [])) | {d})
+                t["source"] = "ctgov"
+                by_key[t["nct"]] = t
+        if job:
+            rows, error = job.result()
+            by_key.update(rows)
+            if error:
+                for t in read_jsonl_gz(CURRENT):
+                    if t.get("source") == "isrctn":
+                        by_key.setdefault(key(t), t)
+                if errors is not None:
+                    errors.append(f"ISRCTN query failed, previous ISRCTN rows carried forward: {error}")
     return by_key
 
 
