@@ -1,157 +1,273 @@
 {
- "kind": "daily",
- "date": "2026-12-28",
- "started_london": "2026-12-28 08:53",
- "warnings": [
-  "ClinicalTrials.gov has not refreshed since 22 December 2026, so its watermark is held at that date.",
-  "ISRCTN returned HTTP 503 during the weekly snapshot; its 345 trials are carried forward from 21 December 2026."
- ],
- "sources": {
-  "pubmed:D1": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 34,
-   "new": 0,
-   "updated": 0
+  "kind": "daily",
+  "date": "2026-12-29",
+  "started_london": "2026-12-29 08:53",
+  "warnings": [],
+  "sources": {
+    "pubmed:D1": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 45,
+      "new": 38,
+      "updated": 0
+    },
+    "pubmed:D2": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 16,
+      "new": 11,
+      "updated": 3
+    },
+    "pubmed:D3": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 19,
+      "new": 17,
+      "updated": 0
+    },
+    "pubmed:D4": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 4,
+      "new": 2,
+      "updated": 2
+    },
+    "pubmed:D5": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 4,
+      "new": 2,
+      "updated": 2
+    },
+    "pubmed:D6": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 36,
+      "new": 14,
+      "updated": 13
+    },
+    "pubmed:D7": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 7,
+      "new": 1,
+      "updated": 3
+    },
+    "pubmed:D8": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 11,
+      "new": 1,
+      "updated": 7
+    },
+    "pubmed:D9": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 16,
+      "new": 14,
+      "updated": 1
+    },
+    "pubmed:corrections": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "notices": 198,
+      "flagged": 2
+    },
+    "europepmc": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 24,
+      "new": 6,
+      "updated": 0
+    },
+    "medrxiv": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 4,
+      "new": 0,
+      "updated": 0
+    },
+    "crossref": {
+      "window": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "retrieved": 49,
+      "new": 14
+    },
+    "ctgov": {
+      "updated": 99,
+      "changes": 77
+    }
   },
-  "pubmed:D2": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 10,
-   "new": 0,
-   "updated": 0
+  "status": "OK",
+  "health": {
+    "pubmed": "ok",
+    "europepmc": "ok",
+    "medrxiv": "ok",
+    "crossref": "ok",
+    "ctgov": "ok"
   },
-  "pubmed:D3": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 24,
-   "new": 0,
-   "updated": 0
+  "owner_decisions_applied": [],
+  "unparsed_decisions": [],
+  "correction_alerts": [],
+  "new_record_ids": [
+    "43244169",
+    "43244179",
+    "43244180",
+    "43244498",
+    "43244577",
+    "43244578",
+    "43244677",
+    "43244940",
+    "43244963",
+    "43245214",
+    "43245216",
+    "43245217",
+    "43245218",
+    "43245219",
+    "43245221",
+    "43245338",
+    "43245368",
+    "43245382",
+    "43245542",
+    "43245549",
+    "43245636",
+    "43245845",
+    "43245846",
+    "43245916",
+    "43245920",
+    "43245927",
+    "43245930",
+    "43245934",
+    "43245938",
+    "43245941",
+    "43245944",
+    "43245952",
+    "43245954",
+    "43245959",
+    "43245960",
+    "43245961",
+    "43245965",
+    "43245968",
+    "43245969",
+    "43245971",
+    "43245973",
+    "43245974",
+    "43245977",
+    "43245984",
+    "43245989",
+    "43245992",
+    "43245994",
+    "43245995",
+    "43245997",
+    "43245999",
+    "43246000",
+    "43246008",
+    "43246017",
+    "43246019",
+    "43246385",
+    "43246431",
+    "43246559",
+    "43246562",
+    "43246617",
+    "43246629",
+    "43247063",
+    "43247096",
+    "43247296",
+    "43247444",
+    "43247481",
+    "43247525",
+    "43247837",
+    "43247885",
+    "43247893",
+    "43247978",
+    "43248127",
+    "43248159",
+    "43248221",
+    "43248230",
+    "43248242",
+    "43248272",
+    "43248373",
+    "43248497",
+    "43248508",
+    "43248537",
+    "43248627",
+    "43248659",
+    "43248717",
+    "43248852",
+    "43248856",
+    "43248863",
+    "43248873",
+    "43248930",
+    "43248968",
+    "43249217",
+    "43249225",
+    "43249357",
+    "43249371",
+    "43249414",
+    "43249485",
+    "43249616",
+    "43249644",
+    "43249689",
+    "43249763",
+    "43249996",
+    "doi:10.1002/ccd.71125",
+    "doi:10.1002/ccd.71143",
+    "doi:10.1016/j.jcin.2026.08.040",
+    "doi:10.1016/j.jcin.2026.08.043",
+    "doi:10.1016/j.jcin.2026.10.038",
+    "doi:10.1016/j.jcin.2026.10.039",
+    "doi:10.1016/j.jcin.2026.10.040",
+    "doi:10.1016/j.jcin.2026.10.041",
+    "doi:10.1016/j.jcin.2026.10.043",
+    "doi:10.1016/j.jcin.2026.10.045",
+    "doi:10.1016/j.jcin.2026.10.046",
+    "doi:10.1016/j.jcin.2026.10.048",
+    "doi:10.1016/j.jcin.2026.11.006",
+    "doi:10.1016/j.jcin.2026.11.018",
+    "doi:10.20944/preprints202612.2611.v1",
+    "doi:10.20944/preprints202612.2845.v1",
+    "doi:10.21203/rs.3.rs-11495840/v1",
+    "doi:10.21203/rs.3.rs-11545347/v1",
+    "doi:10.21203/rs.3.rs-11890610/v1",
+    "doi:10.21203/rs.3.rs-12165351/v1"
+  ],
+  "batch": 78,
+  "backlog_after_export": 78,
+  "seconds_fetch": 59.3,
+  "appraisals_applied": 78,
+  "n_new": 120,
+  "tier_counts": {
+    "A": 1,
+    "B": 5,
+    "C": 43,
+    "D": 71,
+    "untiered": 0
   },
-  "pubmed:D4": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 6,
-   "new": 0,
-   "updated": 0
-  },
-  "pubmed:D5": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 3,
-   "new": 0,
-   "updated": 0
-  },
-  "pubmed:D6": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 37,
-   "new": 1,
-   "updated": 0
-  },
-  "pubmed:D7": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 8,
-   "new": 0,
-   "updated": 1
-  },
-  "pubmed:D8": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 11,
-   "new": 0,
-   "updated": 0
-  },
-  "pubmed:D9": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 5,
-   "new": 0,
-   "updated": 0
-  },
-  "pubmed:corrections": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "notices": 116,
-   "flagged": 0
-  },
-  "europepmc": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 27,
-   "new": 0,
-   "updated": 0
-  },
-  "medrxiv": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 2,
-   "new": 0,
-   "updated": 0
-  },
-  "crossref": {
-   "window": [
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "retrieved": 17,
-   "new": 0
-  },
-  "ctgov": {
-   "updated": 0,
-   "changes": 0
-  }
- },
- "status": "OK",
- "health": {
-  "pubmed": "ok",
-  "europepmc": "ok",
-  "medrxiv": "ok",
-  "crossref": "ok",
-  "ctgov": "ok"
- },
- "owner_decisions_applied": [],
- "unparsed_decisions": [],
- "correction_alerts": [],
- "new_record_ids": [
-  "43243562"
- ],
- "batch": 0,
- "backlog_after_export": 0,
- "seconds_fetch": 70.1,
- "appraisals_applied": 0,
- "n_new": 1,
- "tier_counts": {
-  "A": 0,
-  "B": 0,
-  "C": 0,
-  "D": 1,
-  "untiered": 0
- },
- "finished_london": "2026-12-28 08:55"
+  "finished_london": "2026-12-29 08:56"
 }

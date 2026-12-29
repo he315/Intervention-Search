@@ -2,24 +2,22 @@
 
 ## Status
 
-- Last run: 2026-12-28 08:55 (Europe/London), daily.
+- Last run: 2026-12-29 08:56 (Europe/London), daily.
 - Result: OK.
-- Baseline: complete on 22 December 2026; 58829 records in the store.
+- Baseline: complete on 22 December 2026; 58949 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58829 (Tier A 120, Tier B 2215, Tier C 36157, Tier D 20337, untiered 0).
+- Records in the store: 58949 (Tier A 121, Tier B 2220, Tier C 36200, Tier D 20408, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-28 |
-| europepmc | ok | 2026-12-28 |
-| medrxiv | ok | 2026-12-28 |
-| crossref | ok | 2026-12-28 |
-| ctgov | ok | 2026-12-22 |
+| pubmed | ok | 2026-12-29 |
+| europepmc | ok | 2026-12-29 |
+| medrxiv | ok | 2026-12-29 |
+| crossref | ok | 2026-12-29 |
+| ctgov | ok | 2026-12-28 |
 
 Warnings:
 
-- ClinicalTrials.gov has not refreshed since 22 December 2026, so its watermark is held at that date.
-- ISRCTN returned HTTP 503 during the weekly snapshot; its 345 trials are carried forward from 21 December 2026.
 - CONTACT_EMAIL is not set in the environment, so NCBI, Crossref and OpenAlex requests carry no contact address.
 
 ## Top ten priorities
@@ -45,7 +43,7 @@ By domain: D1 6, D2 7, D3 5, D4 5, D5 3, D6 6, D7 5, D8 6, D9 5.
 
 ## Tier A in the past seven days
 
-None.
+- [2026 SCAI SHOCK Classification Expert Consensus Update: Refined Staging and Incorporation of Clinical Phenotypes and Patient Populations.](https://pubmed.ncbi.nlm.nih.gov/43245992/) (Journal of the Society for Cardiovascular Angiography & Interventions)
 
 ## Next eight weeks
 
@@ -71,7 +69,6 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT05529459 ASSIST: Anatomic Versus Physiologic Guidance for Complete Revascularization With DES Eluting in Patients With CAD; N 2400; primary completion 2026-12-31 (type not stated); recruiting
 - NCT05564780 STEP-Pre: Study of Early Pharmaceutical Intervention for Cardiovascular Disease Prevention in Stage 1 Hypertension; N 20000; primary completion 2026-12-31 (type not stated); not yet recruiting
 - NCT05688579 EMRACHH: Effect of MRA on Cardiovascular Disease in Patients With Hypertension and Hyperaldosteronemia; N 8000; primary completion 2026-12-31 (type not stated); enrolling by invitation
-- NCT05703230 PREPARATION: Effects of Preoperative Multidisciplinary Team Meetings for High-risk, Adult, Noncardiac Surgical Patients; N 1200; primary completion 2026-12-31 (type not stated); active not recruiting
 - NCT05749874 ABCD: Effects of Berberine on Preventing Cardiovascular Disease and Diabetes Mellitus; N 2024; primary completion 2026-12-31 (type not stated); active not recruiting
 - NCT05759078 INFERRCT: Effect of INtravenous FERRic Carboxymaltose Onmortality and Cardiovascular Morbidity, and Quality of Life in I; N 1000; primary completion 2026-12-31 (type not stated); recruiting
 - NCT05857904 CONFIDENT: Clinical Outcomes of CT-FFR Versus Angio-FFR-guided Strategy for Decision-Making in Patients With Stable Chest; N 4648; primary completion 2026-12-31 (type not stated); active not recruiting
@@ -83,6 +80,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 - NCT06671067 NATURAL: Noninvasive Assessment of Pulmonary Fluid Levels by Remote Dielectric Sensing Technology to Improve Cardiac In; N 2000; primary completion 2026-12-31 (type not stated); not yet recruiting
 - NCT07089862 : INdobufen Versus asPirin in Endovascular Unruptured Intracranial Aneurysms Treatment (INPUT); N 2500; primary completion 2026-12-31 (type not stated); recruiting
 - NCT07273513 SMART II: "Smart Family Doctor" Assisted Comprehensive Management of Secondary Prevention Among Post Revascularization P; N 951; primary completion 2026-12-31 (type not stated); not yet recruiting
+- NCT04763200 PROTECT IV: Impella®-Supported PCI in High-Risk Patients With Complex Coronary Artery Disease and Reduced Left Ventricular; N 1252; primary completion 2027-01 (type not stated); active not recruiting
 - NCT05564754 STEPCARE: Sedation, Temperature and Pressure After Cardiac Arrest and Resuscitation; N 3500; primary completion 2027-01 (type not stated); active not recruiting
 - NCT06207942 : Stepcare Extended Follow-up Substudy; N 600; primary completion 2027-01 (type not stated); recruiting
 - NCT06481891 SONATA-HCM: A Study to Evaluate the Efficacy and Safety of Sotagliflozin in Symptomatic Obstructive and Non-obstructive Hy; N 500; primary completion 2027-01 (type not stated); active not recruiting
@@ -110,7 +108,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W53](outputs/weekly/2026-W53.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-28](outputs/daily/2026/2026-12-28.md)
+- Daily: [2026-12-29](outputs/daily/2026/2026-12-29.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
