@@ -23,7 +23,12 @@ SECONDARY_RX = _rx(r"post[- ]hoc", r"secondary analys", r"sub-?analys", r"sub-?s
                    r"\bfrom the [A-Z0-9-]+ (randomi[sz]ed )?trial", r"ancillary", r"exploratory analys")
 RANDOMISED_RX = _rx(r"randomi[sz]ed (controlled |clinical |multicent\w+ |pragmatic |open-label |double-blind |non-?inferiority |noninferiority )*trial",
                     r"were randomly (assigned|allocated)", r"randomly assigned", r"randomly allocated",
-                    r"underwent randomi[sz]ation", r"were randomi[sz]ed\b", r"randomi[sz]ed (1:1|2:1|in a)")
+                    r"underwent randomi[sz]ation", r"were randomi[sz]ed\b", r"(open[- ]label|blind|cent(er|re)|for a),? randomi[sz]ed [\w-]+ trial\b", r"randomi[sz]ed (1:1|2:1|in a)")
+# Remarks about trials in general, which say nothing about the record's own design.
+GENERIC_TRIALS_RX = _rx(r"randomi[sz]ed (controlled |clinical )*trials (\([A-Za-z]+\) )?(are|is|remain|may|can|have|will be|were|would be) (still |also |often |therefore |urgently )*"
+                        r"(the gold|considered|regarded|needed|required|warranted|necessary|impractical|lacking|limited|scarce)",
+                        r"(future|further|larger?|well-designed|adequately powered|dedicated|additional)[, ]+([\w-]+,? ){0,4}randomi[sz]ed (controlled |clinical )*trials?",
+                        r"prospective,? randomi[sz]ed (controlled |clinical )*trials\b")
 META_RX = _rx(r"meta-?analys", r"metaanalys")
 NMA_RX = _rx(r"network meta-?analys", r"bayesian network")
 IPD_RX = _rx(r"individual[- ](patient|participant)[- ]data", r"patient-level (meta|pooled)", r"\bIPD\b",
@@ -91,7 +96,7 @@ def classify_design(rec):
     if MODEL_RX.search(text):
         return "decision_model"
     is_rct = bool({"Randomized Controlled Trial", "Pragmatic Clinical Trial", "Equivalence Trial",
-                   "Clinical Trial, Phase III"} & pts) or bool(RANDOMISED_RX.search(text))
+                   "Clinical Trial, Phase III"} & pts) or bool(RANDOMISED_RX.search(GENERIC_TRIALS_RX.sub(" ", text)))
     if is_rct and not COST_RX.search(title):
         return "rct_secondary" if SECONDARY_RX.search(title) else "rct"
     if is_rct and COST_RX.search(title):

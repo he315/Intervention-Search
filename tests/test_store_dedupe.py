@@ -121,6 +121,21 @@ def test_narrative_review_mentioning_trials_is_not_a_trial():
     assert classify.classify_design(typed) == "rct"
 
 
+def test_general_remark_about_trials_is_not_a_trial():
+    cohort = {"title": "Thrombectomy in STEMI: a case study.", "pub_types": ["Journal Article"],
+              "abstract": "Randomized controlled trials are the gold standard. We retrospectively analyzed registry "
+                          "admissions. Further well-designed randomized controlled trials are needed."}
+    assert classify.classify_design(cohort) == "registry_or_cohort"
+    trial = dict(cohort, abstract=cohort["abstract"] + " Patients were randomly assigned to thrombectomy.")
+    assert classify.classify_design(trial) == "rct"
+    named = dict(cohort, abstract="The multicenter, open-label, randomized START-PCSK9 trial enrolled 124 patients. "
+                                  "Further large-scale randomized trials are warranted.")
+    assert classify.classify_design(named) == "rct"
+    protocol = dict(cohort, abstract="This is a prospective, single-centre, open label, parallel-group randomised "
+                                     "controlled trial that will be conducted in one department.")
+    assert classify.classify_design(protocol) == "rct"
+
+
 def test_text_domains():
     rec = {"title": "Microaxial flow pump in infarct-related cardiogenic shock", "abstract": ""}
     assert "D2" in classify.text_domains(rec)
