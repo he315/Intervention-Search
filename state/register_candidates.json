@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "record": "43251117",
+    "qid": "Q-020",
+    "hits": [
+      "tricuspid",
+      "tricuspid regurgitation",
+      "transcatheter tricuspid valve replacement"
+    ],
+    "trial_overlap": []
+  },
+  {
+    "record": "43251119",
+    "qid": "Q-020",
+    "hits": [
+      "tricuspid",
+      "tricuspid regurgitation",
+      "transcatheter tricuspid valve replacement"
+    ],
+    "trial_overlap": []
+  },
+  {
+    "record": "43251122",
+    "qid": "Q-020",
+    "hits": [
+      "tricuspid",
+      "tricuspid regurgitation",
+      "tricuspid teer"
+    ],
+    "trial_overlap": []
+  }
+]

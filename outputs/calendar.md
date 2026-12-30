@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 29 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 30 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -21,7 +21,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
-| NCT04946734 | SPRING | Efficacy and Safety of PFO Closure vs Medical Therapy in Alleviating Migraine | 440 | 2025-12-29 () | completed | D8, D9 |
 | NCT06723002 | ACS_ATHEROLIV | Effect of Olive Leaf Extracts on Endothelial Dysfunction in Patients With Acute Coronary Syndrome | 300 | 2025-12-30 () | not yet recruiting | D1, D6 |
 | NCT03514108 | DANHEART | DANHEART (H-HeFT and Met-HeFT) | 1100 | 2025-12-31 () | completed | D1, D6 |
 | NCT04257487 | Jason | Sulodexide, VESSEL®, for the Prevention of Recurrent Venous Thromboembolism (The Jason Study) | 1455 | 2025-12-31 () | recruiting | D6 |
@@ -696,6 +695,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07027891 | ROMIAE 2 | The Rule-Out Acute Myocardial Infarction Using Aritifical Intelligence Electrocardiogram (ROMIAE) 2  | 4670 | 2027-12-30 () | recruiting | D6 |
 | NCT07531394 |  | Safety and Efficacy of Remote Ischemic Conditioning in Patients With Acute Myocardial Injury Followi | 580 | 2027-12-30 () | not yet recruiting | D6, D7 |
 | NCT07555977 | SUPERSTAR | SUPERSTAR: Aspiration vs. Stent Retriever in Anterior Circulation LVO | 708 | 2027-12-30 () | recruiting | D4 |
+| NCT08018283 | ADO-ROTA | Adenosine to Prevent Microvascular Dysfunction During Coronary Rotational Atherectomy | 252 | 2027-12-30 () | not yet recruiting | D1 |
 | NCT03573089 | PHOSPHATE | Pragmatic Randomised Trial of High Or Standard PHosphAte Targets in End-stage Kidney Disease (PHOSPH | 3600 | 2027-12-31 () | recruiting | D1, D6 |
 | NCT04097145 | CLASP II TR | Edwards PASCAL Transcatheter Valve Repair System Pivotal Clinical Trial | 1270 | 2027-12-31 () | active not recruiting | D5 |
 | NCT04258488 | RENOVATE | Long-term Anticoagulation With Oral Factor Xa Inhibitor Versus Vitamin K Antagonist After Mechanical | 1300 | 2027-12-31 () | recruiting | D3, D6, D8 |
@@ -1069,7 +1069,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07548346 | REVIVE-CVST | MENA Regional Endovascular Intervention for Venous Cerebral Venous Sinus Thrombosis | 440 | 2029-01 () | recruiting | D4, D8 |
 | NCT07644247 | STAR | STudy of Aspirin Removal in Patients Supported by the Fully Magnetically Levitated CH-VAD Pump | 370 | 2029-01-01 () | recruiting | D6, D8 |
 | NCT07713862 | MELOW | Midlife Empowerment and Longevity Through Optimizing Wellness | 200 | 2029-01 () | not yet recruiting | D4 |
-| NCT07737964 | ACHIEVE | ACetazolamide in Patients With Heart Failure, to Decrease Weight and relIEVE Symptoms. | 366 | 2029-01 () | not yet recruiting | D2 |
 | NCT07757425 |  | The Use of Artificial Intelligence-Enhanced Electrocardiograms in the Chest Pain Clinic to Risk Stra | 4000 | 2029-01 () | not yet recruiting | D6 |
 | NCT07928583 |  | To Evaluate The Efficacy And Safety Of Rivaroxaban In Combination With Aspirin Compared With Aspirin | 200 | 2029-01-05 () | not yet recruiting | D6 |
 | NCT07025629 | DAPA-ICU | Dapagliflozin for Cardio-renal Protection After ICU Discharge | 600 | 2029-01-15 () | recruiting | D6 |
@@ -1085,6 +1084,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07645066 | PSB-AF | Posterosuperior Bundle Pacing for Prevention of Atrial Fibrillation in Patients With Sinus Node Dysf | 300 | 2029-02-01 () | recruiting | D4, D5 |
 | NCT07943832 | BE-Prepared | Blended Eclectic Programme to Improve Community Preparedness for Acute Myocardial Infarction | 438 | 2029-02 () | not yet recruiting | D6 |
 | NCT07243704 | BEAT-ICH | Reducing the Burden of Cardiovascular Events With Antiplatelet Therapy in Patients With IntraCerebra | 5676 | 2029-02-15 () | recruiting | D4, D6, D8 |
+| NCT08016775 |  | A Study of EDG-7500 in Adults With Symptomatic Obstructive or Nonobstructive Hypertrophic Cardiomyop | 600 | 2029-02-15 () | not yet recruiting | D3 |
 | NCT07912905 |  | Effect of Double-Tap Optimization on Valve Expansion and Hemodynamics in Balloon-expandable Transcat | 250 | 2029-02-21 () | not yet recruiting | D3 |
 | NCT06186037 | ALMIGHTY | Clinical Comparison of Low-dose Rosuvastatin Plus Ezetimibe Combination Therapy and High-dose Rosuva | 6356 | 2029-02-28 () | recruiting | D1, D6 |
 | NCT07343076 |  | Efficacy of Immediate Versus Staged Complete Revascularization in Patients With NSTE-ACS and Multive | 1904 | 2029-02-28 () | not yet recruiting | D1, D6 |

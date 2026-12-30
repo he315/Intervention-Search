@@ -2,19 +2,19 @@
 
 ## Status
 
-- Last run: 2026-12-29 08:56 (Europe/London), daily.
+- Last run: 2026-12-30 08:56 (Europe/London), daily.
 - Result: OK.
-- Baseline: complete on 22 December 2026; 58949 records in the store.
+- Baseline: complete on 22 December 2026; 59027 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 58949 (Tier A 121, Tier B 2220, Tier C 36200, Tier D 20408, untiered 0).
+- Records in the store: 59027 (Tier A 122, Tier B 2222, Tier C 36220, Tier D 20463, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-29 |
-| europepmc | ok | 2026-12-29 |
-| medrxiv | ok | 2026-12-29 |
-| crossref | ok | 2026-12-29 |
-| ctgov | ok | 2026-12-28 |
+| pubmed | ok | 2026-12-30 |
+| europepmc | ok | 2026-12-30 |
+| medrxiv | ok | 2026-12-30 |
+| crossref | ok | 2026-12-30 |
+| ctgov | ok | 2026-12-29 |
 
 Warnings:
 
@@ -44,6 +44,7 @@ By domain: D1 6, D2 7, D3 5, D4 5, D5 3, D6 6, D7 5, D8 6, D9 5.
 ## Tier A in the past seven days
 
 - [2026 SCAI SHOCK Classification Expert Consensus Update: Refined Staging and Incorporation of Clinical Phenotypes and Patient Populations.](https://pubmed.ncbi.nlm.nih.gov/43245992/) (Journal of the Society for Cardiovascular Angiography & Interventions)
+- [2-Year Outcomes After Transcatheter Tricuspid Valve Replacement: The TRISCEND II Trial.](https://pubmed.ncbi.nlm.nih.gov/43251119/) (JACC. Cardiovascular interventions)
 
 ## Next eight weeks
 
@@ -108,7 +109,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W53](outputs/weekly/2026-W53.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-29](outputs/daily/2026/2026-12-29.md)
+- Daily: [2026-12-30](outputs/daily/2026/2026-12-30.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
