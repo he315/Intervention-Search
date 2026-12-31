@@ -760,23 +760,23 @@
     "exceptions": "ESC, ACC/AHA and NICE guideline texts not read directly (data/guidelines/documents.json); positions come from 19 open-licence documents."
   },
   "watermarks": {
-    "pubmed:D1": "2026-12-30",
-    "pubmed:D2": "2026-12-30",
-    "pubmed:D3": "2026-12-30",
-    "pubmed:D4": "2026-12-30",
-    "pubmed:D5": "2026-12-30",
-    "pubmed:D6": "2026-12-30",
-    "pubmed:D7": "2026-12-30",
-    "pubmed:D8": "2026-12-30",
-    "pubmed:D9": "2026-12-30",
-    "pubmed:corrections": "2026-12-30",
-    "europepmc:preprints": "2026-12-30",
-    "medrxiv": "2026-12-30",
+    "pubmed:D1": "2026-12-31",
+    "pubmed:D2": "2026-12-31",
+    "pubmed:D3": "2026-12-31",
+    "pubmed:D4": "2026-12-31",
+    "pubmed:D5": "2026-12-31",
+    "pubmed:D6": "2026-12-31",
+    "pubmed:D7": "2026-12-31",
+    "pubmed:D8": "2026-12-31",
+    "pubmed:D9": "2026-12-31",
+    "pubmed:corrections": "2026-12-31",
+    "europepmc:preprints": "2026-12-31",
+    "medrxiv": "2026-12-31",
     "ctgov": "2026-12-29",
-    "crossref": "2026-12-30"
+    "crossref": "2026-12-31"
   },
   "last_runs": {
-    "daily": "2026-12-30",
+    "daily": "2026-12-31",
     "weekly": "2026-W53",
     "monthly": "2026-12",
     "quarterly": null

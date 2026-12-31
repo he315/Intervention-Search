@@ -2,18 +2,18 @@
 
 ## Status
 
-- Last run: 2026-12-30 08:56 (Europe/London), daily.
+- Last run: 2026-12-31 08:57 (Europe/London), daily.
 - Result: OK.
-- Baseline: complete on 22 December 2026; 59027 records in the store.
+- Baseline: complete on 22 December 2026; 59090 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 59027 (Tier A 122, Tier B 2222, Tier C 36220, Tier D 20463, untiered 0).
+- Records in the store: 59090 (Tier A 122, Tier B 2226, Tier C 36252, Tier D 20490, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2026-12-30 |
-| europepmc | ok | 2026-12-30 |
-| medrxiv | ok | 2026-12-30 |
-| crossref | ok | 2026-12-30 |
+| pubmed | ok | 2026-12-31 |
+| europepmc | ok | 2026-12-31 |
+| medrxiv | ok | 2026-12-31 |
+| crossref | ok | 2026-12-31 |
 | ctgov | ok | 2026-12-29 |
 
 Warnings:
@@ -54,8 +54,6 @@ Congresses:
 
 Randomised trials with at least 500 participants whose primary completion date falls in the period (registry dates, often estimated):
 
-- NCT05457582 SHAWN: PCSK 9 Inhibitor Added to High-Intensity Statin Therapy to Prevent Cardiovascular Events in Patients With ACS ; N 1212; primary completion 2026-12-30 (type not stated); active not recruiting
-- NCT06577519 : Efficacy and Safety Study of Vicagrel in Patients With Acute Coronary Syndrome (ACS) Undergoing Percutaneous C; N 1000; primary completion 2026-12-30 (type not stated); recruiting
 - NCT03127631 RADICALPC: A Study for Cardiovascular and Lifestyle Risk Factors in Prostate Cancer Patients; N 5000; primary completion 2026-12-31 (type not stated); active not recruiting
 - NCT03620266 BioDiaMI: Effects of Bilberry and Oat Intake After Type 2 Diabetes and/or MI; N 900; primary completion 2026-12-31 (type not stated); active not recruiting
 - NCT04212494 : Thrombus Aspiration in STEMI Patients With High Thrombus Burden; N 3838; primary completion 2026-12-31 (type not stated); recruiting
@@ -109,7 +107,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W53](outputs/weekly/2026-W53.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2026-12-30](outputs/daily/2026/2026-12-30.md)
+- Daily: [2026-12-31](outputs/daily/2026/2026-12-31.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 

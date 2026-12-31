@@ -1,6 +1,6 @@
 # Calendar
 
-Updated 30 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
+Updated 31 December 2026. Trial dates come from ClinicalTrials.gov and are often estimated by the sponsor. Congress dates and programme links come from official congress pages and carry their access date.
 
 ## Congresses
 
@@ -21,7 +21,6 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 
 | NCT | Acronym | Title | N | Primary completion | Status | Domains |
 |---|---|---|---|---|---|---|
-| NCT06723002 | ACS_ATHEROLIV | Effect of Olive Leaf Extracts on Endothelial Dysfunction in Patients With Acute Coronary Syndrome | 300 | 2025-12-30 () | not yet recruiting | D1, D6 |
 | NCT03514108 | DANHEART | DANHEART (H-HeFT and Met-HeFT) | 1100 | 2025-12-31 () | completed | D1, D6 |
 | NCT04257487 | Jason | Sulodexide, VESSEL®, for the Prevention of Recurrent Venous Thromboembolism (The Jason Study) | 1455 | 2025-12-31 () | recruiting | D6 |
 | NCT04624295 |  | Early Antiplatelet Therapy After Hemorrhagic Infarction in Acute Ischemic Stroke Treated With Intrav | 294 | 2025-12-31 () | recruiting | D4 |
@@ -1243,4 +1242,7 @@ Randomised in-scope trials with at least 200 participants whose primary completi
 | NCT07286578 |  | A Prospective, Multicenter, Randomized Controlled Trial to Investigate the Value of Coronary CT Angi | 700 | 2029-12-15 () | recruiting | D1, D6 |
 | NCT07876492 | ROXI-DAISEN | A Study to Evaluate Cenvacibart (REGN7508) for Secondary Stroke Prevention in Adult Participants | 6106 | 2029-12-15 () | not yet recruiting | D6, D8 |
 | NCT07975331 | PEGASIO | Personalised Versus Standardized Blood Pressure Targets in Patients With Chronic Arterial Hypertensi | 1160 | 2029-12-15 () | not yet recruiting | D6, D7 |
+| NCT03126409 |  | No-Touch Versus Conventional Saphenous Vein Harvesting Technique | 2655 | 2029-12-30 () | active not recruiting | D1, D6 |
+| NCT06959199 | EVT-BELATED | Endovascular Treatment Beyond 24 Hours for Acute Ischemic Stroke Caused by Anterior Circulation Larg | 432 | 2029-12-30 () | recruiting | D4 |
+| NCT07349875 | COLOR | Colchicine Treatment for Non-Flow-Limiting Coronary Plaque by Coronary CTA: A Randomized Controlled  | 3826 | 2029-12-30 () | recruiting | D1, D6, D8 |
 

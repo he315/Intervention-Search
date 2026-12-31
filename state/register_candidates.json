@@ -1,31 +1,20 @@
 [
   {
-    "record": "43251117",
-    "qid": "Q-020",
+    "record": "43258665",
+    "qid": "Q-016",
     "hits": [
-      "tricuspid",
-      "tricuspid regurgitation",
-      "transcatheter tricuspid valve replacement"
+      "teer",
+      "heart failure"
     ],
     "trial_overlap": []
   },
   {
-    "record": "43251119",
-    "qid": "Q-020",
+    "record": "doi:10.1002/ccd.71150",
+    "qid": "Q-023",
     "hits": [
-      "tricuspid",
-      "tricuspid regurgitation",
-      "transcatheter tricuspid valve replacement"
-    ],
-    "trial_overlap": []
-  },
-  {
-    "record": "43251122",
-    "qid": "Q-020",
-    "hits": [
-      "tricuspid",
-      "tricuspid regurgitation",
-      "tricuspid teer"
+      "older patients",
+      "nstemi",
+      "conservative strategy"
     ],
     "trial_overlap": []
   }
