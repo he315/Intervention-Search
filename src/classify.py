@@ -17,7 +17,10 @@ def _rx(*terms):
 NOTICE_PT = {"Retraction of Publication", "Published Erratum", "Expression of Concern",
              "Retraction Notice", "Correction"}
 EDITORIAL_PT = {"Editorial", "Comment", "Letter", "News", "Newspaper Article", "Interview",
-                "Biography", "Portrait", "Historical Article", "Lecture", "Video-Audio Media"}
+                "Biography", "Portrait", "Historical Article", "Lecture"}
+# PubMed adds this type to any article with an attached video, original studies and
+# guidelines included, so it marks a non-research item only when there is no abstract.
+VIDEO_PT = "Video-Audio Media"
 SECONDARY_RX = _rx(r"post[- ]hoc", r"secondary analys", r"sub-?analys", r"sub-?stud", r"pre-?specified",
                    r"insights? from", r"results? from the", r"analysis (of|from) the", r"subgroup",
                    r"\bfrom the [A-Z0-9-]+ (randomi[sz]ed )?trial", r"ancillary", r"exploratory analys")
@@ -28,6 +31,7 @@ RANDOMISED_RX = _rx(r"randomi[sz]ed (controlled |clinical |multicent\w+ |pragmat
 GENERIC_TRIALS_RX = _rx(r"randomi[sz]ed (controlled |clinical )*trials (\([A-Za-z]+\) )?(are|is|remain|may|can|have|will be|were|would be) (still |also |often |therefore |urgently )*"
                         r"(the gold|considered|regarded|needed|required|warranted|necessary|impractical|lacking|limited|scarce)",
                         r"(future|further|larger?|well-designed|adequately powered|dedicated|additional)[, ]+([\w-]+,? ){0,4}randomi[sz]ed (controlled |clinical )*trials?",
+                        r"evidence from randomi[sz]ed (controlled |clinical )*trials\b",
                         r"prospective,? randomi[sz]ed (controlled |clinical )*trials\b")
 META_RX = _rx(r"meta-?analys", r"metaanalys")
 NMA_RX = _rx(r"network meta-?analys", r"bayesian network")
@@ -50,6 +54,9 @@ SELF_REVIEW_RX = _rx(r"\b(narrative|critical|focused|state-of-the-art|clinical|c
                      r"\bwe (critically )?review\b", r"\bwere reviewed\b")
 SYSTEMATIC_RX = _rx(r"systematic(ally)? (literature )?(review|search)", r"\bpooled\b", r"random-effects", r"\bPRISMA\b",
                     r"were randomly (assigned|allocated)", r"underwent randomi[sz]ation")
+NARRATIVE_TITLE_RX = _rx(r"\bnarrative review\b")
+TRIAL_POSTHOC_RX = _rx(r"\bpost[- ]hoc (secondary )?analys", r"\bsecondary analys")
+TRIAL_WORD_RX = _rx(r"\btrial\b", r"\brandomi[sz]ation\b")
 PRIMARY_PT = {"Randomized Controlled Trial", "Pragmatic Clinical Trial", "Meta-Analysis",
               "Network Meta-Analysis", "Systematic Review"}
 REVIEW_RX = _rx(r"state[- ]of[- ]the[- ]art review", r"\breview\b", r"\boverview\b")
@@ -61,7 +68,7 @@ def is_narrative_review(pts, title, text):
     randomised trials is counted as one."""
     return ("Review" in pts and not PRIMARY_PT & pts
             and not META_RX.search(title) and not SR_RX.search(title)
-            and not SYSTEMATIC_RX.search(text) and bool(SELF_REVIEW_RX.search(text)))
+            and (not SYSTEMATIC_RX.search(text) or bool(NARRATIVE_TITLE_RX.search(title))) and bool(SELF_REVIEW_RX.search(text)))
 
 
 def classify_design(rec):
@@ -72,6 +79,8 @@ def classify_design(rec):
     if pts & NOTICE_PT or re.match(r"^(erratum|correction|retraction|expression of concern)\b", title, re.I):
         return "editorial_letter_comment"
     if pts & EDITORIAL_PT and not ({"Randomized Controlled Trial", "Meta-Analysis"} & pts):
+        return "editorial_letter_comment"
+    if VIDEO_PT in pts and len(abstract.strip()) < 100 and not ({"Randomized Controlled Trial", "Meta-Analysis"} & pts):
         return "editorial_letter_comment"
     if "Case Reports" in pts or CASE_REPORT_RX.search(title):
         return "case_report"
@@ -109,6 +118,8 @@ def classify_design(rec):
         return "registry_or_cohort"
     if "Review" in pts or "Systematic Review" in pts or REVIEW_RX.search(title):
         return "narrative_review"
+    if TRIAL_POSTHOC_RX.search(text) and TRIAL_WORD_RX.search(text):
+        return "rct_secondary"
     return "other"
 
 
