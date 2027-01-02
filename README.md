@@ -2,18 +2,18 @@
 
 ## Status
 
-- Last run: 2027-01-01 08:57 (Europe/London), daily.
+- Last run: 2027-01-02 08:54 (Europe/London), daily.
 - Result: OK.
-- Baseline: complete on 22 December 2026; 59163 records in the store.
+- Baseline: complete on 22 December 2026; 59185 records in the store.
 - Backlog awaiting appraisal: 0.
-- Records in the store: 59163 (Tier A 122, Tier B 2230, Tier C 36274, Tier D 20537, untiered 0).
+- Records in the store: 59185 (Tier A 122, Tier B 2231, Tier C 36281, Tier D 20551, untiered 0).
 
 | Source | Health | Watermark |
 |---|---|---|
-| pubmed | ok | 2027-01-01 |
-| europepmc | ok | 2027-01-01 |
-| medrxiv | ok | 2027-01-01 |
-| crossref | ok | 2027-01-01 |
+| pubmed | ok | 2027-01-02 |
+| europepmc | ok | 2027-01-02 |
+| medrxiv | ok | 2027-01-02 |
+| crossref | ok | 2027-01-02 |
 | ctgov | ok | 2026-12-29 |
 
 Warnings:
@@ -54,11 +54,6 @@ Congresses:
 
 Randomised trials with at least 500 participants whose primary completion date falls in the period (registry dates, often estimated):
 
-- NCT04763200 PROTECT IV: Impella®-Supported PCI in High-Risk Patients With Complex Coronary Artery Disease and Reduced Left Ventricular; N 1252; primary completion 2027-01 (type not stated); active not recruiting
-- NCT05564754 STEPCARE: Sedation, Temperature and Pressure After Cardiac Arrest and Resuscitation; N 3500; primary completion 2027-01 (type not stated); active not recruiting
-- NCT06207942 : Stepcare Extended Follow-up Substudy; N 600; primary completion 2027-01 (type not stated); recruiting
-- NCT06481891 SONATA-HCM: A Study to Evaluate the Efficacy and Safety of Sotagliflozin in Symptomatic Obstructive and Non-obstructive Hy; N 500; primary completion 2027-01 (type not stated); active not recruiting
-- NCT06927908 : Cardiac Denervation in Aortic Arch Replacement; N 570; primary completion 2027-01-01 (type not stated); not yet recruiting
 - NCT05952206 ANGIODAPT: Ischemic and Bleeding Outcomes After Angiolite Stent Implantation and an Abbreviated Dual Antiplatelet Therapy; N 2312; primary completion 2027-01-13 (type not stated); active not recruiting
 - NCT04755387 : Ticagrelor De-escalation Strategy in AMI Patients; N 2312; primary completion 2027-01-15 (type not stated); recruiting
 - NCT05932472 ASPIRIN-C3: Randomized Comparison of Morning Versus Bedtime Administration of Aspirin: A Cardiovascular Circadian Chronoth; N 32706; primary completion 2027-01-15 (type not stated); recruiting
@@ -82,7 +77,7 @@ Randomised trials with at least 500 participants whose primary completion date f
 
 - Weekly: [2026-W53](outputs/weekly/2026-W53.md)
 - Monthly: [2026-12](outputs/monthly/2026-12.md)
-- Daily: [2027-01-01](outputs/daily/2027/2027-01-01.md)
+- Daily: [2027-01-02](outputs/daily/2027/2027-01-02.md)
 - Domain landscapes: [outputs/landscape/](outputs/landscape/)
 - Calendar: [outputs/calendar.md](outputs/calendar.md)
 
